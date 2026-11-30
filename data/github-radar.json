@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23",
-  "status": "Revisión semanal 2026-11-23 (observación 2026-11-16 a 2026-11-22): 4 incorporaciones al radar, 14 registros existentes revisados; licencias verificadas en 10. Sin pilotos comerciales ni costes comprobados.",
+  "generatedAt": "2026-11-30",
+  "status": "Revisión semanal 2026-11-30: 6 incorporaciones, 6 registros existentes actualizados; 79 tecnologías. Verificación selectiva en fuentes oficiales.",
   "records": [
     {
       "id": "infiniflow/ragflow",
@@ -43,12 +43,12 @@
       "priority": "Alta",
       "verification": "URL y licencia comprobadas 2026-11-16; viabilidad técnica/comercial pendiente",
       "license": "MIT",
-      "activity": "Commits confirmados los días 2026-11-20 y 2026-11-22; no equivalen a nueva versión",
+      "activity": "v2.154.0 publicada el 26/11/2026: mejoras en lectura de correos MSG, numeración DOCX y OCR; límites para expansión ZIP.",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-23",
+      "reviewedAt": "2026-11-30",
       "licenseSource": "https://github.com/docling-project/docling/blob/main/LICENSE",
-      "evidence": "https://github.com/docling-project/docling/commits/main",
+      "evidence": "https://github.com/docling-project/docling/releases/tag/v2.154.0",
       "integrations": "Ingesta multiformato de documentación EPC: verificar .msg, diapositivas, tablas, extracción multilingüe y API en piloto",
       "risk": "Validar OCR, tablas, notas y referencias con documentos EPC reales",
       "history": [
@@ -61,6 +61,13 @@
           "date": "2026-11-23",
           "type": "revisión",
           "note": "Commits oficiales de 20 y 22 de noviembre; distinguir integraciones candidatas de pruebas realizadas."
+        },
+        {
+          "date": "2026-11-30",
+          "type": "release",
+          "previousActivity": "Commits confirmados los días 2026-11-20 y 2026-11-22; no equivalen a nueva versión",
+          "note": "v2.154.0 publicada el 26/11/2026: mejoras en lectura de correos MSG, numeración DOCX y OCR; límites para expansión ZIP.",
+          "source": "https://github.com/docling-project/docling/releases/tag/v2.154.0"
         }
       ],
       "lastWeekFinding": "2026-11-20: tracks de transcripciones de audio/vídeo y medios de diapositivas, mejora jerarquía de títulos multilingüe; 2026-11-22: corrección de UnicodeDecodeError en .msg."
@@ -329,12 +336,23 @@
       "utility": "Integraciones y alertas",
       "url": "https://github.com/activepieces/activepieces",
       "priority": "Por evaluar",
-      "verification": "Pendiente de verificar",
-      "license": "Pendiente",
+      "verification": "Licencia declarada en repositorio oficial contrastada 2026-11-30; implantación y costes pendientes",
+      "license": "MIT (Community Edition); funciones Enterprise bajo licencia comercial",
       "activity": "Pendiente",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "type": "verificación de licencia",
+          "previousLicense": "Pendiente",
+          "note": "MIT (Community Edition); funciones Enterprise bajo licencia comercial",
+          "source": "https://github.com/activepieces/activepieces"
+        }
+      ],
+      "licenseSource": "https://github.com/activepieces/activepieces",
+      "risk": "Revisar funciones que requieren licencia Enterprise."
     },
     {
       "id": "crewAIInc/crewAI",
@@ -343,12 +361,23 @@
       "utility": "Agentes para ofertas y riesgos",
       "url": "https://github.com/crewAIInc/crewAI",
       "priority": "Por evaluar",
-      "verification": "Pendiente de verificar",
-      "license": "Pendiente",
+      "verification": "Licencia declarada en repositorio oficial contrastada 2026-11-30; implantación y costes pendientes",
+      "license": "MIT",
       "activity": "Pendiente",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "type": "verificación de licencia",
+          "previousLicense": "Pendiente",
+          "note": "MIT",
+          "source": "https://github.com/crewAIInc/crewAI"
+        }
+      ],
+      "licenseSource": "https://github.com/crewAIInc/crewAI",
+      "risk": "Separar costes de modelos y servicios cloud del código."
     },
     {
       "id": "microsoft/autogen",
@@ -385,12 +414,23 @@
       "utility": "Extracción de noticias permitidas",
       "url": "https://github.com/apify/crawlee",
       "priority": "Por evaluar",
-      "verification": "Pendiente de verificar",
-      "license": "Pendiente",
+      "verification": "Licencia declarada en repositorio oficial contrastada 2026-11-30; implantación y costes pendientes",
+      "license": "Apache-2.0",
       "activity": "Pendiente",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "type": "verificación de licencia",
+          "previousLicense": "Pendiente",
+          "note": "Apache-2.0",
+          "source": "https://github.com/apify/crawlee"
+        }
+      ],
+      "licenseSource": "https://github.com/apify/crawlee",
+      "risk": "Respetar condiciones de acceso y límites de las fuentes."
     },
     {
       "id": "firecrawl/firecrawl",
@@ -518,12 +558,23 @@
       "utility": "Seguimiento de objetos en vídeo",
       "url": "https://github.com/roboflow/supervision",
       "priority": "Por evaluar",
-      "verification": "Pendiente de verificar",
-      "license": "Pendiente",
+      "verification": "Licencia declarada en repositorio oficial contrastada 2026-11-30; implantación y costes pendientes",
+      "license": "MIT",
       "activity": "Pendiente",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "type": "verificación de licencia",
+          "previousLicense": "Pendiente",
+          "note": "MIT",
+          "source": "https://github.com/roboflow/supervision"
+        }
+      ],
+      "licenseSource": "https://github.com/roboflow/supervision",
+      "risk": "La licencia de la biblioteca no cubre automáticamente modelos o datos externos."
     },
     {
       "id": "opencv/opencv",
@@ -979,12 +1030,23 @@
       "utility": "Optimización de recursos EPC",
       "url": "https://github.com/pyomo/pyomo",
       "priority": "Por evaluar",
-      "verification": "Pendiente de verificar",
-      "license": "Pendiente",
+      "verification": "Licencia declarada en repositorio oficial contrastada 2026-11-30; implantación y costes pendientes",
+      "license": "BSD (según README; dependencias y módulos de terceros por revisar)",
       "activity": "Pendiente",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "type": "verificación de licencia",
+          "previousLicense": "Pendiente",
+          "note": "BSD (según README; dependencias y módulos de terceros por revisar)",
+          "source": "https://github.com/pyomo/pyomo"
+        }
+      ],
+      "licenseSource": "https://github.com/pyomo/pyomo",
+      "risk": "Revisar licencias y costes de los solucionadores utilizados."
     },
     {
       "id": "scikit-learn/scikit-learn",
@@ -1418,6 +1480,162 @@
           "note": "Ayuda de agentes para visión artificial, separada de tecnología EPC/Construcción"
         }
       ]
+    },
+    {
+      "id": "joniles/mpxj",
+      "repo": "joniles/mpxj",
+      "category": "Planificación y analítica",
+      "utility": "Importar cronogramas P6 XER/PMXML y Microsoft Project MPP para análisis comparativo y control de avances.",
+      "url": "https://github.com/joniles/mpxj",
+      "priority": "Alta",
+      "license": "GNU LGPL (versión exacta por comprobar)",
+      "licenseSource": "https://github.com/joniles/mpxj",
+      "activity": "v16.11.0, 2 de noviembre; antecedente, no novedad semanal.",
+      "maturity": "Biblioteca Java mantenida con releases; sin prueba EPC.",
+      "integrations": "Java; formatos XER, PMXML, MPP y MSPDI.",
+      "cost": "Sin canon por uso según README; costes de integración pendientes.",
+      "risk": "Validar calendarios, relaciones y campos personalizados en ida y vuelta.",
+      "decision": "Evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados el 2026-11-30; sin prueba de implantación",
+      "reviewedAt": "2026-11-30",
+      "evidence": "https://github.com/joniles/mpxj",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "type": "alta de radar",
+          "note": "Candidato descubierto en revisión; no implica creación durante la semana."
+        }
+      ]
+    },
+    {
+      "id": "OpenAEC-Foundation/open-planner-studio",
+      "repo": "OpenAEC-Foundation/open-planner-studio",
+      "category": "Planificación y analítica",
+      "utility": "Evaluar una aplicación de planificación CPM con intercambio P6/MS Project y modelo nativo IFC 4.3 para prototipo de planificación 4D.",
+      "url": "https://github.com/OpenAEC-Foundation/open-planner-studio",
+      "priority": "Alta",
+      "license": "LGPL-3.0 según README; también archivo GPL-3.0, revisar alcance por componente.",
+      "licenseSource": "https://github.com/OpenAEC-Foundation/open-planner-studio",
+      "activity": "v2026.48.0 publicada el 23/11/2026.",
+      "maturity": "Aplicación web y escritorio con versiones publicadas; no validada para grandes proyectos.",
+      "integrations": "IFC 4.3, P6, MS Project, MCP.",
+      "cost": "Aplicación gratuita según README; implantación y soporte pendientes.",
+      "risk": "Verificar fidelidad de calendarios, recursos, lógica y rutas críticas; permisos MCP de solo lectura al inicio.",
+      "decision": "Evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados el 2026-11-30; sin prueba de implantación",
+      "reviewedAt": "2026-11-30",
+      "evidence": "https://github.com/OpenAEC-Foundation/open-planner-studio",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "type": "alta de radar",
+          "note": "Candidato descubierto en revisión; no implica creación durante la semana."
+        }
+      ]
+    },
+    {
+      "id": "tschnorpfeil/docdiff",
+      "repo": "tschnorpfeil/docdiff",
+      "category": "Documentos e IA EPC",
+      "utility": "Comparar revisiones de contratos y pliegos alemanes de manera local, identificando modificaciones de cláusulas.",
+      "url": "https://github.com/tschnorpfeil/docdiff",
+      "priority": "Alta",
+      "license": "MIT",
+      "licenseSource": "https://github.com/tschnorpfeil/docdiff",
+      "activity": "v1.7.0 publicada el 3 de noviembre; no novedad semanal.",
+      "maturity": "Aplicación pequeña con versiones publicadas; sin auditoría de seguridad independiente.",
+      "integrations": "HTML local; PDF con capa de texto, DOCX y texto; exportación de Word con revisiones según documentación.",
+      "cost": "Gratuita según README; evaluación y soporte pendientes.",
+      "risk": "Comprobar aislamiento de red, exactitud de tablas y numeración; revisión jurídica humana.",
+      "decision": "Evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados el 2026-11-30; sin prueba de implantación",
+      "reviewedAt": "2026-11-30",
+      "evidence": "https://github.com/tschnorpfeil/docdiff",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "type": "alta de radar",
+          "note": "Candidato descubierto en revisión; no implica creación durante la semana."
+        }
+      ]
+    },
+    {
+      "id": "PRBonn/kiss-icp",
+      "repo": "PRBonn/kiss-icp",
+      "category": "Robo-Inspector",
+      "utility": "Estimar desplazamiento y trayectoria del robot a partir de LiDAR, especialmente en zonas sin GNSS.",
+      "url": "https://github.com/PRBonn/kiss-icp",
+      "priority": "Alta",
+      "license": "MIT",
+      "licenseSource": "https://github.com/PRBonn/kiss-icp",
+      "activity": "Release v1.3.0 visible en GitHub; sin lanzamiento semanal confirmado.",
+      "maturity": "Implementación de investigación con paquete Python y ROS 2; sin pruebas de planta.",
+      "integrations": "Python, C++, ROS 2 y LiDAR.",
+      "cost": "Sin coste de licencia de código identificado; hardware y validación pendientes.",
+      "risk": "Odómetro no equivale a SLAM completo ni sistema de seguridad certificado; medir deriva.",
+      "decision": "Evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados el 2026-11-30; sin prueba de implantación",
+      "reviewedAt": "2026-11-30",
+      "evidence": "https://github.com/PRBonn/kiss-icp",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "type": "alta de radar",
+          "note": "Candidato descubierto en revisión; no implica creación durante la semana."
+        }
+      ]
+    },
+    {
+      "id": "buildingSMART/IDS",
+      "repo": "buildingSMART/IDS",
+      "category": "BIM y construcción",
+      "utility": "Definir requisitos de información BIM legibles por máquina para controlar entregables contractuales IFC.",
+      "url": "https://github.com/buildingSMART/IDS",
+      "priority": "Alta",
+      "license": "CC BY-ND 4.0 (documentación/especificación)",
+      "licenseSource": "https://github.com/buildingSMART/IDS/blob/development/LICENSE",
+      "activity": "Repositorio oficial consultado; sin lanzamiento semanal confirmado.",
+      "maturity": "Estándar y esquemas de referencia, no aplicación ejecutable.",
+      "integrations": "XML/XSD, IFC; combinar con validadores IDS como IfcTester.",
+      "cost": "Acceso público; implantación pendiente.",
+      "risk": "No redistribuir adaptaciones del material sin revisar condiciones; comprobar versión del esquema.",
+      "decision": "Evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados el 2026-11-30; sin prueba de implantación",
+      "reviewedAt": "2026-11-30",
+      "evidence": "https://github.com/buildingSMART/IDS",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "type": "alta de radar",
+          "note": "Candidato descubierto en revisión; no implica creación durante la semana."
+        }
+      ]
+    },
+    {
+      "id": "dgtlmoon/changedetection.io",
+      "repo": "dgtlmoon/changedetection.io",
+      "category": "Automatización y vigilancia",
+      "utility": "Detectar cambios en páginas públicas de licitaciones, promotores y fabricantes y remitir alertas a un flujo de vigilancia.",
+      "url": "https://github.com/dgtlmoon/changedetection.io",
+      "priority": "Alta",
+      "license": "Apache-2.0",
+      "licenseSource": "https://github.com/dgtlmoon/changedetection.io",
+      "activity": "Repositorio oficial consultado; sin lanzamiento semanal confirmado.",
+      "maturity": "Aplicación autoalojable con Docker y servicio comercial; sin prueba PCT.",
+      "integrations": "Docker, webhooks y alertas; opcionalmente modelos locales.",
+      "cost": "Autoalojamiento disponible; precio anunciado en README 8,99 USD/mes para servicio, sujeto a verificación comercial; infraestructura adicional.",
+      "risk": "Respetar condiciones de acceso y límites; verificar cada alerta en fuente original.",
+      "decision": "Evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados el 2026-11-30; sin prueba de implantación",
+      "reviewedAt": "2026-11-30",
+      "evidence": "https://github.com/dgtlmoon/changedetection.io",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "type": "alta de radar",
+          "note": "Candidato descubierto en revisión; no implica creación durante la semana."
+        }
+      ]
     }
   ],
   "mergedRecords": [
@@ -1443,7 +1661,7 @@
       }
     }
   ],
-  "coverage": "Radar tecnológico GitHub independiente de construcción; 73 repositorios. Prioridad informativa, no aprobación de implantación.",
+  "coverage": "Radar tecnológico independiente de construcción; 79 repositorios; evaluación informativa.",
   "reviews": [
     {
       "date": "2026-11-16",
@@ -1539,12 +1757,56 @@
         "https://github.com/specklesystems/specklepy"
       ],
       "notes": "Alta en el radar no equivale a creación del proyecto en esta semana. Se comprobaron licencias de archivos oficiales; sin pruebas PCT ni costes auditados. Las fechas de actividad listadas por organizaciones no prueban versiones."
+    },
+    {
+      "date": "2026-11-30",
+      "periodStart": "2026-11-23",
+      "periodEnd": "2026-11-29",
+      "previousCount": 73,
+      "newCount": 79,
+      "newRepos": [
+        "joniles/mpxj",
+        "OpenAEC-Foundation/open-planner-studio",
+        "tschnorpfeil/docdiff",
+        "PRBonn/kiss-icp",
+        "buildingSMART/IDS",
+        "dgtlmoon/changedetection.io"
+      ],
+      "updatedRepos": [
+        "activepieces/activepieces",
+        "crewAIInc/crewAI",
+        "apify/crawlee",
+        "roboflow/supervision",
+        "pyomo/pyomo",
+        "docling-project/docling"
+      ],
+      "licenseCheckedExisting": 5,
+      "headlines": [
+        "Docling v2.154.0 (26/11): mejoras DOCX, MSG, OCR y límites ZIP.",
+        "Open Planner Studio v2026.48.0 (23/11): candidato para planificación IFC/P6."
+      ],
+      "sources": [
+        "https://github.com/joniles/mpxj",
+        "https://github.com/OpenAEC-Foundation/open-planner-studio",
+        "https://github.com/tschnorpfeil/docdiff",
+        "https://github.com/PRBonn/kiss-icp",
+        "https://github.com/buildingSMART/IDS",
+        "https://github.com/dgtlmoon/changedetection.io",
+        "https://github.com/activepieces/activepieces",
+        "https://github.com/crewAIInc/crewAI",
+        "https://github.com/apify/crawlee",
+        "https://github.com/roboflow/supervision",
+        "https://github.com/pyomo/pyomo",
+        "https://github.com/docling-project/docling/releases/tag/v2.154.0",
+        "https://github.com/OpenAEC-Foundation/open-planner-studio/releases/tag/v2026.48.0"
+      ],
+      "notes": "Inventario completo revisado para evitar duplicados; comprobación externa selectiva, no auditoría integral de cada registro. Sin pruebas de implantación. Las incorporaciones no implican creación esta semana."
     }
   ],
   "lastVerification": {
-    "date": "2026-11-23",
-    "periodStart": "2026-11-16",
-    "periodEnd": "2026-11-22",
-    "method": "GitHub oficial: licencias, repositorios, commits y actividades públicas; cambios de código no equivalen a releases"
+    "date": "2026-11-30",
+    "periodStart": "2026-11-23",
+    "periodEnd": "2026-11-29",
+    "method": "Repositorios oficiales, licencias declaradas y releases; cobertura selectiva."
   }
 }
