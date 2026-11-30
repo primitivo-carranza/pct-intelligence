@@ -9,11 +9,11 @@
       "epc": "EPC por paquete; no confirmado en la fuente consultada",
       "phase": "Construcción; sección NDS2 con canalización civil completada según comunicado 07/04/2026",
       "source": "https://www.amprion.net/Presse/Presse-Detailseite_93057.html",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-11-30",
       "basis": "Fuente pública de promotor. Fechas previstas no equivalen a contratos abiertos.",
       "evidence": "https://www.amprion.net/Presse/Presse-Detailseite_93057.html",
       "id": "projects-8e06f0629c082763",
-      "verificationResult": "Reconsulta 23/11/2026 para la semana 16–22/11: sin cambio de fase acreditado; estado previo conservado, sin contrato nuevo validado."
+      "verificationResult": "Reconsulta 30/11/2026 para 23–29/11: sin cambio global de fase acreditado salvo el hito específico indicado; sin contratación abierta para PCT validada."
     },
     {
       "name": "DolWin4",
@@ -24,11 +24,11 @@
       "epc": "No confirmado en la fuente consultada",
       "phase": "Construcción; puesta en marcha prevista a finales de 2028",
       "source": "https://www.amprion.net/Netzausbau/Unsere-Projekte/DolWin4-und-BorWin4/Projektfortschritt.html",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-11-30",
       "basis": "Fuente pública de promotor. Fechas previstas no equivalen a contratos abiertos.",
       "evidence": "https://www.amprion.net/Netzausbau/Unsere-Projekte/DolWin4-und-BorWin4/Projektfortschritt.html",
       "id": "projects-48b6459fa7ad7a60",
-      "verificationResult": "Reconsulta 23/11/2026 para la semana 16–22/11: sin cambio de fase acreditado; estado previo conservado, sin contrato nuevo validado."
+      "verificationResult": "Reconsulta 30/11/2026 para 23–29/11: sin cambio global de fase acreditado salvo el hito específico indicado; sin contratación abierta para PCT validada."
     },
     {
       "name": "BorWin4",
@@ -39,11 +39,11 @@
       "epc": "No confirmado en la fuente consultada",
       "phase": "Construcción; puesta en marcha prevista a finales de 2028",
       "source": "https://www.amprion.net/Netzausbau/Unsere-Projekte/DolWin4-und-BorWin4/Projektfortschritt.html",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-11-30",
       "basis": "Fuente pública de promotor. Fechas previstas no equivalen a contratos abiertos.",
       "evidence": "https://www.amprion.net/Netzausbau/Unsere-Projekte/DolWin4-und-BorWin4/Projektfortschritt.html",
       "id": "projects-99e0483df9cbd688",
-      "verificationResult": "Reconsulta 23/11/2026 para la semana 16–22/11: sin cambio de fase acreditado; estado previo conservado, sin contrato nuevo validado."
+      "verificationResult": "Reconsulta 30/11/2026 para 23–29/11: sin cambio global de fase acreditado salvo el hito específico indicado; sin contratación abierta para PCT validada."
     },
     {
       "name": "Terminal LNG terrestre Brunsbüttel",
@@ -52,14 +52,17 @@
       "capex": "",
       "owner": "German LNG Terminal GmbH",
       "epc": "CS Gas North (Cobra / Sener); fuente del contratista enlazada en evidencia",
-      "phase": "En construcción; operación prevista en 2027",
+      "phase": "En construcción; air lifting de ambos techos de tanques completado según publicación 26/11/2026; previsión de operación 2027 conservada.",
       "source": "https://germanlng.com/unternehmensprofil/",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-11-30",
       "basis": "Fuente pública de promotor. Fechas previstas no equivalen a contratos abiertos.",
       "evidence": "https://www.ballast-nedam.com/news/2025/construction-contract-for-sea-jetty-brunsbuettel-germany",
       "id": "projects-3504b7f2095eb1d9",
-      "verificationResult": "Reconsulta 23/11/2026 para la semana 16–22/11: sin cambio de fase acreditado; estado previo conservado, sin contrato nuevo validado.",
-      "procurementSource": "https://germanlng.com/ausschreibungen/"
+      "verificationResult": "Hito de montaje confirmado por el promotor; no equivale a tanque terminado ni terminal en servicio.",
+      "procurementSource": "https://germanlng.com/ausschreibungen/",
+      "phasePrevious": "En construcción; operación prevista en 2027",
+      "latestEvidence": "https://germanlng.com/news/",
+      "latestMilestoneDate": "2026-11-26"
     },
     {
       "id": "projects-versmar-everswinkel",
@@ -71,11 +74,12 @@
       "epc": "No confirmado en las fuentes consultadas",
       "phase": "Planificación temprana; terrenos adquiridos, solicitud de permiso prevista en 2032",
       "source": "https://www.amprion.net/Presse/Presse-Detailseite_102529.html",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-11-30",
       "evidence": "Anuncio 20/11/2026; puesta en servicio prevista en 2035. No inicio de obra.",
       "basis": "Investigación pública directa. CAPEX en millones EUR; vacío = desconocido. No implica disponibilidad de contratos.",
       "location": "Al norte de Alverskirchen, Everswinkel (Renania del Norte-Westfalia)",
-      "announcementDate": "2026-11-20"
+      "announcementDate": "2026-11-20",
+      "verificationResult": "Reconsulta 30/11/2026 para 23–29/11: sin cambio global de fase acreditado salvo el hito específico indicado; sin contratación abierta para PCT validada."
     },
     {
       "id": "projects-rhein-main-link",
@@ -87,11 +91,12 @@
       "epc": "No confirmado en las fuentes consultadas",
       "phase": "Planificación del cruce de la Weser; campaña geotécnica anunciada para semana del 23/11",
       "source": "https://www.amprion.net/Presse/Presse-Detailseite_102336.html",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-11-30",
       "evidence": "Publicación 16/11/2026; dos puntos de sondeo cerca de la esclusa Schlüsselburg. No acredita inicio de construcción de toda la conexión.",
       "basis": "Investigación pública directa. CAPEX en millones EUR; vacío = desconocido. No implica disponibilidad de contratos.",
       "location": "Cruce de la Weser cerca de Schlüsselburg, Alemania",
-      "announcementDate": "2026-11-16"
+      "announcementDate": "2026-11-16",
+      "verificationResult": "Reconsulta 30/11/2026 para 23–29/11: sin cambio global de fase acreditado salvo el hito específico indicado; sin contratación abierta para PCT validada."
     },
     {
       "id": "projects-stadorf-bess",
@@ -103,11 +108,12 @@
       "epc": "No confirmado en las fuentes consultadas",
       "phase": "Desarrollo; acuerdo de conexión firmado con TenneT, sin FID acreditada en esta fuente",
       "source": "https://elementsgreen.com/news/elements-green-signs-grid-connection-agreement-with-tennet-germany-for-1-6-gwh-stadorf-battery-storage-project/",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-11-30",
       "evidence": "Anuncio 16/11/2026: 400 MW / 1.600 MWh previstos. Acuerdo de construcción de conexión firmado en octubre; no contrato abierto para PCT.",
       "basis": "Investigación pública directa. CAPEX en millones EUR; vacío = desconocido. No implica disponibilidad de contratos.",
       "location": "Stadorf, Baja Sajonia",
-      "announcementDate": "2026-11-16"
+      "announcementDate": "2026-11-16",
+      "verificationResult": "Reconsulta 30/11/2026 para 23–29/11: sin cambio global de fase acreditado salvo el hito específico indicado; sin contratación abierta para PCT validada."
     },
     {
       "id": "projects-leopoldshoehe-bess",
@@ -119,11 +125,12 @@
       "epc": "No confirmado en las fuentes consultadas",
       "phase": "Financiación de proyecto anunciada; el comunicado jurídico no acredita por sí solo inicio físico de obras",
       "source": "https://www.cliffordchance.com/news/news/2026/11/energy-transition-clifford-chance-advises-voltwise-on-the-financing-of-a-56-mw-battery-storage-project-in-germany.html",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-11-30",
       "evidence": "Publicación 20/11/2026 del asesor de financiación; BESS de 56 MW, deuda a plazo y circulante. Importe no publicado.",
       "basis": "Investigación pública directa. CAPEX en millones EUR; vacío = desconocido. No implica disponibilidad de contratos.",
       "location": "Leopoldshöhe, cerca de Bielefeld, Renania del Norte-Westfalia",
-      "announcementDate": "2026-11-20"
+      "announcementDate": "2026-11-20",
+      "verificationResult": "Reconsulta 30/11/2026 para 23–29/11: sin cambio global de fase acreditado salvo el hito específico indicado; sin contratación abierta para PCT validada."
     },
     {
       "id": "projects-tampere-emethane",
@@ -135,13 +142,74 @@
       "epc": "No confirmado en las fuentes consultadas",
       "phase": "FID y financiación asegurada; inicio de construcción anunciado como inmediato, finalización prevista en 2029",
       "source": "https://ren-gas.com/news/nordic-ren-gas-tampere-project-becomes-worlds-largest-e-methane-facility-to-reach-final-investment-decision/",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-11-30",
       "evidence": "https://www.eib.org/en/press/all/2026-428-finnish-renewable-energy-producer-nordic-ren-gas-to-build-e-methane-plant-in-tampere-with-eib-loan-of-eur60-million",
       "basis": "Investigación pública directa. CAPEX en millones EUR; vacío = desconocido. No implica disponibilidad de contratos.",
       "location": "Tampere, Finlandia",
       "announcementDate": "2026-11-20",
       "capexBasis": "Inversión superior a 300 M€; no valor exacto. Préstamo BEI de 60 M€ es financiación, no CAPEX adicional.",
-      "financeSource": "https://www.eib.org/en/press/all/2026-428-finnish-renewable-energy-producer-nordic-ren-gas-to-build-e-methane-plant-in-tampere-with-eib-loan-of-eur60-million"
+      "financeSource": "https://www.eib.org/en/press/all/2026-428-finnish-renewable-energy-producer-nordic-ren-gas-to-build-e-methane-plant-in-tampere-with-eib-loan-of-eur60-million",
+      "verificationResult": "Reconsulta 30/11/2026 para 23–29/11: sin cambio global de fase acreditado salvo el hito específico indicado; sin contratación abierta para PCT validada.",
+      "latestEvidence": "https://ren-gas.com/news/ren-gas-secures-renewable-electricity-from-towii-renewables-new-finnish-wind-farms-for-tampere-e-methane-plant/",
+      "latestMilestoneDate": "2026-11-26",
+      "latestMilestone": "Dos H2PPA con TOWII para suministro eléctrico; FID ya registrada la semana anterior. No nueva FID."
+    },
+    {
+      "id": "projects-rwe-weisweiler-ccgt",
+      "name": "CCGT Weisweiler",
+      "country": "Alemania",
+      "sector": "Gas / generación eléctrica adaptable a hidrógeno",
+      "capex": "",
+      "owner": "RWE",
+      "epc": "Técnicas Reunidas / TR Power y Ansaldo Energia",
+      "phase": "FID comunicada por EPC; NTP del primero del programa sin sitio identificado",
+      "source": "https://www.tecnicasreunidas.es/tecnicas-reunidas-will-execute-three-hydrogen-ready-combined-cycle-gas-power-plants-for-rwe-in-germany/",
+      "verifiedAt": "2026-11-30",
+      "evidence": "https://www.rwe.com/investor-relations/finanzkalender-und-veroeffentlichungen/news-und-ad-hoc-mitteilungen/news/news-2026-11-03/",
+      "basis": "Comunicado EPC 23/11; EPC originales 2023–2024, sin atribuir NTP individual.",
+      "location": "Weisweiler, Renania del Norte-Westfalia",
+      "aliases": "Weisweiler",
+      "announcementDate": "2026-11-23",
+      "capexBasis": "CAPEX individual desconocido; importe agregado de contratos no distribuido entre plantas.",
+      "fuelBasis": "Preparada para adaptación a H₂; no acredita operación inicial con hidrógeno."
+    },
+    {
+      "id": "projects-rwe-gersteinwerk-ccgt",
+      "name": "CCGT Gersteinwerk (Werne)",
+      "country": "Alemania",
+      "sector": "Gas / generación eléctrica adaptable a hidrógeno",
+      "capex": "",
+      "owner": "RWE",
+      "epc": "Técnicas Reunidas / TR Power y Ansaldo Energia",
+      "phase": "FID comunicada por EPC; NTP del primero del programa sin sitio identificado",
+      "source": "https://www.tecnicasreunidas.es/tecnicas-reunidas-will-execute-three-hydrogen-ready-combined-cycle-gas-power-plants-for-rwe-in-germany/",
+      "verifiedAt": "2026-11-30",
+      "evidence": "https://www.rwe.com/investor-relations/finanzkalender-und-veroeffentlichungen/news-und-ad-hoc-mitteilungen/news/news-2026-11-03/",
+      "basis": "Comunicado EPC 23/11; EPC originales 2023–2024, sin atribuir NTP individual.",
+      "location": "Gersteinwerk; Werne, Renania del Norte-Westfalia",
+      "aliases": "Gersteinwerk; Werne",
+      "announcementDate": "2026-11-23",
+      "capexBasis": "CAPEX individual desconocido; importe agregado de contratos no distribuido entre plantas.",
+      "fuelBasis": "Preparada para adaptación a H₂; no acredita operación inicial con hidrógeno."
+    },
+    {
+      "id": "projects-rwe-voerde-ccgt",
+      "name": "CCGT Voerde",
+      "country": "Alemania",
+      "sector": "Gas / generación eléctrica adaptable a hidrógeno",
+      "capex": "",
+      "owner": "RWE",
+      "epc": "Técnicas Reunidas / TR Power y GE Vernova",
+      "phase": "FID comunicada por EPC; NTP del primero del programa sin sitio identificado",
+      "source": "https://www.tecnicasreunidas.es/tecnicas-reunidas-will-execute-three-hydrogen-ready-combined-cycle-gas-power-plants-for-rwe-in-germany/",
+      "verifiedAt": "2026-11-30",
+      "evidence": "https://www.rwe.com/investor-relations/finanzkalender-und-veroeffentlichungen/news-und-ad-hoc-mitteilungen/news/news-2026-11-03/",
+      "basis": "Comunicado EPC 23/11; EPC originales 2023–2024, sin atribuir NTP individual.",
+      "location": "Voerde, Renania del Norte-Westfalia",
+      "aliases": "Voerde",
+      "announcementDate": "2026-11-23",
+      "capexBasis": "CAPEX individual desconocido; importe agregado de contratos no distribuido entre plantas.",
+      "fuelBasis": "Preparada para adaptación a H₂; no acredita operación inicial con hidrógeno."
     }
   ],
   "signals": [
@@ -367,6 +435,62 @@
       "status": "Publicación 16–22/11/2026; verificada el 23/11/2026",
       "verifiedAt": "2026-11-23",
       "basis": "Fuente primaria; contexto separado de contratos."
+    },
+    {
+      "id": "signals-rwe-tr-activation-2026-11-23",
+      "name": "RWE: activación del programa de tres ciclos combinados",
+      "country": "Alemania",
+      "sector": "Gas / generación eléctrica",
+      "kind": "FID declarada por EPC / primera orden de inicio",
+      "date": "2026-11-23",
+      "source": "https://www.tecnicasreunidas.es/tecnicas-reunidas-will-execute-three-hydrogen-ready-combined-cycle-gas-power-plants-for-rwe-in-germany/",
+      "status": "Novedad del periodo verificada 30/11/2026",
+      "verifiedAt": "2026-11-30",
+      "evidence": "NTP del primero sin identificar sitio; EPC originales en 2023–2024.",
+      "impact": "Hipótesis PCT: cualificar cadena EPC; ninguna licitación abierta para PCT validada.",
+      "basis": "Anuncio nuevo de activación; no nuevas adjudicaciones EPC de 2026."
+    },
+    {
+      "id": "signals-brunsbuettel-roofs-2026-11-26",
+      "name": "Brunsbüttel: elevación de ambos techos LNG completada",
+      "country": "Alemania",
+      "sector": "Gas / LNG",
+      "kind": "Hito de montaje",
+      "date": "2026-11-26",
+      "source": "https://germanlng.com/news/",
+      "status": "Publicación del promotor verificada 30/11/2026",
+      "verifiedAt": "2026-11-30",
+      "evidence": "Elevación del segundo techo completada y soldaduras posteriores iniciadas según German LNG.",
+      "impact": "Hipótesis PCT: cualificar inspección de soldadura y QA/QC mediante EPC, sin paquete abierto acreditado.",
+      "basis": "Hito de construcción; no recepción de tanques ni puesta en servicio."
+    },
+    {
+      "id": "signals-tampere-towii-h2ppa-2026-11-26",
+      "name": "Tampere: dos H2PPA eléctricos con TOWII",
+      "country": "Finlandia",
+      "sector": "Hidrógeno / e-metano",
+      "kind": "Acuerdos de suministro eléctrico",
+      "date": "2026-11-26",
+      "source": "https://ren-gas.com/news/ren-gas-secures-renewable-electricity-from-towii-renewables-new-finnish-wind-farms-for-tampere-e-methane-plant/",
+      "status": "Publicación del promotor verificada 30/11/2026",
+      "verifiedAt": "2026-11-30",
+      "evidence": "Suministro desde Ketunperä y Kopsa III; no segunda FID ni contrato de construcción.",
+      "impact": "Hipótesis PCT: revisar interfaces de automatización y trazabilidad eléctrica RFNBO con paquetes definidos.",
+      "basis": "Fuente del promotor; acuerdo comercial distinto de contratación de PCT."
+    },
+    {
+      "id": "signals-iea-efficiency-2026-11-23",
+      "name": "IEA publica Energy Efficiency 2026",
+      "country": "Internacional",
+      "sector": "Eficiencia energética industrial",
+      "kind": "Informe anual",
+      "date": "2026-11-23",
+      "source": "https://www.iea.org/reports/energy-efficiency-2026",
+      "status": "Publicación verificada 30/11/2026",
+      "verifiedAt": "2026-11-30",
+      "evidence": "Analiza tendencias de eficiencia y demanda, con cobertura sectorial industrial.",
+      "impact": "Hipótesis PCT: contexto para servicios de mejora energética; sin inversión o contrato específico acreditado.",
+      "basis": "Informe sectorial; no nueva norma ni licitación."
     }
   ],
   "competitors": [
@@ -379,6 +503,16 @@
       "notes": "Actor sectorial y posible cadena de suministro; competencia directa con PCT no acreditada. Sin relación comercial confirmada.",
       "basis": "Fuente corporativa pública de 11/11/2026; no evaluación interna.",
       "verifiedAt": "2026-11-16"
+    },
+    {
+      "id": "competitors-tecnicas-reunidas-tr-power",
+      "name": "Técnicas Reunidas / TR Power",
+      "country": "España",
+      "specialty": "EPC de ciclos combinados",
+      "source": "https://www.tecnicasreunidas.es/tecnicas-reunidas-will-execute-three-hydrogen-ready-combined-cycle-gas-power-plants-for-rwe-in-germany/",
+      "notes": "Actor EPC en proyectos alemanes; posible cadena de suministro. Competencia directa con PCT y relación comercial no acreditadas.",
+      "basis": "Comunicado público del EPC 23/11/2026, no evaluación interna.",
+      "verifiedAt": "2026-11-30"
     }
   ],
   "clients": [
@@ -443,6 +577,17 @@
       "status": "Cuenta objetivo potencial; relación comercial no acreditada",
       "verifiedAt": "2026-11-23",
       "basis": "Cuenta asociada a proyecto público; país de obra, no inferencia desde un contacto."
+    },
+    {
+      "id": "clients-rwe",
+      "name": "RWE",
+      "country": "Alemania",
+      "sector": "Generación eléctrica / gas",
+      "contact": "Compras corporativas por cualificar; sin contacto personal",
+      "source": "https://www.rwe.com/investor-relations/finanzkalender-und-veroeffentlichungen/news-und-ad-hoc-mitteilungen/news/news-2026-11-03/",
+      "status": "Cuenta objetivo potencial; relación comercial no acreditada",
+      "basis": "Promotor de las tres plantas; comunicado histórico 03/11 usado como contexto.",
+      "verifiedAt": "2026-11-30"
     }
   ],
   "opportunities": [
@@ -489,11 +634,12 @@
       "value": "",
       "phase": "Hipótesis de prospección; no es licitación ni contrato confirmado",
       "owner": "Por asignar",
-      "next": "Consultar DTVP para compras del promotor y cualificar paquetes de obra con CS Gas North S.L. No se ha identificado una licitación concreta abierta para PCT.",
+      "next": "Cualificar con CS Gas North servicios de inspección de soldadura, QA/QC y pruebas tras elevación de techos; consultar DTVP. No paquete abierto acreditado.",
       "source": "https://germanlng.com/unternehmensprofil/",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-30",
       "id": "opportunities-1b868986d9072a15",
-      "evidence": "https://germanlng.com/ausschreibungen/"
+      "evidence": "https://germanlng.com/ausschreibungen/",
+      "latestEvidence": "https://germanlng.com/news/"
     },
     {
       "id": "opportunities-versmar-everswinkel",
@@ -555,10 +701,50 @@
       "value": "",
       "phase": "Hipótesis de prospección; contratación concreta no acreditada",
       "owner": "Por asignar",
-      "next": "Prioridad de cualificación: identificar EPC y paquetes de montaje, QA/QC y commissioning; no contrato para PCT acreditado.",
+      "next": "Identificar EPC y paquetes de montaje/commissioning; revisar interfaces de control y trazabilidad del suministro H2PPA. Sin demanda de PCT acreditada.",
       "source": "https://ren-gas.com/news/nordic-ren-gas-tampere-project-becomes-worlds-largest-e-methane-facility-to-reach-final-investment-decision/",
-      "verifiedAt": "2026-11-23",
-      "basis": "Inferencia comercial a partir de investigación pública, sin evaluación interna."
+      "verifiedAt": "2026-11-30",
+      "basis": "Inferencia comercial a partir de investigación pública, sin evaluación interna.",
+      "latestEvidence": "https://ren-gas.com/news/ren-gas-secures-renewable-electricity-from-towii-renewables-new-finnish-wind-farms-for-tampere-e-methane-plant/"
+    },
+    {
+      "id": "opportunities-rwe-weisweiler-ccgt",
+      "name": "Cualificar servicios para CCGT Weisweiler",
+      "country": "Alemania",
+      "client": "RWE / Técnicas Reunidas / TR Power y Ansaldo Energia",
+      "value": "",
+      "phase": "Hipótesis de prospección; sin paquete abierto acreditado",
+      "owner": "Por asignar",
+      "next": "Identificar requisitos y paquetes del EPC para ingeniería, supervisión, QA/QC y commissioning. Confirmar sitio y alcance de cada NTP.",
+      "source": "https://www.tecnicasreunidas.es/tecnicas-reunidas-will-execute-three-hydrogen-ready-combined-cycle-gas-power-plants-for-rwe-in-germany/",
+      "verifiedAt": "2026-11-30",
+      "basis": "Inferencia comercial pública; no contrato ni demanda de personal para PCT confirmados."
+    },
+    {
+      "id": "opportunities-rwe-gersteinwerk-ccgt",
+      "name": "Cualificar servicios para CCGT Gersteinwerk (Werne)",
+      "country": "Alemania",
+      "client": "RWE / Técnicas Reunidas / TR Power y Ansaldo Energia",
+      "value": "",
+      "phase": "Hipótesis de prospección; sin paquete abierto acreditado",
+      "owner": "Por asignar",
+      "next": "Identificar requisitos y paquetes del EPC para ingeniería, supervisión, QA/QC y commissioning. Confirmar sitio y alcance de cada NTP.",
+      "source": "https://www.tecnicasreunidas.es/tecnicas-reunidas-will-execute-three-hydrogen-ready-combined-cycle-gas-power-plants-for-rwe-in-germany/",
+      "verifiedAt": "2026-11-30",
+      "basis": "Inferencia comercial pública; no contrato ni demanda de personal para PCT confirmados."
+    },
+    {
+      "id": "opportunities-rwe-voerde-ccgt",
+      "name": "Cualificar servicios para CCGT Voerde",
+      "country": "Alemania",
+      "client": "RWE / Técnicas Reunidas / TR Power y GE Vernova",
+      "value": "",
+      "phase": "Hipótesis de prospección; sin paquete abierto acreditado",
+      "owner": "Por asignar",
+      "next": "Identificar requisitos y paquetes del EPC para ingeniería, supervisión, QA/QC y commissioning. Confirmar sitio y alcance de cada NTP.",
+      "source": "https://www.tecnicasreunidas.es/tecnicas-reunidas-will-execute-three-hydrogen-ready-combined-cycle-gas-power-plants-for-rwe-in-germany/",
+      "verifiedAt": "2026-11-30",
+      "basis": "Inferencia comercial pública; no contrato ni demanda de personal para PCT confirmados."
     }
   ],
   "sources": [
@@ -569,8 +755,8 @@
       "source": "https://www.amprion.net/",
       "frequency": "Semanal",
       "id": "sources-87b3100cc5afffe5",
-      "status": "Consultados proyectos y prensa; añadidos Versmar y Rhein-Main-Link. Sin cambio semanal de fase acreditado en las 3 obras iniciales de Amprion.",
-      "verifiedAt": "2026-11-23"
+      "status": "Reconsulta 30/11: A-Nord, DolWin4/BorWin4, Versmar y Rhein-Main-Link sin cambio global semanal acreditado.",
+      "verifiedAt": "2026-11-30"
     },
     {
       "name": "TenneT Germany · proyectos y comunicados",
@@ -579,8 +765,8 @@
       "source": "https://www.tennet-ir.eu/en",
       "frequency": "Semanal",
       "id": "sources-c4ea99b6552a4e13",
-      "status": "IR accesible; proyectos/compras en tennet.eu restringidos. Acuerdo Stadorf contrastado directamente con el promotor.",
-      "verifiedAt": "2026-11-23"
+      "status": "IR accesible; compras/proyectos tennet.eu restringidos. Cobertura parcial.",
+      "verifiedAt": "2026-11-30"
     },
     {
       "name": "German LNG Terminal GmbH · proyectos y comunicados",
@@ -589,8 +775,8 @@
       "source": "https://germanlng.com/unternehmensprofil/",
       "frequency": "Semanal",
       "id": "sources-e4ff8e789e20c0b8",
-      "status": "Perfil y noticias consultados; sin novedad semanal acreditada del terminal terrestre.",
-      "verifiedAt": "2026-11-23"
+      "status": "Noticias consultadas; incorporado montaje del segundo techo LNG publicado 26/11.",
+      "verifiedAt": "2026-11-30"
     },
     {
       "name": "IEA · informes de energía",
@@ -598,9 +784,9 @@
       "kind": "Organismo sectorial",
       "source": "https://www.iea.org/reports",
       "frequency": "Semanal",
-      "status": "Informes WEO 19/11 y riesgos meteorológicos 18/11 consultados. Publicación del 23/11 fuera del periodo.",
+      "status": "Energy Efficiency 2026, publicado 23/11, consultado.",
       "id": "sources-db8599a2da098fa9",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "name": "TED · licitaciones europeas",
@@ -608,9 +794,9 @@
       "kind": "Contratación pública",
       "source": "https://ted.europa.eu/",
       "frequency": "Semanal",
-      "status": "Portal y aviso 799180-2026 bloqueados por comprobación antirrobot JavaScript. Soltau detectado en fuentes secundarias, pendiente de validar en el original.",
+      "status": "Aviso 799180-2026 sigue bloqueado por comprobación JavaScript antirrobot; Soltau pendiente de lectura oficial.",
       "id": "sources-7a44b0e645ddeace",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "id": "sources-h2cast",
@@ -649,8 +835,8 @@
       "kind": "Compras de promotor",
       "source": "https://germanlng.com/ausschreibungen/",
       "frequency": "Semanal",
-      "status": "Compras consultadas; se mantiene vía DTVP / CS Gas North. Sin paquete concreto abierto validado.",
-      "verifiedAt": "2026-11-23"
+      "status": "Ruta DTVP / CS Gas North reconsultada; sin paquete abierto concreto validado.",
+      "verifiedAt": "2026-11-30"
     },
     {
       "id": "sources-elements-green",
@@ -659,8 +845,8 @@
       "kind": "Promotor",
       "source": "https://elementsgreen.com/news/elements-green-signs-grid-connection-agreement-with-tennet-germany-for-1-6-gwh-stadorf-battery-storage-project/",
       "frequency": "Semanal",
-      "status": "Fuente pública primaria consultada 23/11/2026",
-      "verifiedAt": "2026-11-23"
+      "status": "Reconsulta del anuncio Stadorf 16/11; no FID nueva semanal acreditada.",
+      "verifiedAt": "2026-11-30"
     },
     {
       "id": "sources-ren-gas",
@@ -669,8 +855,9 @@
       "kind": "Promotor",
       "source": "https://ren-gas.com/news/nordic-ren-gas-tampere-project-becomes-worlds-largest-e-methane-facility-to-reach-final-investment-decision/",
       "frequency": "Semanal",
-      "status": "Fuente pública primaria consultada 23/11/2026",
-      "verifiedAt": "2026-11-23"
+      "status": "Incorporados H2PPA de Tampere 26/11; FID 20/11 conservada como histórico.",
+      "verifiedAt": "2026-11-30",
+      "latestEvidence": "https://ren-gas.com/news/ren-gas-secures-renewable-electricity-from-towii-renewables-new-finnish-wind-farms-for-tampere-e-methane-plant/"
     },
     {
       "id": "sources-eib",
@@ -699,8 +886,28 @@
       "kind": "Asesor de financiación",
       "source": "https://www.cliffordchance.com/news/news/2026/11/energy-transition-clifford-chance-advises-voltwise-on-the-financing-of-a-56-mw-battery-storage-project-in-germany.html",
       "frequency": "Semanal",
-      "status": "Fuente pública primaria consultada 23/11/2026",
-      "verifiedAt": "2026-11-23"
+      "status": "Reconsulta de financiación Leopoldshöhe 20/11; sin hito semanal nuevo acreditado.",
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "id": "sources-tecnicas-reunidas",
+      "name": "Técnicas Reunidas · programa RWE",
+      "country": "Alemania",
+      "kind": "EPC",
+      "source": "https://www.tecnicasreunidas.es/tecnicas-reunidas-will-execute-three-hydrogen-ready-combined-cycle-gas-power-plants-for-rwe-in-germany/",
+      "frequency": "Semanal",
+      "status": "Comunicado 23/11/2026 consultado; separar NTP de EPC histórico.",
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "id": "sources-rwe",
+      "name": "RWE · generación flexible",
+      "country": "Alemania",
+      "kind": "Promotor",
+      "source": "https://www.rwe.com/investor-relations/finanzkalender-und-veroeffentlichungen/news-und-ad-hoc-mitteilungen/news/news-2026-11-03/",
+      "frequency": "Semanal",
+      "status": "Fuente de 03/11/2026 usada como contexto de promotor/ubicaciones, no noticia nueva.",
+      "verifiedAt": "2026-11-30"
     }
   ],
   "reviews": [
@@ -742,11 +949,26 @@
       "verifiedAt": "2026-11-23",
       "limitations": "TenneT proyectos/compras restringidos; TED exige verificación JavaScript. Soltau solo pista secundaria excluida de contratos confirmados. Sin señales nuevas de robótica con fuente primaria suficiente; no se repite boletín específico. GeZero (22/10) excluido de novedades semanales. Competidores sin novedades verificadas.",
       "counts": "projects +5/~4; signals +8/~0; competitors +0/~0; clients +3/~0; opportunities +5/~0; sources +5/~6; reviews +1/~0. Actualizaciones incluyen reverificación."
+    },
+    {
+      "id": "reviews-weekly-2026-11-23-2026-11-29",
+      "name": "Revisión semanal · 23–29/11/2026",
+      "summary": "Tres proyectos RWE incorporados por anuncio EPC de FID y NTP inicial. Cuatro señales nuevas: RWE, techos LNG Brunsbüttel, H2PPA Tampere e informe IEA. Brunsbüttel registra hito de montaje y Tampere hito comercial, conservando IDs. Sin contratación abierta para PCT validada.",
+      "actions": "Cualificar cadena EPC de RWE y QA/QC de Brunsbüttel; confirmar NTP por emplazamiento. En Tampere verificar paquetes e interfaces. Reintentar aviso Soltau en fuente oficial.",
+      "owner": "Vigilancia pública",
+      "source": "https://primitivo-carranza.github.io/pct-intelligence/data/weekly-feed.json",
+      "periodStart": "2026-11-23",
+      "periodEnd": "2026-11-29",
+      "verifiedAt": "2026-11-30",
+      "status": "Investigación completada con cobertura parcial documentada",
+      "coverage": "23/11/2026 00:00–29/11/2026 23:59 Europe/Berlin. Revisión previa hasta 22/11 y boletín previo comprobados; sin semanas omitidas. Alemania y Finlandia; histórico completo por países pendiente.",
+      "limitations": "TenneT compras/proyectos restringidos; TED 799180-2026 exige antirrobot JavaScript. Sin novedades verificadas en robótica/inspección del periodo; no repetir lanzamientos de octubre. Sin nueva normativa, nuevos BESS, grandes consumos o CCUS maduros acreditados en esta revisión. NTP RWE individual no identificado; fechas exactas de FID no publicadas en comunicado.",
+      "counts": "projects +3/~9; signals +4/~0; competitors +1/~0; clients +1/~0; opportunities +3/~2; sources +2/~9; reviews +1/~0. Actualizaciones incluyen reverificación."
     }
   ],
   "schemaVersion": 2,
-  "generatedAt": "2026-11-23T08:16:08Z",
+  "generatedAt": "2026-11-30T07:20:19Z",
   "methodology": "Investigación pública primaria de infraestructuras e industria; hechos separados de hipótesis comerciales. Señales breves de inspección industrial sin sustituir el boletín independiente del robo-inspector.",
-  "coverage": "Semana 16–22/11/2026 Europe/Berlin; verificación 23/11/2026. Alemania y ampliación a Finlandia por FID de Tampere. Cinco proyectos incorporados y ocho señales; cuatro obras iniciales sin cambio de fase acreditado. Sin licitación abierta para PCT validada; TenneT/TED parcialmente inaccesibles. Histórico completo por países pendiente.",
+  "coverage": "Semana 23–29/11/2026 Europe/Berlin, comprobada 30/11. Alemania: tres CCGT RWE añadidos y hito de montaje LNG; Finlandia: H2PPA de Tampere, FID anterior conservada. Cuatro señales nuevas; TED/TenneT parcialmente restringidos. Sin contratos abiertos para PCT validados. Histórico completo por países pendiente; datos privados locales conservados.",
   "historyStatus": "Base pública; no representa el histórico completo de PCT."
 }
