@@ -355,6 +355,15 @@
       "source": "https://roboticsregistry.net/all-companies",
       "frequency": "Semanal",
       "status": "Fuente candidata: verificar actualizaciones y cada ficha antes de crear señales"
+    },
+    {
+      "id": "robot-source-house-of-ai-hamburg",
+      "name": "House of AI Hamburg · Agenda oficial",
+      "country": "Alemania",
+      "kind": "Agenda de IA y tecnología en Hamburgo",
+      "source": "https://www.house-of-ai.org/de/events/",
+      "frequency": "Semanal",
+      "status": "Contrastar fecha, lugar y condiciones de inscripción con el organizador de cada evento."
     }
   ],
   "reviews": [
@@ -544,6 +553,17 @@
       "meetingNotes": "",
       "projectIdeas": "",
       "owner": ""
+    },
+    {
+      "id": "inst-house-of-ai-hamburg",
+      "name": "House of AI Hamburg",
+      "type": "Ecosistema tecnológico",
+      "city": "Hamburgo",
+      "country": "Alemania",
+      "specialty": "Comunidad de fundadores, eventos de IA y laboratorio de IA física para miembros",
+      "priority": "Alta",
+      "source": "https://www.house-of-ai.org/",
+      "opportunity": "Demostraciones y encuentros para explorar colaboraciones"
     }
   ],
   "people": [
@@ -1320,6 +1340,19 @@
       "frequency": "Recurrente; confirmar edición",
       "attendance": "Por evaluar",
       "notes": "Evento candidato; sede, fecha y programa pendientes de comprobación."
+    },
+    {
+      "id": "event-luma-zeu0em8s",
+      "name": "Robotics & Physical AI Club",
+      "location": "Absolute Software GmbH, Jungfernstieg 49, 5.ª planta, Hamburgo",
+      "specialty": "IA física, demostraciones de hardware y robótica",
+      "nextDate": "10/12/2026, 18:00–22:00 CET",
+      "source": "https://luma.com/zeu0em8s",
+      "interest": "Conocer equipos de robótica, sensórica y automatización industrial",
+      "priority": "Alta",
+      "frequency": "Edición confirmada",
+      "attendance": "Inscripción en Luma",
+      "notes": "Fecha y hora según ARIC; lugar según la ficha del organizador. https://aric-hamburg.de/events/robotics-physical-ai-club/"
     }
   ],
   "journals": [
