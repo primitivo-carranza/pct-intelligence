@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30",
-  "status": "Revisión semanal 2026-11-30: 6 incorporaciones, 6 registros existentes actualizados; 79 tecnologías. Verificación selectiva en fuentes oficiales.",
+  "generatedAt": "2026-12-07",
+  "status": "Revisión semanal 2026-12-07: 8 incorporaciones, 7 registros existentes actualizados; 87 tecnologías. Verificación selectiva en fuentes oficiales.",
   "records": [
     {
       "id": "infiniflow/ragflow",
@@ -41,14 +41,14 @@
       "utility": "Extracción de tablas y datos de licitaciones",
       "url": "https://github.com/docling-project/docling",
       "priority": "Alta",
-      "verification": "URL y licencia comprobadas 2026-11-16; viabilidad técnica/comercial pendiente",
+      "verification": "Actividad publicada contrastada 2026-12-07; rendimiento e integración no probados.",
       "license": "MIT",
-      "activity": "v2.154.0 publicada el 26/11/2026: mejoras en lectura de correos MSG, numeración DOCX y OCR; límites para expansión ZIP.",
+      "activity": "v2.155.0 (30/11/2026): nuevos presets Granite Docling V2 y conservación de celdas de línea; v2.156.0 (02/12/2026): preset VLM por defecto de 500M y ajustes de serialización y ecuaciones.",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-30",
+      "reviewedAt": "2026-12-07",
       "licenseSource": "https://github.com/docling-project/docling/blob/main/LICENSE",
-      "evidence": "https://github.com/docling-project/docling/releases/tag/v2.154.0",
+      "evidence": "https://github.com/docling-project/docling/releases",
       "integrations": "Ingesta multiformato de documentación EPC: verificar .msg, diapositivas, tablas, extracción multilingüe y API en piloto",
       "risk": "Validar OCR, tablas, notas y referencias con documentos EPC reales",
       "history": [
@@ -68,9 +68,22 @@
           "previousActivity": "Commits confirmados los días 2026-11-20 y 2026-11-22; no equivalen a nueva versión",
           "note": "v2.154.0 publicada el 26/11/2026: mejoras en lectura de correos MSG, numeración DOCX y OCR; límites para expansión ZIP.",
           "source": "https://github.com/docling-project/docling/releases/tag/v2.154.0"
+        },
+        {
+          "date": "2026-12-07",
+          "type": "release",
+          "previousActivity": "v2.154.0 publicada el 26/11/2026: mejoras en lectura de correos MSG, numeración DOCX y OCR; límites para expansión ZIP.",
+          "note": "v2.155.0 (30/11/2026): nuevos presets Granite Docling V2 y conservación de celdas de línea; v2.156.0 (02/12/2026): preset VLM por defecto de 500M y ajustes de serialización y ecuaciones.",
+          "source": "https://github.com/docling-project/docling/releases"
+        },
+        {
+          "date": "2026-12-07",
+          "type": "seguimiento",
+          "note": "Validar precisión de tablas y modelos VLM en corpus de prueba antes de migrar.",
+          "source": "https://github.com/docling-project/docling/releases"
         }
       ],
-      "lastWeekFinding": "2026-11-20: tracks de transcripciones de audio/vídeo y medios de diapositivas, mejora jerarquía de títulos multilingüe; 2026-11-22: corrección de UnicodeDecodeError en .msg."
+      "lastWeekFinding": "v2.155.0 (30/11/2026): nuevos presets Granite Docling V2 y conservación de celdas de línea; v2.156.0 (02/12/2026): preset VLM por defecto de 500M y ajustes de serialización y ecuaciones."
     },
     {
       "id": "microsoft/graphrag",
@@ -257,12 +270,22 @@
       "utility": "Extracción estructurada de ofertas",
       "url": "https://github.com/Unstructured-IO/unstructured",
       "priority": "Por evaluar",
-      "verification": "Pendiente de verificar",
-      "license": "Pendiente",
+      "verification": "Licencia del repositorio contrastada 2026-12-07; integración y costes pendientes.",
+      "license": "Apache-2.0",
       "activity": "Pendiente",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "licencia",
+          "previousLicense": "Pendiente",
+          "note": "Licencia declarada del repositorio contrastada; dependencias y despliegue pendientes.",
+          "source": "https://github.com/Unstructured-IO/unstructured/blob/main/LICENSE.md"
+        }
+      ],
+      "licenseSource": "https://github.com/Unstructured-IO/unstructured/blob/main/LICENSE.md"
     },
     {
       "id": "zilliztech/milvus",
@@ -285,12 +308,22 @@
       "utility": "Prototipos de búsqueda semántica",
       "url": "https://github.com/chroma-core/chroma",
       "priority": "Por evaluar",
-      "verification": "Pendiente de verificar",
-      "license": "Pendiente",
+      "verification": "Licencia del repositorio contrastada 2026-12-07; integración y costes pendientes.",
+      "license": "Apache-2.0",
       "activity": "Pendiente",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "licencia",
+          "previousLicense": "Pendiente",
+          "note": "Licencia declarada del repositorio contrastada; dependencias y despliegue pendientes.",
+          "source": "https://github.com/chroma-core/chroma/blob/main/LICENSE"
+        }
+      ],
+      "licenseSource": "https://github.com/chroma-core/chroma/blob/main/LICENSE"
     },
     {
       "id": "microsoft/semantic-kernel",
@@ -299,12 +332,22 @@
       "utility": "Integración empresarial de asistentes",
       "url": "https://github.com/microsoft/semantic-kernel",
       "priority": "Por evaluar",
-      "verification": "Pendiente de verificar",
-      "license": "Pendiente",
+      "verification": "Licencia del repositorio contrastada 2026-12-07; integración y costes pendientes.",
+      "license": "MIT",
       "activity": "Pendiente",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "licencia",
+          "previousLicense": "Pendiente",
+          "note": "Licencia declarada del repositorio contrastada; dependencias y despliegue pendientes.",
+          "source": "https://github.com/microsoft/semantic-kernel/blob/main/LICENSE"
+        }
+      ],
+      "licenseSource": "https://github.com/microsoft/semantic-kernel/blob/main/LICENSE"
     },
     {
       "id": "n8n-io/n8n",
@@ -772,12 +815,22 @@
       "utility": "Simulación robótica",
       "url": "https://github.com/google-deepmind/mujoco",
       "priority": "Por evaluar",
-      "verification": "Pendiente de verificar",
-      "license": "Pendiente",
+      "verification": "Licencia del repositorio contrastada 2026-12-07; integración y costes pendientes.",
+      "license": "Apache-2.0",
       "activity": "Pendiente",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-07",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "licencia",
+          "previousLicense": "Pendiente",
+          "note": "Licencia declarada del repositorio contrastada; dependencias y despliegue pendientes.",
+          "source": "https://github.com/google-deepmind/mujoco"
+        }
+      ],
+      "licenseSource": "https://github.com/google-deepmind/mujoco"
     },
     {
       "id": "isaac-sim/IsaacLab",
@@ -814,22 +867,36 @@
       "utility": "Mediciones IFC para ofertas",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell",
       "priority": "Alta",
-      "verification": "URL y licencia comprobadas 2026-11-16; viabilidad técnica/comercial pendiente",
+      "verification": "Actividad publicada contrastada 2026-12-07; rendimiento e integración no probados.",
       "license": "LGPL-3.0 (biblioteca; verificar componentes)",
-      "activity": "Repositorio con actividad pública 2026-11-11",
+      "activity": "Bonsai 0.9.1 alpha: compilaciones inestables publicadas el 01, 02 y 06/12/2026; no son versiones estables de IfcOpenShell.",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-07",
       "licenseSource": "https://github.com/IfcOpenShell/IfcOpenShell",
-      "evidence": "https://github.com/IfcOpenShell/IfcOpenShell/discussions/9759",
+      "evidence": "https://github.com/IfcOpenShell/IfcOpenShell/releases/",
       "risk": "Analizar licencias de componentes y add-ons aparte de la biblioteca",
       "history": [
         {
           "date": "2026-11-16",
           "type": "revisión",
           "note": "Verificación pública de repositorio, licencia y aplicabilidad a PCT; sin prueba de integración ni coste acreditado."
+        },
+        {
+          "date": "2026-12-07",
+          "type": "release",
+          "previousActivity": "Repositorio con actividad pública 2026-11-11",
+          "note": "Bonsai 0.9.1 alpha: compilaciones inestables publicadas el 01, 02 y 06/12/2026; no son versiones estables de IfcOpenShell.",
+          "source": "https://github.com/IfcOpenShell/IfcOpenShell/releases/"
+        },
+        {
+          "date": "2026-12-07",
+          "type": "seguimiento",
+          "note": "Mantener las versiones de producción fijadas; evaluar alpha solo en pruebas.",
+          "source": "https://github.com/IfcOpenShell/IfcOpenShell/releases/"
         }
-      ]
+      ],
+      "lastWeekFinding": "Bonsai 0.9.1 alpha: compilaciones inestables publicadas el 01, 02 y 06/12/2026; no son versiones estables de IfcOpenShell."
     },
     {
       "id": "opensourceBIM/BIMserver",
@@ -1298,11 +1365,11 @@
     {
       "id": "docling-project/docling.rs",
       "url": "https://github.com/docling-project/docling.rs",
-      "verification": "URL y licencia comprobadas 2026-11-16; validación EPC y económica pendiente",
+      "verification": "Actividad publicada contrastada 2026-12-07; rendimiento e integración no probados.",
       "cost": "Coste de desarrollo/despliegue no evaluado",
       "maturity": "Repositorio público activo; sin piloto PCT",
       "decision": "Evaluar mediante prueba técnica",
-      "reviewedAt": "2026-11-16",
+      "reviewedAt": "2026-12-07",
       "repo": "docling-project/docling.rs",
       "category": "Documentos e IA EPC",
       "utility": "Extracción de documentos y tablas en Rust; prototipo de ingesta de contratos y especificaciones con menor dependencia de servicios externos",
@@ -1310,14 +1377,27 @@
       "license": "MIT",
       "licenseSource": "https://github.com/docling-project/docling.rs/blob/master/LICENSE",
       "integrations": "Rust y FFI (validar API en piloto)",
-      "activity": "Versión v2.82.1 publicada 2026-11-12; corrección de tablas PDF sin celdas en capa textual",
-      "lastWeekFinding": "2026-11-12: release v2.82.1; conservación de tablas PDF sin texto incrustado y su pie",
+      "activity": "v2.100.1 (05/12/2026): ajustes de documentación y sincronización; no acredita mejoras funcionales de extracción.",
+      "lastWeekFinding": "v2.100.1 (05/12/2026): ajustes de documentación y sincronización; no acredita mejoras funcionales de extracción.",
       "evidence": "https://github.com/docling-project/docling.rs/releases",
       "history": [
         {
           "date": "2026-11-16",
           "type": "alta",
           "note": "Verificación pública de repositorio, licencia y aplicabilidad a PCT; sin prueba de integración ni coste acreditado."
+        },
+        {
+          "date": "2026-12-07",
+          "type": "release",
+          "previousActivity": "Versión v2.82.1 publicada 2026-11-12; corrección de tablas PDF sin celdas en capa textual",
+          "note": "v2.100.1 (05/12/2026): ajustes de documentación y sincronización; no acredita mejoras funcionales de extracción.",
+          "source": "https://github.com/docling-project/docling.rs/releases"
+        },
+        {
+          "date": "2026-12-07",
+          "type": "seguimiento",
+          "note": "Evaluar compatibilidad de bindings antes de adoptar.",
+          "source": "https://github.com/docling-project/docling.rs/releases"
         }
       ]
     },
@@ -1636,6 +1716,222 @@
           "note": "Candidato descubierto en revisión; no implica creación durante la semana."
         }
       ]
+    },
+    {
+      "id": "ocrmypdf/OCRmyPDF",
+      "repo": "ocrmypdf/OCRmyPDF",
+      "category": "Documentos e IA EPC",
+      "utility": "Crear una capa de texto buscable en pliegos escaneados, actas y contratos sin sustituir el original.",
+      "url": "https://github.com/ocrmypdf/OCRmyPDF",
+      "priority": "Por evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados 2026-12-07; integración, madurez industrial y coste total pendientes de validación.",
+      "license": "MPL-2.0 (núcleo; otros componentes con distintas licencias)",
+      "activity": "v17.15.0, 05/12/2026: conserva formularios interactivos en salida automática cuando no se fuerza PDF/A.",
+      "cost": "Código abierto; infraestructura y soporte comercial no cotizados.",
+      "decision": "Evaluar",
+      "reviewedAt": "2026-12-07",
+      "licenseSource": "https://github.com/ocrmypdf/OCRmyPDF",
+      "evidence": "https://github.com/ocrmypdf/OCRmyPDF/releases/tag/v17.15.0",
+      "integrations": "CLI/Python, OCR previo a Docling; validar alemán, tablas y conservación de formularios.",
+      "maturity": "Software con releases versionadas; idoneidad EPC no probada.",
+      "risk": "Conservar original y firma digital; probar PDF/A y formularios; revisar licencias de dependencias.",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "alta",
+          "note": "Incorporación documental basada en fuentes públicas; no implica creación esta semana ni ensayo funcional.",
+          "source": "https://github.com/ocrmypdf/OCRmyPDF/releases/tag/v17.15.0"
+        }
+      ]
+    },
+    {
+      "id": "py-pdf/pypdf",
+      "repo": "py-pdf/pypdf",
+      "category": "Documentos e IA EPC",
+      "utility": "Separar y unir expedientes PDF, identificar anexos y preparar páginas para extracción contractual.",
+      "url": "https://github.com/py-pdf/pypdf",
+      "priority": "Por evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados 2026-12-07; integración, madurez industrial y coste total pendientes de validación.",
+      "license": "BSD-3-Clause (texto de licencia con tres condiciones)",
+      "activity": "v7.3.0, 06/12/2026: mejoras de lectura, transformación de páginas e imágenes JPEG; correcciones de extracción.",
+      "cost": "Código abierto; coste operativo no evaluado.",
+      "decision": "Evaluar",
+      "reviewedAt": "2026-12-07",
+      "licenseSource": "https://github.com/py-pdf/pypdf/blob/main/LICENSE",
+      "evidence": "https://github.com/py-pdf/pypdf/releases",
+      "integrations": "Biblioteca Python complementaria a OCR y extracción documental.",
+      "maturity": "Biblioteca con releases versionadas; sin prueba EPC.",
+      "risk": "No sustituye OCR; validar PDFs complejos y firmas antes de modificar copias.",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "alta",
+          "note": "Incorporación documental basada en fuentes públicas; no implica creación esta semana ni ensayo funcional.",
+          "source": "https://github.com/py-pdf/pypdf/releases"
+        }
+      ]
+    },
+    {
+      "id": "buildingSMART/BCF-API",
+      "repo": "buildingSMART/BCF-API",
+      "category": "BIM y construcción",
+      "utility": "Definir intercambio interoperable de incidencias, observaciones y coordinación BIM entre aplicaciones.",
+      "url": "https://github.com/buildingSMART/BCF-API",
+      "priority": "Por evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados 2026-12-07; integración, madurez industrial y coste total pendientes de validación.",
+      "license": "CC BY-ND 4.0 (especificación, no licencia de una implementación)",
+      "activity": "Documentación BCF REST API 3.0 consultada; no se ha verificado un lanzamiento esta semana.",
+      "cost": "Especificación pública; coste de implementación no evaluado.",
+      "decision": "Evaluar",
+      "reviewedAt": "2026-12-07",
+      "licenseSource": "https://github.com/buildingSMART/BCF-API/blob/release_3_0/LICENSE",
+      "evidence": "https://github.com/buildingSMART/BCF-API",
+      "integrations": "API REST BCF; diseñar integración de incidencias enlazadas a objetos IFC.",
+      "maturity": "Especificación versionada; no es una aplicación ejecutable.",
+      "risk": "Distinguir licencia de documentación y código propio; verificar compatibilidad de servidores BCF.",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "alta",
+          "note": "Incorporación documental basada en fuentes públicas; no implica creación esta semana ni ensayo funcional.",
+          "source": "https://github.com/buildingSMART/BCF-API"
+        }
+      ]
+    },
+    {
+      "id": "PyPSA/linopy",
+      "repo": "PyPSA/linopy",
+      "category": "Planificación y analítica",
+      "utility": "Modelar restricciones y optimizar costes, capacidad y asignación de recursos por periodo.",
+      "url": "https://github.com/PyPSA/linopy",
+      "priority": "Por evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados 2026-12-07; integración, madurez industrial y coste total pendientes de validación.",
+      "license": "MIT",
+      "activity": "v0.10.1 visible en releases (21/10); no se ha verificado novedad semanal.",
+      "cost": "Código abierto; solvers y cómputo pueden tener costes adicionales.",
+      "decision": "Evaluar",
+      "reviewedAt": "2026-12-07",
+      "licenseSource": "https://github.com/PyPSA/linopy/blob/master/LICENSE.txt",
+      "evidence": "https://github.com/PyPSA/linopy/releases",
+      "integrations": "Python y modelos lineales; admite HiGHS, CBC y otros solvers instalados aparte.",
+      "maturity": "Versiones 0.x; evaluar migración y estabilidad.",
+      "risk": "Validar formulación y licencias del solver; no equivale a planificador CPM.",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "alta",
+          "note": "Incorporación documental basada en fuentes públicas; no implica creación esta semana ni ensayo funcional.",
+          "source": "https://github.com/PyPSA/linopy/releases"
+        }
+      ]
+    },
+    {
+      "id": "koide3/glim",
+      "repo": "koide3/glim",
+      "category": "Robo-Inspector",
+      "utility": "Mapeo y localización 3D con LiDAR e IMU para inspecciones en interiores industriales sin GNSS.",
+      "url": "https://github.com/koide3/glim",
+      "priority": "Por evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados 2026-12-07; integración, madurez industrial y coste total pendientes de validación.",
+      "license": "MIT",
+      "activity": "Trabajo publicado en 2024 y repositorio público consultado; no se confirmó release semanal.",
+      "cost": "Código abierto; soporte comercial por consulta, hardware no cotizado.",
+      "decision": "Evaluar",
+      "reviewedAt": "2026-12-07",
+      "licenseSource": "https://github.com/koide3/glim",
+      "evidence": "https://github.com/koide3/glim",
+      "integrations": "LiDAR/IMU, ROS/ROS2, módulos CPU/GPU; evaluar frente a KISS-ICP.",
+      "maturity": "Proyecto de investigación con documentación; madurez industrial no demostrada.",
+      "risk": "Ensayar deriva, vibraciones, superficies reflectantes y repetitivas; sin certificación de seguridad verificada.",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "alta",
+          "note": "Incorporación documental basada en fuentes públicas; no implica creación esta semana ni ensayo funcional.",
+          "source": "https://github.com/koide3/glim"
+        }
+      ]
+    },
+    {
+      "id": "FreeOpcUa/opcua-asyncio",
+      "repo": "FreeOpcUa/opcua-asyncio",
+      "category": "Robo-Inspector",
+      "utility": "Leer señales de equipos y bancos de prueba OPC UA para correlacionar datos de inspección con estados de activos.",
+      "url": "https://github.com/FreeOpcUa/opcua-asyncio",
+      "priority": "Por evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados 2026-12-07; integración, madurez industrial y coste total pendientes de validación.",
+      "license": "LGPL-3.0-or-later según pyproject",
+      "activity": "v2.2.0, 06/12/2026: cambios de sesiones, certificados y suscripciones.",
+      "cost": "Código abierto; integración y soporte no cotizados.",
+      "decision": "Evaluar",
+      "reviewedAt": "2026-12-07",
+      "licenseSource": "https://github.com/FreeOpcUa/opcua-asyncio/blob/master/pyproject.toml",
+      "evidence": "https://github.com/FreeOpcUa/opcua-asyncio/releases",
+      "integrations": "Cliente/servidor Python asyncio; integración de telemetría autorizada, inicialmente solo lectura.",
+      "maturity": "Biblioteca con releases; clasificador beta observado en pyproject.",
+      "risk": "Probar en entorno aislado; segmentación OT, certificados y permisos; no controlar equipos de planta desde el prototipo.",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "alta",
+          "note": "Incorporación documental basada en fuentes públicas; no implica creación esta semana ni ensayo funcional.",
+          "source": "https://github.com/FreeOpcUa/opcua-asyncio/releases"
+        }
+      ]
+    },
+    {
+      "id": "anchore/syft",
+      "repo": "anchore/syft",
+      "category": "Automatización y vigilancia",
+      "utility": "Inventariar dependencias y licencias de componentes de software mediante SBOM para apoyar auditoría tecnológica.",
+      "url": "https://github.com/anchore/syft",
+      "priority": "Por evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados 2026-12-07; integración, madurez industrial y coste total pendientes de validación.",
+      "license": "Apache-2.0",
+      "activity": "v1.57.2 visible en releases (16/11); no se ha verificado novedad semanal.",
+      "cost": "Código abierto; soporte comercial disponible, sin precio contrastado.",
+      "decision": "Evaluar",
+      "reviewedAt": "2026-12-07",
+      "licenseSource": "https://github.com/anchore/syft",
+      "evidence": "https://github.com/anchore/syft/releases",
+      "integrations": "CLI/Go; CI/CD, contenedores, SPDX y CycloneDX.",
+      "maturity": "Herramienta versionada; cobertura de inventario por validar.",
+      "risk": "No sustituye auditoría jurídica ni escáner de vulnerabilidades; validar dependencias y evitar publicar SBOM privados.",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "alta",
+          "note": "Incorporación documental basada en fuentes públicas; no implica creación esta semana ni ensayo funcional.",
+          "source": "https://github.com/anchore/syft/releases"
+        }
+      ]
+    },
+    {
+      "id": "pyvista/pyvista",
+      "repo": "pyvista/pyvista",
+      "category": "BIM y construcción",
+      "utility": "Visualizar nubes de puntos, mallas y desviaciones geométricas de elementos construidos frente a modelos.",
+      "url": "https://github.com/pyvista/pyvista",
+      "priority": "Por evaluar",
+      "verification": "Repositorio oficial y licencia declarada contrastados 2026-12-07; integración, madurez industrial y coste total pendientes de validación.",
+      "license": "MIT",
+      "activity": "Repositorio oficial y licencia comprobados; release semanal no contrastada.",
+      "cost": "Código abierto; cálculo, soporte y despliegue no cotizados.",
+      "decision": "Evaluar",
+      "reviewedAt": "2026-12-07",
+      "licenseSource": "https://github.com/pyvista/pyvista/blob/main/LICENSE",
+      "evidence": "https://github.com/pyvista/pyvista",
+      "integrations": "Python, NumPy y VTK; preparar visualización de resultados de inspección y comparación geométrica.",
+      "maturity": "Biblioteca científica documentada; integración BIM no probada.",
+      "risk": "No interpreta IFC por sí sola; validar unidades, sistemas de coordenadas y tolerancias.",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "type": "alta",
+          "note": "Incorporación documental basada en fuentes públicas; no implica creación esta semana ni ensayo funcional.",
+          "source": "https://github.com/pyvista/pyvista"
+        }
+      ]
     }
   ],
   "mergedRecords": [
@@ -1661,7 +1957,7 @@
       }
     }
   ],
-  "coverage": "Radar tecnológico independiente de construcción; 79 repositorios; evaluación informativa.",
+  "coverage": "Radar tecnológico independiente de construcción; 87 repositorios; evaluación informativa.",
   "reviews": [
     {
       "date": "2026-11-16",
@@ -1801,12 +2097,70 @@
         "https://github.com/OpenAEC-Foundation/open-planner-studio/releases/tag/v2026.48.0"
       ],
       "notes": "Inventario completo revisado para evitar duplicados; comprobación externa selectiva, no auditoría integral de cada registro. Sin pruebas de implantación. Las incorporaciones no implican creación esta semana."
+    },
+    {
+      "date": "2026-12-07",
+      "periodStart": "2026-11-30",
+      "periodEnd": "2026-12-06",
+      "previousCount": 79,
+      "newCount": 87,
+      "newRepos": [
+        "ocrmypdf/OCRmyPDF",
+        "py-pdf/pypdf",
+        "buildingSMART/BCF-API",
+        "PyPSA/linopy",
+        "koide3/glim",
+        "FreeOpcUa/opcua-asyncio",
+        "anchore/syft",
+        "pyvista/pyvista"
+      ],
+      "updatedRepos": [
+        "Unstructured-IO/unstructured",
+        "chroma-core/chroma",
+        "microsoft/semantic-kernel",
+        "google-deepmind/mujoco",
+        "docling-project/docling",
+        "docling-project/docling.rs",
+        "IfcOpenShell/IfcOpenShell"
+      ],
+      "licenseCheckedExisting": 4,
+      "headlines": [
+        "Docling 2.155.0 y 2.156.0: nuevos modelos VLM y cambios en tablas.",
+        "OCRmyPDF 17.15.0: conservación de formularios en modo automático.",
+        "pypdf 7.3.0 y asyncua 2.2.0 publicados el 06/12.",
+        "Bonsai alpha: actividad de desarrollo, no release estable."
+      ],
+      "sources": [
+        "https://github.com/ocrmypdf/OCRmyPDF",
+        "https://github.com/ocrmypdf/OCRmyPDF/releases/tag/v17.15.0",
+        "https://github.com/py-pdf/pypdf/blob/main/LICENSE",
+        "https://github.com/py-pdf/pypdf/releases",
+        "https://github.com/buildingSMART/BCF-API/blob/release_3_0/LICENSE",
+        "https://github.com/buildingSMART/BCF-API",
+        "https://github.com/PyPSA/linopy/blob/master/LICENSE.txt",
+        "https://github.com/PyPSA/linopy/releases",
+        "https://github.com/koide3/glim",
+        "https://github.com/FreeOpcUa/opcua-asyncio/blob/master/pyproject.toml",
+        "https://github.com/FreeOpcUa/opcua-asyncio/releases",
+        "https://github.com/anchore/syft",
+        "https://github.com/anchore/syft/releases",
+        "https://github.com/pyvista/pyvista/blob/main/LICENSE",
+        "https://github.com/pyvista/pyvista",
+        "https://github.com/Unstructured-IO/unstructured/blob/main/LICENSE.md",
+        "https://github.com/chroma-core/chroma/blob/main/LICENSE",
+        "https://github.com/microsoft/semantic-kernel/blob/main/LICENSE",
+        "https://github.com/google-deepmind/mujoco",
+        "https://github.com/docling-project/docling/releases",
+        "https://github.com/docling-project/docling.rs/releases",
+        "https://github.com/IfcOpenShell/IfcOpenShell/releases/"
+      ],
+      "notes": "Se revisó el inventario completo para deduplicar; verificación de fuentes selectiva. Altas no equivalen a creación de proyectos durante la semana. No se modifican prioridades o decisiones previas; sin pruebas de implantación ni costes totales acreditados."
     }
   ],
   "lastVerification": {
-    "date": "2026-11-30",
-    "periodStart": "2026-11-23",
-    "periodEnd": "2026-11-29",
-    "method": "Repositorios oficiales, licencias declaradas y releases; cobertura selectiva."
+    "date": "2026-12-07",
+    "periodStart": "2026-11-30",
+    "periodEnd": "2026-12-06",
+    "method": "Repositorios oficiales, archivos de licencia y releases; cobertura selectiva."
   }
 }
