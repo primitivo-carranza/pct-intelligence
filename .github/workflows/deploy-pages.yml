@@ -20,9 +20,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate feed and synchronization
         run: node tests/sync.test.cjs
+      - name: Validate contractors observatory
+        run: node tests/contractors.test.cjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
       - id: deployment
         uses: actions/deploy-pages@v4
+

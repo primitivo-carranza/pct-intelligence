@@ -29,3 +29,15 @@ Una entrada de cobertura puede ser una autorización documentada, una declaraci�
 El seguimiento privado se guarda con la clave `pct-certificadoras-crm-v1` del navegador. La importación/exportación JSON permite trasladar contactos y notas entre dispositivos. No se envían a GitHub ni se incluyen en el CSV público. La web no es un backend privado compartido.
 
 La revisión mensual está definida como cadencia sugerida. Este módulo no crea una tarea programada ni envía correos. El botón Actualizar datos recarga el feed publicado. El procedimiento de actualización está en `docs/radar-certificadoras.md`.
+
+## Observatorio de subcontratistas alemanes
+
+`contractors.html` presenta la investigación pública de `data/contractors-de.json`, con filtros por Land, actividad y asociación. El intervalo objetivo es estrictamente superior a 10 M€ e inferior a 70 M€ por contrato propio de la sociedad. La inclusión no certifica capacidad actual, solvencia ni disponibilidad. Los alias y entidades pendientes no se cuentan como empresas en seguimiento.
+
+Los contactos profesionales y las notas comerciales se conservan en el archivo privado de PCT y se importan mediante «Mis datos». No se incorporan al repositorio ni se transmiten al servidor. El navegador usa claves independientes `pct-contractors-de-private-v1` y `pct-contractors-de-notes-v1`; exportar una copia para trasladarlas entre equipos. Las revisiones públicas conservan los contactos importados y las notas por ID.
+
+Cada revisión mantiene IDs, historial y trazabilidad de contactos, afiliaciones, certificados y referencias. La tarea mensual se administra en ChatGPT. La web no envía correos ni ejecuta búsquedas por sí sola. Las ferias distinguen expositor confirmado en una próxima edición de presencia histórica; no se atribuye una participación futura por repetición.
+
+Validar con `node tests/contractors.test.cjs`. Mantener fuera del feed público contactos, emails, teléfonos, seguimientos, puntuaciones comerciales y documentos privados.
+
+La exportación pública se genera desde el maestro privado con `node scripts/export_contractors_public.cjs maestro.json data/contractors-de.json`. El script solo admite campos públicos y rechaza emails o campos comerciales.
