@@ -19,3 +19,13 @@ La revisión y el email se ejecutan desde la tarea programada de Codex/ChatGPT, 
 La base pública incluye cuatro proyectos de obra en Alemania y cinco señales contrastadas en páginas de promotores y comunicados de contratistas. Las fechas históricas se distinguen de la fecha de comprobación. No representa el histórico completo de PCT.
 
 Los datos históricos privados se importan localmente en Configuración y nunca se suben al repositorio. Las oportunidades son hipótesis de investigación, no licitaciones abiertas ni contratos. Los actores pueden ser clientes, socios o competidores según alcance.
+
+## Radar de certificadoras
+
+`certificadoras.html` abre un módulo propio de calidad, inspección y certificación industrial. Lee `data/certificadoras-feed.json` sin mezclar organizaciones con los proyectos de obra ni con el radar tecnológico. La edición inicial reúne 23 organizaciones, sus fuentes, las evidencias de alcance y los puntos pendientes de verificación.
+
+Una entrada de cobertura puede ser una autorización documentada, una declaración corporativa o una comprobación pendiente. Consultar siempre estado, entidad titular, fecha del documento y alcance. La fecha de consulta no renueva el certificado ni prueba el estado vivo de un registro.
+
+El seguimiento privado se guarda con la clave `pct-certificadoras-crm-v1` del navegador. La importación/exportación JSON permite trasladar contactos y notas entre dispositivos. No se envían a GitHub ni se incluyen en el CSV público. La web no es un backend privado compartido.
+
+La revisión mensual está definida como cadencia sugerida. Este módulo no crea una tarea programada ni envía correos. El botón Actualizar datos recarga el feed publicado. El procedimiento de actualización está en `docs/radar-certificadoras.md`.

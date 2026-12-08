@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d32">
+  <title>Radar Certificadoras · PCT Engineering Resources</title>
+  <meta name="description" content="Directorio de organismos de inspección y certificación para plantas industriales en Alemania. Alcances, evidencia y seguimiento de colaboración.">
+  <link rel="stylesheet" href="certificadoras.css">
+  <script src="certificadoras.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir al contenido</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><span class="brand-symbol" aria-hidden="true">◈</span><span>PCT <strong>Intelligence</strong><small>Engineering Resources</small></span></a>
+      <nav class="ecosystem" aria-label="Radares PCT">
+        <a href="index.html">Construcción</a>
+        <a href="robotics.html">IA + Robótica</a>
+        <a href="github-radar.html">GitHub IA</a>
+        <a href="certificadoras.html" aria-current="page">Certificadoras</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Alemania · Calidad industrial</p>
+        <h1 id="page-title">Radar de certificadoras</h1>
+        <p class="hero-copy">Organismos, alcances y evidencias para preparar un departamento integrado de calidad y coordinación de certificaciones para EPCs y propietarios.</p>
+      </div>
+      <div class="hero-aside"><span class="status-dot" aria-hidden="true"></span><span>Base de investigación<br><strong id="edition">Cargando edición…</strong></span></div>
+    </section>
+    <div id="load-status" class="status-line" role="status" aria-live="polite">Consultando la base publicada…</div>
+    <div id="storage-status" class="notice warning" role="alert" hidden></div>
+    <div class="metrics" id="metrics" aria-label="Resumen del radar"></div>
+    <div class="section-toolbar">
+      <p class="muted" id="coverage"></p>
+      <div class="actions"><button id="refresh" type="button">Actualizar datos</button><button id="export-public" type="button" disabled>Descargar CSV público</button></div>
+    </div>
+    <nav class="view-tabs" aria-label="Apartados del radar">
+      <button type="button" data-view="directory" class="active" aria-current="page">Directorio</button>
+      <button type="button" data-view="accreditations">Alcances y autorizaciones</button>
+      <button type="button" data-view="requirements">Plan de cobertura</button>
+      <button type="button" data-view="sources">Fuentes y revisión</button>
+      <button type="button" data-view="crm">Seguimiento privado</button>
+    </nav>
+    <section id="filters" class="filter-panel" aria-label="Filtros del directorio">
+      <div class="search-field"><label for="search">Buscar empresa o especialidad</label><input id="search" type="search" placeholder="Presión, ATEX, soldadura, Hamburgo…" autocomplete="off"></div>
+      <div><label for="category">Tipo de organismo</label><select id="category"><option value="">Todos</option></select></div>
+      <div><label for="scheme">Esquema o autorización</label><select id="scheme"><option value="">Todos</option></select></div>
+      <div><label for="region">Sede / región</label><select id="region"><option value="">Todas</option></select></div>
+      <button id="reset-filters" type="button" class="quiet">Limpiar filtros</button>
+    </section>
+    <section class="view-panel" id="view" aria-live="polite" aria-busy="true"><div class="empty">Cargando el radar…</div></section>
+    <footer><p>PCT Engineering Resources · Calidad, inspección y coordinación de certificaciones.</p><p>La base recoge el alcance de la evidencia consultada. Cada oferta requiere confirmar la entidad jurídica, el territorio y la vigencia aplicables.</p></footer>
+  </main>
+  <dialog id="company-dialog" aria-labelledby="detail-title">
+    <div class="dialog-header"><p class="eyebrow">Ficha del organismo</p><button id="close-dialog" type="button" aria-label="Cerrar ficha">Cerrar ×</button></div>
+    <div id="detail"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
