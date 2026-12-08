@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "observatoryId": "pct-contractors-de",
   "title": "PCT Observatorio de subcontratistas alemanes",
-  "updatedAt": "2026-12-08T22:35:33.423Z",
+  "updatedAt": "2026-12-08T22:44:36.299Z",
   "coverageNote": "Lista de prospección; capacidad actual de paquetes >10 y <70 M€ por sociedad pendiente de cualificación.",
   "companies": [
     {
@@ -3325,6 +3325,25 @@
       "verified_on": "2026-12-08"
     },
     {
+      "id": "FAIR-0a036105f2ad",
+      "company_id": "DE-007",
+      "company_name": "Köster GmbH",
+      "event_name": "Oldenburger Rohrleitungsforum — Fachausstellung",
+      "edition": "2027 (39.ª edición)",
+      "start_date": "2027-02-04",
+      "end_date": "2027-02-05",
+      "city": "Oldenburg",
+      "venue": "Weser-Ems-Hallen Oldenburg, Europaplatz 12",
+      "event_type": "Congreso técnico con exposición comercial",
+      "exhibitor_status": "Próxima confirmada",
+      "booth": "HA1-W.08",
+      "exhibitor_entity": "Köster GmbH",
+      "exhibitor_source": "https://www.iro-online.de/besuch_der_fachausstellung_ausstellungsfuehrer_57.html",
+      "event_date_source": "https://www.iro-online.de/informationen_anmeldung_fuer_aussteller_56.html",
+      "source_date": "",
+      "verified_on": "2026-12-08"
+    },
+    {
       "id": "FAIR-6cc8eb6da199",
       "company_id": "DE-003",
       "company_name": "LUDWIG FREYTAG GmbH & Co. Kommanditgesellschaft",
@@ -3452,7 +3471,7 @@
       "exhibitor_status": "Próxima confirmada",
       "booth": "4-507",
       "exhibitor_entity": "Weber Industrieller Rohrleitungsbau & Anlagenbau GmbH & Co. KG",
-      "exhibitor_source": "https://www.maintenance-dortmund.de/de/exhibitors/?stands%5Bpage%5D=13",
+      "exhibitor_source": "https://www.maintenance-dortmund.de/exhibitors/weber-industrieller-rohrleitungsbau-anlagenbau-gmbh-co-kg-237851/",
       "event_date_source": "https://www.maintenance-dortmund.de/",
       "source_date": null,
       "verified_on": "2026-12-08"
@@ -3964,6 +3983,12 @@
       "purpose": "Localizar adjudicaciones e importes del lote. Diferenciar importe propio, consorcio y presupuesto total.",
       "url": "https://ted.europa.eu/",
       "type": "Contratación pública"
+    },
+    {
+      "name": "IKR — sucesión en la dirección",
+      "purpose": "Salida anunciada de Bernd König el 31/12/2026 y sucesión de André Röder; revalidar el cargo para contactos de 2027.",
+      "url": "https://de.linkedin.com/posts/ikr-bitterfeld_abschied-bernd-k%C3%B6nig-activity-7532816622592364544-rUJQ",
+      "type": "Comunicación corporativa"
     }
   ],
   "updates": [
@@ -3972,6 +3997,20 @@
       "date": "2026-12-08",
       "title": "Creación y revisión de la lista inicial",
       "summary": "67 fichas revisadas, 63 empresas en seguimiento y 7 incorporaciones. 63 participaciones en ferias: 21 próximas confirmadas en 9 eventos; 42 históricas.",
+      "pending": "Capacidad contractual por sociedad y disponibilidad por confirmar. Cobertura regional no exhaustiva."
+    },
+    {
+      "id": "review-2026-12-08-iro-koester",
+      "date": "2026-12-08",
+      "title": "Confirmación de Köster en IRO 2027",
+      "summary": "Añadida Köster GmbH en IRO 2027 (4–5 febrero; HA1-W.08). 64 participaciones en ferias: 22 próximas confirmadas en 9 eventos para 20 empresas; 42 históricas. 39 empresas con alguna participación documentada.",
+      "pending": "Capacidad contractual por sociedad y disponibilidad por confirmar. Cobertura regional no exhaustiva."
+    },
+    {
+      "id": "qa-final-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Cierre de la agenda y revisión de interlocutores",
+      "summary": "64 participaciones en ferias: 22 próximas confirmadas en 9 eventos para 20 empresas o grupos; 42 históricas.",
       "pending": "Capacidad contractual por sociedad y disponibilidad por confirmar. Cobertura regional no exhaustiva."
     }
   ]
