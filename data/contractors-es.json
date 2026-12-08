@@ -1,0 +1,3045 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "observatoryId": "pct-contractors-es",
+  "title": "PCT Observatorio de subcontratistas españoles",
+  "updatedAt": "2026-12-08",
+  "coverageNote": "Directorio de fuentes públicas para obra civil y montaje industrial. La inclusión y las referencias publicadas no acreditan capacidad actual, solvencia ni disponibilidad para un contrato superior a 10 M€.",
+  "companies": [
+    {
+      "id": "CIV01",
+      "name": "COPISA",
+      "legal_name": "COPISA Constructora Pirenaica, S.A.",
+      "nif": "A08436107",
+      "group": "Grupo Copisa",
+      "city": "L’Hospitalet de Llobregat",
+      "provinces": [
+        "Barcelona"
+      ],
+      "website": "https://copisa.com/",
+      "disciplines": [
+        "Civil",
+        "Industrial",
+        "Estructuras"
+      ],
+      "specialty": "Civil · Industrial · Estructuras",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "CIV-CA-001",
+          "name": "Asociación Nacional de Constructores Independientes (ANCI)",
+          "type": "Asociación o red",
+          "status": "Histórica documentada",
+          "status_detail": "Vínculo corporativo publicado; representación registrada en 2025.",
+          "member_entity": "COPISA Constructora Pirenaica SA",
+          "entity_scope": "Sociedad/candidata identificada",
+          "source": "https://www.cesce.es/es/w/comunicacion/sala-de-prensa/acuerdo-anci",
+          "verified_on": "2026-12-08"
+        },
+        {
+          "id": "CIV-CA-015",
+          "name": "Cambra de Contractistes d'Obres de Catalunya",
+          "type": "Asociación o red",
+          "status": "Por confirmar",
+          "status_detail": "Identidad o continuidad del vínculo pendiente de contraste.",
+          "member_entity": "COPISA Constructora Pirenaica SA / COPISA Infraestructures SAU",
+          "entity_scope": "Organigrama cita candidata; directorio actual cita sociedad del grupo distinta",
+          "source": "https://ccoc.cat/es/quienes-somos/organigrama",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Plataforma ferroviaria Palencia–Grijota, expediente 3.24/20830.0011",
+          "year": 2024,
+          "source": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=MFY0lgQrUTtvn3SHHP556M2lQeflnT%2FaaFJ4BXeB6oFZKLbSw%2BRVcJX3T7V0rkY%2BkGtg0WB4AMTEHvua6ZV94tkoxuOnf7cj0PnsylOtqSI%3D&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+        }
+      ]
+    },
+    {
+      "id": "CIV02",
+      "name": "SANJOSE Constructora",
+      "legal_name": "Constructora San José, S.A.",
+      "nif": "A36006666",
+      "group": "Grupo SANJOSE",
+      "city": "Tres Cantos (central); Pontevedra (sede social)",
+      "provinces": [
+        "Madrid"
+      ],
+      "website": "https://gruposanjose.biz/",
+      "disciplines": [
+        "Civil",
+        "Construcción industrial",
+        "Edificación"
+      ],
+      "specialty": "Civil · Construcción industrial · Edificación",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "CIV-CA-008",
+          "name": "SEOPAN — Asociación de Empresas Constructoras y Concesionarias de Infraestructuras",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "Constructora SANJOSE SA",
+          "entity_scope": "Sociedad miembro",
+          "source": "https://seopan.es/sobre-seopan/",
+          "verified_on": "2026-12-08"
+        },
+        {
+          "id": "CIV-CA-011",
+          "name": "Cambra de Contractistes d'Obres de Catalunya",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "Constructora San José SA",
+          "entity_scope": "Sociedad miembro",
+          "source": "https://www.ccoc.cat/qui-som/associats",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "138 viviendas protegidas, garajes y trasteros, Palmas Altas, Sevilla",
+          "year": 2024,
+          "source": "https://contrataciondelestado.es/wps/wcm/connect/f1dbf300-c3d4-46fd-8c21-60bec533bfbf/DOC_FORM2024-000604075.pdf?MOD=AJPERES"
+        }
+      ]
+    },
+    {
+      "id": "CIV03",
+      "name": "Sorigué / ACSA Obras e Infraestructuras",
+      "legal_name": "Acsa, Obras e Infraestructuras, S.A.U.",
+      "nif": "A08112716",
+      "group": "Sorigué",
+      "city": "Barcelona (sede); L’Hospitalet de Llobregat (Agua e Industria)",
+      "provinces": [
+        "Barcelona"
+      ],
+      "website": "https://www.sorigue.com/",
+      "disciplines": [
+        "Civil",
+        "Agua industrial",
+        "Biogás",
+        "Instalaciones"
+      ],
+      "specialty": "Civil · Agua industrial · Biogás · Instalaciones",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "CIV-CA-009",
+          "name": "SEOPAN — Asociación de Empresas Constructoras y Concesionarias de Infraestructuras",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "ACSA Obras e Infraestructuras SAU",
+          "entity_scope": "Sociedad miembro",
+          "source": "https://seopan.es/sobre-seopan/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Plataforma de alta velocidad Torre Pacheco–Cartagena",
+          "year": 2025,
+          "source": "https://www.sorigue.com/es/sala-de-prensa/actualidad/sorigue-construye-la-linea-de-alta-velocidad-entre-las-ciudades-de-torre"
+        }
+      ]
+    },
+    {
+      "id": "CIV04",
+      "name": "MAINSA / Marco Infraestructuras",
+      "legal_name": "Marco Infraestructuras y Medio Ambiente, S.A.",
+      "nif": "A99498255",
+      "group": "Grupo Marco",
+      "city": "Zaragoza",
+      "provinces": [
+        "Zaragoza"
+      ],
+      "website": "https://marcoinfraestructuras.com/",
+      "disciplines": [
+        "Civil",
+        "Hidráulica",
+        "Movimiento de tierras",
+        "Estructuras"
+      ],
+      "specialty": "Civil · Hidráulica · Movimiento de tierras · Estructuras",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "CIV-CA-002",
+          "name": "Asociación Nacional de Constructores Independientes (ANCI)",
+          "type": "Asociación o red",
+          "status": "Histórica documentada",
+          "status_detail": "Vínculo corporativo publicado; representación registrada en 2025.",
+          "member_entity": "Marco Infraestructuras y Medio Ambiente SA",
+          "entity_scope": "Sociedad/candidata identificada",
+          "source": "https://www.cesce.es/es/w/comunicacion/sala-de-prensa/acuerdo-anci",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Saneamiento de Cáceres: colectores e impulsiones Fase 1",
+          "year": 2026,
+          "source": "https://www.acuaes.com/contratacion/adjudicaciones/ace5270226obra01"
+        },
+        {
+          "project": "136 viviendas VPPA, parcela RC-6-SRG La Fortuna, Rivas-Vaciamadrid",
+          "year": 2025,
+          "source": "https://contratos-publicos.comunidad.madrid/contrato-publico/print/pdf/node/281135"
+        }
+      ]
+    },
+    {
+      "id": "CIV05",
+      "name": "BECSA",
+      "legal_name": "BECSA, S.A.",
+      "nif": "A46041711",
+      "group": "Grupo Simetría",
+      "city": "Castelló de la Plana",
+      "provinces": [
+        "Castellón"
+      ],
+      "website": "https://becsa.es/",
+      "disciplines": [
+        "Civil",
+        "Industrial",
+        "Pavimentos",
+        "Instalaciones"
+      ],
+      "specialty": "Civil · Industrial · Pavimentos · Instalaciones",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "CIV-CA-003",
+          "name": "Asociación Nacional de Constructores Independientes (ANCI)",
+          "type": "Asociación o red",
+          "status": "Histórica documentada",
+          "status_detail": "Vínculo corporativo publicado; representación registrada en 2025.",
+          "member_entity": "BECSA",
+          "entity_scope": "Sociedad/candidata identificada",
+          "source": "https://www.cesce.es/es/w/comunicacion/sala-de-prensa/acuerdo-anci",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "II fase de ampliación Hospital Clínico de Valencia, consultas externas",
+          "year": 2024,
+          "source": "https://becsa.es/noticias/becsa-finaliza-las-obras-de-las-consultas-externas-del-hospital-clinico-de-valencia/"
+        }
+      ]
+    },
+    {
+      "id": "CIV06",
+      "name": "COPASA",
+      "legal_name": "S.A. de Obras y Servicios, COPASA",
+      "nif": "A32015844",
+      "group": "Grupo COPASA",
+      "city": "Ourense",
+      "provinces": [
+        "Ourense"
+      ],
+      "website": "https://www.copasagroup.com/",
+      "disciplines": [
+        "Civil",
+        "Hidráulica",
+        "Estructuras",
+        "Edificación"
+      ],
+      "specialty": "Civil · Hidráulica · Estructuras · Edificación",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "CIV-CA-004",
+          "name": "Asociación Nacional de Constructores Independientes (ANCI)",
+          "type": "Asociación o red",
+          "status": "Histórica documentada",
+          "status_detail": "Vínculo corporativo publicado; representación registrada en 2025.",
+          "member_entity": "SA de Obras y Servicios COPASA",
+          "entity_scope": "Sociedad/candidata identificada",
+          "source": "https://www.cesce.es/es/w/comunicacion/sala-de-prensa/acuerdo-anci",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Centro de Protonterapia de Galicia, Santiago de Compostela",
+          "year": 2023,
+          "source": "https://www.contratosdegalicia.gal/licitacion?N=806693"
+        },
+        {
+          "project": "EDAR El Marco, Cáceres",
+          "year": 2026,
+          "source": "https://www.acuaes.com/contratacion/adjudicaciones/ejecucion-de-las-obras-del-proyecto-de-construccion-del-saneamiento-y"
+        }
+      ]
+    },
+    {
+      "id": "CIV07",
+      "name": "Lantania",
+      "legal_name": "LANTANIA, S.A.U.",
+      "nif": "A87268116",
+      "group": "Grupo Lantania",
+      "city": "Madrid",
+      "provinces": [
+        "Madrid"
+      ],
+      "website": "https://www.lantania.com/",
+      "disciplines": [
+        "Civil",
+        "Energía",
+        "Eléctrico",
+        "EPC"
+      ],
+      "specialty": "Civil · Energía · Eléctrico · EPC",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "CIV-CA-005",
+          "name": "Asociación Nacional de Constructores Independientes (ANCI)",
+          "type": "Asociación o red",
+          "status": "Histórica documentada",
+          "status_detail": "Vínculo corporativo publicado; representación registrada en 2025.",
+          "member_entity": "LANTANIA SAU",
+          "entity_scope": "Sociedad/candidata identificada",
+          "source": "https://www.cesce.es/es/w/comunicacion/sala-de-prensa/acuerdo-anci",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Reforma del enlace A-4 con SE-20 (PK 0), Sevilla — 25-SE-5100; expediente B54234151000",
+          "year": 2024,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-16758"
+        },
+        {
+          "project": "PSFV Emin, Badajoz",
+          "year": 2024,
+          "source": "https://www.lantania.com/wp-content/uploads/2025/08/Anuario-2024-Lantania.pdf#page=65"
+        },
+        {
+          "project": "PSFV Tena I, Sevilla",
+          "year": 2025,
+          "source": "https://www.lantania.com/wp-content/uploads/2025/08/Anuario-2024-Lantania.pdf#page=65"
+        },
+        {
+          "project": "PSFV Calatrava II, Ciudad Real",
+          "year": 2024,
+          "source": "https://www.lantania.com/wp-content/uploads/2025/08/Anuario-2024-Lantania.pdf#page=65"
+        },
+        {
+          "project": "Línea 3 Metro Sevilla, tramo San Lázaro–Macarena",
+          "year": 2026,
+          "source": "https://www.lantania.com/lantania-avanza-en-la-construccion-de-la-linea-3-del-metro-de-sevilla-en-la-estacion-hospital-virgen-macarena/"
+        }
+      ]
+    },
+    {
+      "id": "CIV08",
+      "name": "Indania Proyectos Industriales",
+      "legal_name": "Indania Proyectos Industriales, S.L.U.",
+      "nif": "B42974840",
+      "group": "Grupo Lantania",
+      "city": "Bilbao",
+      "provinces": [
+        "Bizkaia"
+      ],
+      "website": "https://indania.com/",
+      "disciplines": [
+        "Civil industrial",
+        "Cimentaciones",
+        "GNL",
+        "Energía"
+      ],
+      "specialty": "Civil industrial · Cimentaciones · GNL · Energía",
+      "verified_on": "2026-12-08",
+      "associations": [],
+      "references": [
+        {
+          "project": "Obras auxiliares nave de monopiles, Puerto de Bilbao",
+          "year": 2024,
+          "source": "https://www.lantania.com/wp-content/uploads/2024/06/Anuario-Lantania-2023.pdf#page=58"
+        },
+        {
+          "project": "Cimentaciones ampliación ciclo combinado Luminus, Lieja",
+          "year": 2024,
+          "source": "https://www.lantania.com/wp-content/uploads/2024/06/Anuario-Lantania-2023.pdf#page=58"
+        }
+      ]
+    },
+    {
+      "id": "CIV09",
+      "name": "Grupo Bertolín",
+      "legal_name": "Grupo Bertolín, S.A.U.",
+      "nif": "A46092128",
+      "group": "Grupo Bertolín",
+      "city": "Paterna",
+      "provinces": [
+        "Valencia"
+      ],
+      "website": "https://www.grupobertolin.es/",
+      "disciplines": [
+        "Civil industrial",
+        "Logística",
+        "Nuclear",
+        "Estructuras"
+      ],
+      "specialty": "Civil industrial · Logística · Nuclear · Estructuras",
+      "verified_on": "2026-12-08",
+      "associations": [],
+      "references": [
+        {
+          "project": "Almacén temporal individualizado ATI-100, Central Nuclear Cofrentes",
+          "year": 2025,
+          "source": "https://www.grupobertolin.es/grupo-bertolin-y-gd-energy-services-construyen-el-nuevo-almacen-temporal-individualizado-total-ati-100-de-la-central-nuclear-de-cofrentes/"
+        },
+        {
+          "project": "Ampliación Puerto de Valencia",
+          "year": 2024,
+          "source": "https://www.grupobertolin.es/grupo-bertolin-en-ute-con-jan-de-nul-y-acciona-se-adjudica-la-ampliacion-del-puerto-de-valencia/"
+        }
+      ]
+    },
+    {
+      "id": "CIV10",
+      "name": "RUBAU",
+      "legal_name": "Construcciones Rubau, S.A.",
+      "nif": "A17013863",
+      "group": "Grupo Rubau",
+      "city": "Girona",
+      "provinces": [
+        "Girona"
+      ],
+      "website": "https://www.rubau.com/",
+      "disciplines": [
+        "Civil",
+        "Infraestructuras",
+        "Edificación"
+      ],
+      "specialty": "Civil · Infraestructuras · Edificación",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "CIV-CA-010",
+          "name": "SEOPAN — Asociación de Empresas Constructoras y Concesionarias de Infraestructuras",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "Construcciones Rubau SA",
+          "entity_scope": "Sociedad miembro",
+          "source": "https://seopan.es/sobre-seopan/",
+          "verified_on": "2026-12-08"
+        },
+        {
+          "id": "CIV-CA-012",
+          "name": "Cambra de Contractistes d'Obres de Catalunya",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "Construccions Rubau SA",
+          "entity_scope": "Sociedad miembro",
+          "source": "https://www.ccoc.cat/qui-som/associats",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Campus Biosanitario UCLM, Ciudad Real",
+          "year": 2026,
+          "source": "https://www.rubau.com/rubau-se-adjudica-la-construccion-del-nuevo-campus-biosanitario-de-la-uclm-en-ciudad-real/"
+        },
+        {
+          "project": "Seis estaciones Tren Saltillo–Nuevo Laredo, México",
+          "year": 2026,
+          "source": "https://www.rubau.com/rubau-se-adjudica-un-contrato-ferroviario-en-mexico-de-mas-de-170-me/"
+        }
+      ]
+    },
+    {
+      "id": "CIV11",
+      "name": "Rover Infraestructuras",
+      "legal_name": "ROVER INFRAESTRUCTURAS, S.A.",
+      "nif": "A28111607",
+      "group": "Rover Grupo",
+      "city": "Valencia (contacto); Madrid (oficina)",
+      "provinces": [
+        "Valencia"
+      ],
+      "website": "https://rovergrupo.com/",
+      "disciplines": [
+        "Civil",
+        "Estructuras",
+        "Marítimo",
+        "Energía"
+      ],
+      "specialty": "Civil · Estructuras · Marítimo · Energía",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "CIV-CA-006",
+          "name": "Asociación Nacional de Constructores Independientes (ANCI)",
+          "type": "Asociación o red",
+          "status": "Histórica documentada",
+          "status_detail": "Vínculo corporativo publicado; representación registrada en 2025.",
+          "member_entity": "ROVER Infraestructuras SA",
+          "entity_scope": "Sociedad/candidata identificada",
+          "source": "https://www.cesce.es/es/w/comunicacion/sala-de-prensa/acuerdo-anci",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Plataforma integración urbana y acondicionamiento red ferroviaria Ourense: Túnel de Rante–Conexión Seixalbo, expediente3.21/20830.0012",
+          "year": 2021,
+          "source": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=3NK8e72WptglvqWRw1y19bA2e%2BVyuUUDKe7Svvhxst7KkrAQESB2i8jDXsG%2BUwTKlVy9QjXDK%2FIFgyQTpNi%2FKFtzIDGxs8C3eGI4LOul%2BKc%3D&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+        },
+        {
+          "project": "Sustitución de dos puentes metálicos Sollefteå, Suecia",
+          "year": 2022,
+          "source": "https://rovergrupo.com/proyectos/sustitucion-puentes-metalicos-suecia/"
+        }
+      ]
+    },
+    {
+      "id": "CIV12",
+      "name": "COPCISA",
+      "legal_name": "Copcisa, S.A.",
+      "nif": "A08190696",
+      "group": "Copcisa Corp",
+      "city": "Terrassa",
+      "provinces": [
+        "Barcelona"
+      ],
+      "website": "https://copcisa.com/es/",
+      "disciplines": [
+        "Civil",
+        "Industrial",
+        "Logística",
+        "Edificación"
+      ],
+      "specialty": "Civil · Industrial · Logística · Edificación",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "CIV-CA-007",
+          "name": "Asociación Nacional de Constructores Independientes (ANCI)",
+          "type": "Asociación o red",
+          "status": "Histórica documentada",
+          "status_detail": "Vínculo corporativo publicado; representación registrada en 2025.",
+          "member_entity": "COPCISA SA",
+          "entity_scope": "Sociedad/candidata identificada",
+          "source": "https://www.cesce.es/es/w/comunicacion/sala-de-prensa/acuerdo-anci",
+          "verified_on": "2026-12-08"
+        },
+        {
+          "id": "CIV-CA-013",
+          "name": "Cambra de Contractistes d'Obres de Catalunya",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "Copcisa SA",
+          "entity_scope": "Sociedad miembro",
+          "source": "https://www.ccoc.cat/qui-som/associats",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "CIV13",
+      "name": "CALAF Constructora",
+      "legal_name": "Constructora de Calaf, S.A.U.",
+      "nif": "A08153900",
+      "group": "Calaf Grup",
+      "city": "Calaf; Sant Joan Despí (oficina)",
+      "provinces": [
+        "Barcelona"
+      ],
+      "website": "https://calafconstructora.com/",
+      "disciplines": [
+        "Civil",
+        "Industrial",
+        "Edificación",
+        "Agua"
+      ],
+      "specialty": "Civil · Industrial · Edificación · Agua",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "CIV-CA-014",
+          "name": "Cambra de Contractistes d'Obres de Catalunya",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "Constructora de Calaf SAU",
+          "entity_scope": "Sociedad miembro",
+          "source": "https://www.ccoc.cat/qui-som/associats",
+          "verified_on": "2026-12-08"
+        },
+        {
+          "id": "CIV-CA-016",
+          "name": "Clúster de Residus de Catalunya (CREC)",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "Calaf Constructora",
+          "entity_scope": "Marca de sociedad miembro",
+          "source": "https://www.crec.cat/el-cluster/socis/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "CIV14",
+      "name": "GRULOP",
+      "legal_name": "Grulop 21, S.L.",
+      "nif": "B19510361",
+      "group": "Grupo Inexo",
+      "city": "Granada",
+      "provinces": [
+        "Granada"
+      ],
+      "website": "https://grulop.com/",
+      "disciplines": [
+        "Civil",
+        "Hidráulica",
+        "Energía",
+        "Edificación"
+      ],
+      "specialty": "Civil · Hidráulica · Energía · Edificación",
+      "verified_on": "2026-12-08",
+      "associations": [],
+      "references": [
+        {
+          "project": "Campus Biosanitario UCLM, Ciudad Real",
+          "year": 2026,
+          "source": "https://www.rubau.com/rubau-se-adjudica-la-construccion-del-nuevo-campus-biosanitario-de-la-uclm-en-ciudad-real/"
+        }
+      ]
+    },
+    {
+      "id": "MEC-01",
+      "name": "CAMETO",
+      "legal_name": "Calderería y Mecanizados Tomelloso, S.L.",
+      "nif": "B13341748",
+      "group": "CAMETO",
+      "city": "Tomelloso",
+      "provinces": [
+        "Ciudad Real"
+      ],
+      "website": "https://cameto.com/",
+      "disciplines": [
+        "Mecánico",
+        "Piping",
+        "Estructuras"
+      ],
+      "specialty": "Mecánico · Piping · Estructuras",
+      "verified_on": "2026-12-08",
+      "associations": [],
+      "references": [
+        {
+          "project": "CirCular Project, Huelva",
+          "year": 2025,
+          "source": "https://cameto.com/noticias/contratista-mecanico-industrial-para-proyectos-energeticos/"
+        }
+      ]
+    },
+    {
+      "id": "MEC-02",
+      "name": "Moncobra",
+      "legal_name": "Moncobra, S.A.",
+      "nif": "A78990413",
+      "group": "Cobra / VINCI",
+      "city": "Madrid",
+      "provinces": [
+        "Madrid"
+      ],
+      "website": "https://moncobra.grupocobra.com/",
+      "disciplines": [
+        "Mecánico",
+        "Piping",
+        "Eléctrico",
+        "Nuclear"
+      ],
+      "specialty": "Mecánico · Piping · Eléctrico · Nuclear",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "MEC-CA-MONCOBRA-AMI",
+          "name": "AMI — Asociación de Empresas de Mantenimiento Integral y Servicios Energéticos",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "MONCOBRA",
+          "entity_scope": "Empresa / marca",
+          "source": "https://www.amiasociacion.es/empresas-asociadas.php?id=6",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Planta de acero Thyssenkrupp, Duisburgo",
+          "year": null,
+          "source": "https://moncobra.grupocobra.com/proyecto/montaje-mecanico-y-de-tuberias-en-la-planta-de-produccion-de-acero-thyssenkrupp/"
+        },
+        {
+          "project": "Conversión de central La Pereda a biomasa",
+          "year": 2023,
+          "source": "https://contratos.gobierto.es/licitaciones/1973221"
+        }
+      ]
+    },
+    {
+      "id": "MEC-03",
+      "name": "Nervión Industries",
+      "legal_name": "Nervión Industries, Engineering and Services, S.L.U.",
+      "nif": "B48977995",
+      "group": "Mutares",
+      "city": "Bilbao",
+      "provinces": [
+        "Bizkaia"
+      ],
+      "website": "https://www.nervionindustries.com/",
+      "disciplines": [
+        "Mecánico",
+        "Piping",
+        "Tanques",
+        "Eléctrico"
+      ],
+      "specialty": "Mecánico · Piping · Tanques · Eléctrico",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "MEC-CA-NERVION-AEH2",
+          "name": "Asociación Española del Hidrógeno (AeH2)",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "Nervión Industries",
+          "entity_scope": "Empresa / marca",
+          "source": "https://aeh2.org/socios/nervion-industries/",
+          "verified_on": "2026-12-08"
+        },
+        {
+          "id": "MEC-CA-NERVION-CEPREVEN",
+          "name": "CEPREVEN — Asociación de Investigación para la Seguridad de Vidas y Bienes",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "NERVION INDUSTRIES ENGINEERING AND SERVICES S.L.",
+          "entity_scope": "Empresa / marca",
+          "source": "https://www.cepreven.com/asociados/listado/NERVION-INDUSTRIES-ENGINEERING-AND-SERVICES-Sl",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Reparación de tanques en cinco refinerías",
+          "year": 2024,
+          "source": "https://www.nervionindustries.com/blog/2024/08/28/grupo-repsol-adjudica-a-nervion-industries-por-tercera-vez-consecutiva-el-contrato-de-acuerdo-marco-de-reparacion-de-tanques-en-5-refinerias/"
+        }
+      ]
+    },
+    {
+      "id": "MEC-04",
+      "name": "TAMOIN",
+      "legal_name": "TAMOIN, S.L.U.",
+      "nif": "B95239257",
+      "group": "GTM Grupo",
+      "city": "Erandio",
+      "provinces": [
+        "Bizkaia"
+      ],
+      "website": "https://tamoin.com/",
+      "disciplines": [
+        "Mecánico",
+        "Piping",
+        "Eléctrico",
+        "Instrumentación"
+      ],
+      "specialty": "Mecánico · Piping · Eléctrico · Instrumentación",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "MEC-CA-TAMOIN-AEST",
+          "name": "Asociación de Empresas de Servicios de Tarragona (AEST)",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "TAMOIN, S.L.",
+          "entity_scope": "Empresa / marca",
+          "source": "https://www.aestarragona.org/empresas/taimon-sl/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Cogeneración Altamira y Bajío, México",
+          "year": 2016,
+          "source": "https://tamoin.com/iberdrola-adjudica-a-tamoin-un-contrato-de-66-millones-en-mexico/"
+        }
+      ]
+    },
+    {
+      "id": "MEC-05",
+      "name": "Babcock Montajes",
+      "legal_name": "Babcock Montajes, S.A.U.",
+      "nif": "A48024038",
+      "group": "ISASTUR",
+      "city": "Erandio",
+      "provinces": [
+        "Bizkaia"
+      ],
+      "website": "https://www.isastur.com/es/el-grupo/empresas/babcock-montajes",
+      "disciplines": [
+        "Mecánico",
+        "Piping",
+        "Calderas",
+        "Commissioning"
+      ],
+      "specialty": "Mecánico · Piping · Calderas · Commissioning",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "MEC-CA-BABCOCK-ISASTUR-FEMETAL",
+          "name": "Federación de Empresarios del Metal y Afines del Principado de Asturias (FEMETAL)",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "ISASTUR",
+          "entity_scope": "Grupo de Babcock; no afiliación individual de Babcock acreditada",
+          "source": "https://www.femetal.es/ckeditor_assets/attachments/21180/femetal_memoria_2025.pdf",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Montaje de calderas de ciclo combinado, Reino Unido (nombre no publicado en la noticia)",
+          "year": 2019,
+          "source": "https://www.isastur.com/external/in/in50_portada.html"
+        },
+        {
+          "project": "Montaje mecánico HRSG Keadby 2, 840 MW",
+          "year": 2021,
+          "source": "https://www.isastur.com/es/el-grupo/empresas/babcock-montajes"
+        }
+      ]
+    },
+    {
+      "id": "MEC-06",
+      "name": "PREMONOR",
+      "legal_name": "Prefabricación y Montajes del Noroeste, S.A.",
+      "nif": "A15686637",
+      "group": "Grupo Premonor",
+      "city": "Bergondo",
+      "provinces": [
+        "A Coruña"
+      ],
+      "website": "https://premonor.com/",
+      "disciplines": [
+        "Mecánico",
+        "Piping",
+        "Equipos"
+      ],
+      "specialty": "Mecánico · Piping · Equipos",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "MEC-CA-PREMONOR-INDESIA",
+          "name": "IndesIA",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "Prefabricación y Montajes del Noroeste, S.A. (PREMONOR)",
+          "entity_scope": "Empresa / marca",
+          "source": "https://www.indesia.org/socios/premonor/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Proyecto D1CU, Amberes",
+          "year": null,
+          "source": "https://www.premonor.com/index.php/es/lineas-de-actividad/montajes-mecanicos-tuberias"
+        },
+        {
+          "project": "Planta GNL Pori, Finlandia",
+          "year": null,
+          "source": "https://www.premonor.com/index.php/es/lineas-de-actividad/montajes-mecanicos-tuberias"
+        }
+      ]
+    },
+    {
+      "id": "MEC-07",
+      "name": "MEISA",
+      "legal_name": "Proyectos y Mantenimientos Mecánicos, Eléctricos y de Instrumentación, S.A.",
+      "nif": "A21268180",
+      "group": "MEISA",
+      "city": "Argamasilla de Calatrava",
+      "provinces": [
+        "Ciudad Real"
+      ],
+      "website": "https://www.meisa-e.com/",
+      "disciplines": [
+        "Mecánico",
+        "Eléctrico",
+        "Instrumentación",
+        "Piping"
+      ],
+      "specialty": "Mecánico · Eléctrico · Instrumentación · Piping",
+      "verified_on": "2026-12-08",
+      "associations": [],
+      "references": []
+    },
+    {
+      "id": "MEC-08",
+      "name": "MAESSA",
+      "legal_name": "Mantenimientos, Ayuda a la Explotación y Servicios, S.A.",
+      "nif": "A28500932",
+      "group": "",
+      "city": "Madrid",
+      "provinces": [
+        "Madrid"
+      ],
+      "website": "https://www.maessa.com/",
+      "disciplines": [
+        "Mecánico",
+        "Eléctrico",
+        "Instrumentación",
+        "Aislamiento"
+      ],
+      "specialty": "Mecánico · Eléctrico · Instrumentación · Aislamiento",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "MEC-CA-MAESSA-AEST",
+          "name": "Asociación de Empresas de Servicios de Tarragona (AEST)",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "Mantenimiento y Ayuda a la Explotación y Servicios, S.A. (MAESSA)",
+          "entity_scope": "Empresa / marca",
+          "source": "https://www.aestarragona.org/empresas/mantenimiento-y-ayuda-a-la-explotacion-y-servicios-sa-maessa/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "MEC-09",
+      "name": "Serveo Industrial (antes Dominion Industry & Infrastructures)",
+      "legal_name": "SERVEO INDUSTRIAL, S.L.U.",
+      "nif": "B66728965",
+      "group": "Grupo Serveo",
+      "city": "Madrid",
+      "provinces": [
+        "Madrid"
+      ],
+      "website": "https://www.serveo.com/sectores/industria",
+      "disciplines": [
+        "Mecánico",
+        "Eléctrico",
+        "Automatización"
+      ],
+      "specialty": "Mecánico · Eléctrico · Automatización",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "MEC-CA-SERVEO-INDUSTRIAL-AEST",
+          "name": "Asociación de Empresas de Servicios de Tarragona (AEST)",
+          "type": "Asociación o red",
+          "status": "Por confirmar",
+          "status_detail": "Identidad o continuidad del vínculo pendiente de contraste.",
+          "member_entity": "Dominion Industry and Infrastructures, S.L. (denominación histórica)",
+          "entity_scope": "Empresa bajo denominación histórica anterior a Serveo Industrial",
+          "source": "https://www.aestarragona.org/empresas/dominion-industry-and-infrastructures-sl/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "MEC-10",
+      "name": "IMASA",
+      "legal_name": "IMASA, Ingeniería y Proyectos, S.A.",
+      "nif": "A33614306",
+      "group": "IMASA",
+      "city": "Llanera",
+      "provinces": [
+        "Asturias"
+      ],
+      "website": "https://www.imasa.com/",
+      "disciplines": [
+        "Mecánico",
+        "Piping",
+        "EPC",
+        "Estructuras"
+      ],
+      "specialty": "Mecánico · Piping · EPC · Estructuras",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "MEC-CA-IMASA-FEMETAL",
+          "name": "Federación de Empresarios del Metal y Afines del Principado de Asturias (FEMETAL)",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "IMASA",
+          "entity_scope": "Marca de la empresa",
+          "source": "https://www.femetal.es/ckeditor_assets/attachments/21180/femetal_memoria_2025.pdf",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "MEC-11",
+      "name": "COSERMO",
+      "legal_name": "Cosermo Española Construcciones, Servicios y Montajes, S.L.",
+      "nif": "B33777657",
+      "group": "COSERMO",
+      "city": "Gijón",
+      "provinces": [
+        "Asturias"
+      ],
+      "website": "https://www.cosermo.com/",
+      "disciplines": [
+        "Mecánico",
+        "Piping",
+        "Modularización"
+      ],
+      "specialty": "Mecánico · Piping · Modularización",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "MEC-CA-COSERMO-FEMETAL",
+          "name": "Federación de Empresarios del Metal y Afines del Principado de Asturias (FEMETAL)",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "COSERMO",
+          "entity_scope": "Marca de la empresa",
+          "source": "https://www.femetal.es/ckeditor_assets/attachments/21180/femetal_memoria_2025.pdf",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "MEC-12",
+      "name": "EMYPRO",
+      "legal_name": "EMYPRO, S.A.",
+      "nif": "A08716961",
+      "group": "EMYPRO",
+      "city": "Sabadell",
+      "provinces": [
+        "Barcelona"
+      ],
+      "website": "https://emypro.com/",
+      "disciplines": [
+        "Mecánico",
+        "Tanques",
+        "Piping"
+      ],
+      "specialty": "Mecánico · Tanques · Piping",
+      "verified_on": "2026-12-08",
+      "associations": [],
+      "references": []
+    },
+    {
+      "id": "MEC-13",
+      "name": "Horta Coslada",
+      "legal_name": "Horta Coslada, S.L.",
+      "nif": "B15032485",
+      "group": "",
+      "city": "Camarma de Esteruelas",
+      "provinces": [
+        "Madrid"
+      ],
+      "website": "https://www.hortacoslada.com/",
+      "disciplines": [
+        "Estructuras",
+        "Mecánico",
+        "Civil"
+      ],
+      "specialty": "Estructuras · Mecánico · Civil",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "MEC-CA-HORTA-ASCEM",
+          "name": "Asociación para la Construcción de Estructuras Metálicas (ASCEM)",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "HORTA COSLADA CONSTRUCCIONES METÁLICAS S.L.",
+          "entity_scope": "Empresa / marca",
+          "source": "https://www.ascem.org/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "MEC-14",
+      "name": "Grupo GOMUR / Montajes Gomur",
+      "legal_name": "Montajes Gomur, S.L.",
+      "nif": "B39232566",
+      "group": "Grupo GOMUR",
+      "city": "Maliaño",
+      "provinces": [
+        "Cantabria"
+      ],
+      "website": "https://grupogomur.com/",
+      "disciplines": [
+        "Mecánico",
+        "Mantenimiento",
+        "Mecanizado"
+      ],
+      "specialty": "Mecánico · Mantenimiento · Mecanizado",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "MEC-CA-GOMUR-MARCA",
+          "name": "Clúster Marítimo de Cantabria (MarCA)",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "Grupo Gomur",
+          "entity_scope": "Grupo",
+          "source": "https://clustermarca.com/el-cluster-marca-vuelve-a-navallia/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "MEC-15",
+      "name": "MASA",
+      "legal_name": "Mantenimiento y Montajes Industriales, S.A.",
+      "nif": "A08432338",
+      "group": "Cobra IS / VINCI",
+      "city": "Madrid",
+      "provinces": [
+        "Madrid"
+      ],
+      "website": "https://masagrupo.com/",
+      "disciplines": [
+        "Mecánico",
+        "Eléctrico",
+        "Instrumentación",
+        "Mantenimiento"
+      ],
+      "specialty": "Mecánico · Eléctrico · Instrumentación · Mantenimiento",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "MEC-CA-MASA-AEST",
+          "name": "Asociación de Empresas de Servicios de Tarragona (AEST)",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "MASA Mantenimiento y Montajes Industriales, S.A.",
+          "entity_scope": "Empresa / marca",
+          "source": "https://www.aestarragona.org/empresas/masa-mantenimiento-y-montajes-industriales-s-a/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "EL01",
+      "name": "ISOTRON",
+      "legal_name": "ISOTRON, S.A.U.",
+      "nif": "A33684309",
+      "group": "Grupo ISASTUR",
+      "city": "Llanera",
+      "provinces": [
+        "Asturias"
+      ],
+      "website": "https://www.isastur.com/es/isotron",
+      "disciplines": [
+        "Eléctrico",
+        "Instrumentación",
+        "Automatización y control",
+        "Subestaciones"
+      ],
+      "specialty": "Eléctrico · Instrumentación · Automatización y control · Subestaciones",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "EL-CA01",
+          "name": "ADEMI — Asociación de Empresas de Ingeniería, Montajes, Mantenimientos y Servicios Industriales",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "ISOTRÓN",
+          "entity_scope": "Empresa / marca coincidente",
+          "source": "https://ademi.com/empresas-asociadas/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "BOP parque eólico Palomas y subestación 150 kV, Uruguay",
+          "year": 2013,
+          "source": "https://www.isastur.com/es/isotron/notice/view/21"
+        },
+        {
+          "project": "BOS planta fotovoltaica 118 MW, México",
+          "year": 2019,
+          "source": "https://www.isastur.com/external/in/in50_portada.html"
+        }
+      ]
+    },
+    {
+      "id": "EL02",
+      "name": "Elecnor",
+      "legal_name": "Elecnor Servicios y Proyectos, S.A.U.",
+      "nif": "A79486833",
+      "group": "Grupo Elecnor",
+      "city": "Madrid; delegación Norte en Bilbao",
+      "provinces": [
+        "Madrid",
+        "Bizkaia"
+      ],
+      "website": "https://www.elecnor.com/",
+      "disciplines": [
+        "Eléctrico",
+        "Instrumentación y control",
+        "MEP",
+        "Subestaciones",
+        "Civil"
+      ],
+      "specialty": "Eléctrico · Instrumentación y control · MEP · Subestaciones · Civil",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "EL-CA02",
+          "name": "ADEMI — Asociación de Empresas de Ingeniería, Montajes, Mantenimientos y Servicios Industriales",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "ELECNOR",
+          "entity_scope": "Grupo / marca; sociedad no identificada por NIF",
+          "source": "https://ademi.com/empresas-asociadas/",
+          "verified_on": "2026-12-08"
+        },
+        {
+          "id": "EL-CA08",
+          "name": "ANESE — Asociación Nacional de Empresas de Servicios Energéticos",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "Elecnor",
+          "entity_scope": "Marca Elecnor; NIF no publicado",
+          "source": "https://www.anese.es/socios/elecnor/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Modernización de subestaciones Miraflores, Laínez, Bellavista y El Centro; conexiones 138 kV, Honduras",
+          "year": 2022,
+          "source": "https://www.grupoelecnor.com/noticias/elecnor-fortalecera-el-sistema-electrico-interconectado-de-honduras-con-dos-nuevos-contratos-por-565-millones"
+        },
+        {
+          "project": "Instalación de catenaria de la Y vasca",
+          "year": null,
+          "source": "https://www.elecnor.com/noticias/adjudicada-la-instalacion-de-la-catenaria-del-ave-vasco-con-participacion-de-elecnor"
+        }
+      ]
+    },
+    {
+      "id": "EL03",
+      "name": "SEMI",
+      "legal_name": "Sociedad Española de Montajes Industriales, S.A.",
+      "nif": "A28018083",
+      "group": "Cobra IS / VINCI",
+      "city": "Madrid",
+      "provinces": [
+        "Madrid"
+      ],
+      "website": "https://gruposemi.com/",
+      "disciplines": [
+        "Eléctrico",
+        "Instrumentación y control",
+        "Subestaciones",
+        "Electrificación ferroviaria",
+        "Renovables"
+      ],
+      "specialty": "Eléctrico · Instrumentación y control · Subestaciones · Electrificación ferroviaria · Renovables",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "EL-CA03",
+          "name": "ADEMI — Asociación de Empresas de Ingeniería, Montajes, Mantenimientos y Servicios Industriales",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "SEMI",
+          "entity_scope": "Empresa / marca coincidente",
+          "source": "https://ademi.com/empresas-asociadas/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "EL04",
+      "name": "CYMI",
+      "legal_name": "Control y Montajes Industriales CYMI, S.A.",
+      "nif": "A59920330",
+      "group": "Cobra IS / VINCI",
+      "city": "Madrid",
+      "provinces": [
+        "Madrid"
+      ],
+      "website": "https://cymisa.com/",
+      "disciplines": [
+        "Eléctrico",
+        "Instrumentación y control",
+        "Automatización",
+        "Subestaciones"
+      ],
+      "specialty": "Eléctrico · Instrumentación y control · Automatización · Subestaciones",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "EL-CA04",
+          "name": "ADEMI — Asociación de Empresas de Ingeniería, Montajes, Mantenimientos y Servicios Industriales",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "CYMI",
+          "entity_scope": "Empresa / marca coincidente",
+          "source": "https://ademi.com/empresas-asociadas/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "EL05",
+      "name": "Eiffage Energía Sistemas",
+      "legal_name": "Eiffage Energía, S.L.U.",
+      "nif": "B02272490",
+      "group": "Eiffage",
+      "city": "Albacete",
+      "provinces": [
+        "Albacete"
+      ],
+      "website": "https://www.eiffageenergiasistemas.com/",
+      "disciplines": [
+        "Eléctrico",
+        "Instrumentación y control",
+        "Mecánico",
+        "MEP",
+        "Subestaciones",
+        "Renovables"
+      ],
+      "specialty": "Eléctrico · Instrumentación y control · Mecánico · MEP · Subestaciones · Renovables",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "EL-CA05",
+          "name": "ADEMI — Asociación de Empresas de Ingeniería, Montajes, Mantenimientos y Servicios Industriales",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "EIFFAGE ENERGÍA",
+          "entity_scope": "Empresa / marca coincidente",
+          "source": "https://ademi.com/empresas-asociadas/",
+          "verified_on": "2026-12-08"
+        },
+        {
+          "id": "EL-CA09",
+          "name": "ANESE — Asociación Nacional de Empresas de Servicios Energéticos",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "Eiffage Energía",
+          "entity_scope": "Empresa / marca coincidente",
+          "source": "https://www.anese.es/socios/eiffage-energia/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Complejo eólico Terrer — infraestructura eléctrica",
+          "year": 2026,
+          "source": "https://www.eiffage.com/en/media/news/eiffage-wins-two-contracts-for-the-construction-of-the-infrastructure-for-two-onshore-wind-farms-in-spain-for-a-total-value-of-80-million-euros"
+        },
+        {
+          "project": "Parque eólico Canales Sur, Palencia",
+          "year": 2026,
+          "source": "https://www.eiffage.com/en/media/news/eiffage-wins-two-contracts-for-the-construction-of-the-infrastructure-for-two-onshore-wind-farms-in-spain-for-a-total-value-of-80-million-euros"
+        },
+        {
+          "project": "Instalación fotovoltaica para regadío en Aguas Nuevas, Albacete",
+          "year": 2026,
+          "source": "https://www.eiffageenergiasistemas.com/2026/09/11/eiffage-energia-sistemas-completa-la-mayor-planta-fotovoltaica-para-regadio-de-seiasa-en-espana/"
+        }
+      ]
+    },
+    {
+      "id": "EL06",
+      "name": "COMSA Industrial",
+      "legal_name": "COMSA Instalaciones y Sistemas Industriales, S.A.U.",
+      "nif": "A64381072",
+      "group": "COMSA Corporación",
+      "city": "Barcelona",
+      "provinces": [
+        "Barcelona"
+      ],
+      "website": "https://www.comsa.com/",
+      "disciplines": [
+        "Eléctrico",
+        "Instrumentación y control",
+        "MEP",
+        "Electromecánico",
+        "Telecomunicaciones"
+      ],
+      "specialty": "Eléctrico · Instrumentación y control · MEP · Electromecánico · Telecomunicaciones",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "EL-CA06",
+          "name": "ADEMI — Asociación de Empresas de Ingeniería, Montajes, Mantenimientos y Servicios Industriales",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "COMSA",
+          "entity_scope": "Grupo / marca; sociedad no identificada por NIF",
+          "source": "https://ademi.com/empresas-asociadas/",
+          "verified_on": "2026-12-08"
+        },
+        {
+          "id": "EL-CA10",
+          "name": "MAFEX — Asociación Ferroviaria Española",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "COMSA",
+          "entity_scope": "Grupo / marca; no NIF individual",
+          "source": "https://mafex.es/empresas-asociadas/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Sistemas de telecomunicaciones y energía de estaciones L9 Metro Barcelona",
+          "year": 2025,
+          "source": "https://www.fccindustrial.com/w/fcc-industrial-consigue-el-contrato-telecomunicaciones-y-energia-de-las-estaciones-de-la-linea-9-del-metro-barcelona"
+        },
+        {
+          "project": "Electrificación de muelles del Puerto de Bilbao, fase 2",
+          "year": 2025,
+          "source": "https://www.bilbaoport.eus/noticias/el-puerto-de-bilbao-aumenta-su-resiliencia-energetica-y-su-compromiso-con-la-sostenibilidad-con-la-adjudicacion-de-la-segunda-fase-de-las-obras-de-electrificacion-de-muelles/"
+        },
+        {
+          "project": "Instalaciones eléctricas y telecomunicaciones CERN, Francia/Suiza",
+          "year": 2015,
+          "source": "https://www.comsa.com/ingenieria-industrial/emte-se-adjudica-el-suministro-y-el-mantenimiento-electrico-y-de-telecomunicaciones-de-las-instalaciones-del-cern-en-francia-y-suiza/"
+        }
+      ]
+    },
+    {
+      "id": "EL07",
+      "name": "SAMPOL",
+      "legal_name": "SAMPOL Ingeniería y Obras, S.A.",
+      "nif": "A07088206",
+      "group": "Grupo SAMPOL",
+      "city": "Palma",
+      "provinces": [
+        "Illes Balears"
+      ],
+      "website": "https://sampol.com/",
+      "disciplines": [
+        "Eléctrico",
+        "Instrumentación y control",
+        "Mecánico",
+        "MEP",
+        "Energía"
+      ],
+      "specialty": "Eléctrico · Instrumentación y control · Mecánico · MEP · Energía",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "EL-CA11",
+          "name": "ACOGEN — Asociación Española de Cogeneración",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "SAMPOL INGENIERIA Y OBRAS, S.A.",
+          "entity_scope": "Razón social coincidente",
+          "source": "https://www.acogen.es/miembros-asociacion/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Electrificación de muelles Puerto de Bilbao, fase 2",
+          "year": 2025,
+          "source": "https://www.bilbaoport.eus/noticias/el-puerto-de-bilbao-aumenta-su-resiliencia-energetica-y-su-compromiso-con-la-sostenibilidad-con-la-adjudicacion-de-la-segunda-fase-de-las-obras-de-electrificacion-de-muelles/"
+        }
+      ]
+    },
+    {
+      "id": "EL08",
+      "name": "PINE",
+      "legal_name": "Pine Instalaciones y Montajes, S.A.U.",
+      "nif": "A48713416",
+      "group": "",
+      "city": "Zamudio",
+      "provinces": [
+        "Bizkaia"
+      ],
+      "website": "https://pine.zimacorp.es/",
+      "disciplines": [
+        "Eléctrico",
+        "Instrumentación y control",
+        "Cuadros eléctricos",
+        "Naval",
+        "Energía"
+      ],
+      "specialty": "Eléctrico · Instrumentación y control · Cuadros eléctricos · Naval · Energía",
+      "verified_on": "2026-12-08",
+      "associations": [],
+      "references": []
+    },
+    {
+      "id": "EL09",
+      "name": "EDS Ingeniería y Montajes",
+      "legal_name": "E.D.S. Ingeniería y Montajes, S.A.",
+      "nif": "A48113583",
+      "group": "Eiffage Energía Sistemas",
+      "city": "Galdakao",
+      "provinces": [
+        "Bizkaia"
+      ],
+      "website": "https://www.eiffageenergiasistemas.com/eiffage/filiales-de-eiffage-energia/eds/",
+      "disciplines": [
+        "Eléctrico",
+        "Instrumentación y control",
+        "Telecomunicaciones",
+        "MEP"
+      ],
+      "specialty": "Eléctrico · Instrumentación y control · Telecomunicaciones · MEP",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "EL-CA12",
+          "name": "Fundación Industrial Navarra",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "EDS Ingeniería y Montajes",
+          "entity_scope": "Empresa / marca coincidente",
+          "source": "https://fundacionindustrialnavarra.com/empresas-asociadas/eds-ingenieria-y-montajes/",
+          "verified_on": "2026-12-08"
+        },
+        {
+          "id": "EL-CA13",
+          "name": "AIER",
+          "type": "Directorio de instaladores",
+          "status": "Por confirmar",
+          "status_detail": "Ficha de instalador; afiliación no acreditada.",
+          "member_entity": "EDS Ingeniería y Montajes S.A.U.",
+          "entity_scope": "Empresa / marca coincidente",
+          "source": "https://aier.es/instaladores/eds-ingenieria-y-montajes-s-a-u/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Adjudicación de instalaciones eléctricas expediente expjaso742763",
+          "year": 2026,
+          "source": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso742763/es_doc/"
+        }
+      ]
+    },
+    {
+      "id": "EL10",
+      "name": "Archanda Plantas Industriales",
+      "legal_name": "Archanda Plantas Industriales, S.L.",
+      "nif": "B95630190",
+      "group": "",
+      "city": "Erandio (Asua)",
+      "provinces": [
+        "Bizkaia"
+      ],
+      "website": "https://archanda.com/",
+      "disciplines": [
+        "Mecánico",
+        "Tubería",
+        "Montaje industrial"
+      ],
+      "specialty": "Mecánico · Tubería · Montaje industrial",
+      "verified_on": "2026-12-08",
+      "associations": [],
+      "references": []
+    },
+    {
+      "id": "EL11",
+      "name": "TEIGA TMI",
+      "legal_name": "Teiga TMI, S.L.",
+      "nif": "B15030026",
+      "group": "Voltan Group",
+      "city": "Bergondo",
+      "provinces": [
+        "A Coruña"
+      ],
+      "website": "https://teigatmi.com/",
+      "disciplines": [
+        "Eléctrico",
+        "Instrumentación y control",
+        "Mecánico",
+        "Tubería",
+        "Cuadros ATEX"
+      ],
+      "specialty": "Eléctrico · Instrumentación y control · Mecánico · Tubería · Cuadros ATEX",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "EL-CA14",
+          "name": "ASIME — Asociación de Industrias del Metal y Tecnologías Asociadas de Galicia",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "TEIGA TMI, S.L.",
+          "entity_scope": "Razón social coincidente",
+          "source": "https://asime.es/glossary/teiga-tmi-s-l/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "EL12",
+      "name": "Negratín",
+      "legal_name": "Instalaciones Negratín, S.L.U.",
+      "nif": "B23383375",
+      "group": "Negratín",
+      "city": "Armilla (oficina central publicada); Peligros (domicilio en aviso legal)",
+      "provinces": [
+        "Granada"
+      ],
+      "website": "https://www.negratin.com/",
+      "disciplines": [
+        "Eléctrico",
+        "Instrumentación y control",
+        "Instalaciones industriales",
+        "Renovables",
+        "BESS"
+      ],
+      "specialty": "Eléctrico · Instrumentación y control · Instalaciones industriales · Renovables · BESS",
+      "verified_on": "2026-12-08",
+      "associations": [],
+      "references": []
+    },
+    {
+      "id": "EL13",
+      "name": "Cox T&I",
+      "legal_name": "Cox T&I, S.L.",
+      "nif": "B13966890",
+      "group": "Grupo Cox",
+      "city": "Dos Hermanas",
+      "provinces": [
+        "Sevilla"
+      ],
+      "website": "https://grupocox.com/",
+      "disciplines": [
+        "Eléctrico",
+        "Electromecánico",
+        "Subestaciones",
+        "Transmisión"
+      ],
+      "specialty": "Eléctrico · Electromecánico · Subestaciones · Transmisión",
+      "verified_on": "2026-12-08",
+      "associations": [],
+      "references": [
+        {
+          "project": "Primera adjudicación de transmisión eléctrica del grupo Cox en Perú, Belaunde Terry–Tarapoto Norte",
+          "year": 2026,
+          "source": "https://grupocox.com/cox-se-adjudica-su-primer-proyecto-de-transmision-electrica-en-peru-y-amplia-su-presencia-en-latinoamerica/"
+        }
+      ]
+    },
+    {
+      "id": "EL14",
+      "name": "INELBO / SGA Solutions",
+      "legal_name": "Instalaciones Eléctricas y Bobinajes, S.A.U.",
+      "nif": "A03282878",
+      "group": "Eiffage Energía Sistemas",
+      "city": "Alicante",
+      "provinces": [
+        "Alicante"
+      ],
+      "website": "https://www.eiffageenergiasistemas.com/eiffage/filiales-de-eiffage-energia/inelbo/",
+      "disciplines": [
+        "Eléctrico",
+        "Automatización y control",
+        "MEP",
+        "Cuadros eléctricos"
+      ],
+      "specialty": "Eléctrico · Automatización y control · MEP · Cuadros eléctricos",
+      "verified_on": "2026-12-08",
+      "associations": [],
+      "references": []
+    },
+    {
+      "id": "EL15",
+      "name": "IMESAPI",
+      "legal_name": "Imesapi, S.A.",
+      "nif": "A28010478",
+      "group": "Grupo ImesAPI / VINCI",
+      "city": "Madrid",
+      "provinces": [
+        "Madrid"
+      ],
+      "website": "https://www.imesapi.es/",
+      "disciplines": [
+        "Eléctrico",
+        "MEP",
+        "Electromecánico",
+        "Control",
+        "Mantenimiento industrial"
+      ],
+      "specialty": "Eléctrico · MEP · Electromecánico · Control · Mantenimiento industrial",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "EL-CA15",
+          "name": "ADHAC — Asociación de Empresas de Redes de Calor y Frío",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "IMESAPI",
+          "entity_scope": "Empresa / marca coincidente",
+          "source": "https://www.adhac.es/empresas-asociadas.php",
+          "verified_on": "2026-12-08"
+        },
+        {
+          "id": "EL-CA16",
+          "name": "AMI — Asociación de Empresas de Mantenimiento Integral y Servicios Energéticos",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "IMESAPI",
+          "entity_scope": "Empresa / marca coincidente",
+          "source": "https://www.amiasociacion.es/empresas-asociadas.php?id=27",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "EL16",
+      "name": "FCC Industrial",
+      "legal_name": "FCC Industrial e Infraestructuras Energéticas, S.A.",
+      "nif": "A28482024",
+      "group": "Grupo FCC",
+      "city": "Madrid",
+      "provinces": [
+        "Madrid"
+      ],
+      "website": "https://www.fccindustrial.com/",
+      "disciplines": [
+        "Eléctrico",
+        "Instrumentación y control",
+        "Mecánico",
+        "MEP",
+        "Civil",
+        "Tubería"
+      ],
+      "specialty": "Eléctrico · Instrumentación y control · Mecánico · MEP · Civil · Tubería",
+      "verified_on": "2026-12-08",
+      "associations": [
+        {
+          "id": "EL-CA07",
+          "name": "ADEMI — Asociación de Empresas de Ingeniería, Montajes, Mantenimientos y Servicios Industriales",
+          "type": "Asociación o red",
+          "status": "Vínculo publicado",
+          "status_detail": "Vínculo publicado en la fuente; vigencia a reconfirmar.",
+          "member_entity": "FCC INDUSTRIAL E INFRAESTRUCTURAS ENERGÉTICAS, S.A.",
+          "entity_scope": "Empresa / marca coincidente",
+          "source": "https://ademi.com/empresas-asociadas/",
+          "verified_on": "2026-12-08"
+        }
+      ],
+      "references": [
+        {
+          "project": "Renovación de suministro de combustible e hidrantes aeropuerto de Dublín",
+          "year": 2016,
+          "source": "https://www.fccindustrial.com/w/fcc-industrial-gana-un-contrato-de-33-millones-de-euros-en-el-aeropuerto-de-dublin-irlanda-"
+        },
+        {
+          "project": "Telecomunicaciones y energía estaciones L9 Metro Barcelona",
+          "year": 2025,
+          "source": "https://www.fccindustrial.com/w/fcc-industrial-consigue-el-contrato-telecomunicaciones-y-energia-de-las-estaciones-de-la-linea-9-del-metro-barcelona"
+        }
+      ]
+    },
+    {
+      "id": "EL17",
+      "name": "INDUTEC (Grupo Marco)",
+      "legal_name": "INDUTEC Instalaciones y Energía, S.A.",
+      "nif": "A99522856",
+      "group": "Grupo Marco",
+      "city": "Zaragoza; oficina de instalaciones en Madrid",
+      "provinces": [
+        "Zaragoza",
+        "Madrid"
+      ],
+      "website": "https://indutecsa.es/",
+      "disciplines": [
+        "Eléctrico",
+        "Automatización y control",
+        "MEP",
+        "Mecánico",
+        "PCI",
+        "Renovables"
+      ],
+      "specialty": "Eléctrico · Automatización y control · MEP · Mecánico · PCI · Renovables",
+      "verified_on": "2026-12-08",
+      "associations": [],
+      "references": [
+        {
+          "project": "Adecuación y mejora de extinción automática en salas técnicas del Puesto de Mando Atocha, Madrid",
+          "year": 2024,
+          "source": "https://www.boe.es/boe/dias/2024/05/22/pdfs/BOE-B-2024-18471.pdf"
+        }
+      ]
+    }
+  ],
+  "participations": [
+    {
+      "id": "CIV-PT-001",
+      "company_id": "CIV03",
+      "company_name": "Sorigué / ACSA Obras e Infraestructuras",
+      "event_id": "EV-SMART-CITY-EXPO-2026",
+      "event_name": "Smart City Expo World Congress",
+      "edition": "2026 / 15ª",
+      "start_date": "2026-11-03",
+      "end_date": "2026-11-05",
+      "city": "L'Hospitalet de Llobregat / Barcelona",
+      "country": "España",
+      "venue": "Fira Barcelona — Gran Via",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "Pabellón2, nivel0, calleE · 130",
+      "exhibitor_entity": "Sorigué",
+      "entity_scope": "Marca/grupo; no NIF ACSA acreditado como expositor",
+      "exhibitor_source": "https://smartcity.sorigue.com/",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://smartcity.sorigue.com/",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "CIV-PT-002",
+      "company_id": "CIV03",
+      "company_name": "Sorigué / ACSA Obras e Infraestructuras",
+      "event_id": "EV-MUNICIPALIA-2025",
+      "event_name": "Municipalia",
+      "edition": "2025 / 23ª",
+      "start_date": "2025-10-21",
+      "end_date": "2025-10-23",
+      "city": "Lleida",
+      "country": "España",
+      "venue": "Recinto Fira de Lleida",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "Exterior · E63",
+      "exhibitor_entity": "Sorigué",
+      "entity_scope": "Marca/grupo; no sociedad ACSA especificada",
+      "exhibitor_source": "https://www.sorigue.com/es/municipalia2025",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://www.sorigue.com/es/municipalia2025",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "CIV-PT-003",
+      "company_id": "CIV13",
+      "company_name": "CALAF Constructora",
+      "event_id": "EV-IFAT-MUNICH-2026",
+      "event_name": "IFAT Munich",
+      "edition": "2026",
+      "start_date": "2026-05-04",
+      "end_date": "2026-05-07",
+      "city": "Múnich",
+      "country": "Alemania",
+      "venue": "Trade Fair Center Messe München",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "B6 · 301",
+      "exhibitor_entity": "PICVISA Machine Vision Systems",
+      "entity_scope": "Otra sociedad del grupo CALAF; no CALAF Constructora",
+      "exhibitor_source": "https://picvisa.com/picvisa-at-ifat-2026-new-technology-real-plants-hall-b6-booth-301/",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://messe-muenchen.de/en/events/ifat-munich/",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "CIV-PT-004",
+      "company_id": "CIV07",
+      "company_name": "Lantania",
+      "event_id": "EV-SIEE-POLLUTEC-2026",
+      "event_name": "SIEE Pollutec",
+      "edition": "2026 / 21ª",
+      "start_date": "2026-06-01",
+      "end_date": "2026-06-04",
+      "city": "Argel",
+      "country": "Argelia",
+      "venue": "Palais des Expositions SAFEX — Pins Maritimes",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "PabellónCentral del evento; ubicación exacta no publicada",
+      "exhibitor_entity": "Lantania / negocio de agua",
+      "entity_scope": "Marca/grupo; no NIF LantaniaSAU especificado",
+      "exhibitor_source": "https://www.lantania.com/lantania-refuerza-su-actividad-en-argelia-con-dos-nuevos-contratos-de-tratamiento-de-aguas-industriales/",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://www.siee-pollutec.com/informations-pratiques/",
+      "source_date": "2026-06-01",
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "CIV-PT-005",
+      "company_id": "CIV03",
+      "company_name": "Sorigué / ACSA Obras e Infraestructuras",
+      "event_id": "EV-VI-CONGRESO-ANDALUZ-DE-CARRETERAS-2026",
+      "event_name": "VI Congreso Andaluz de Carreteras",
+      "edition": "2026 / VI",
+      "start_date": "2026-03-25",
+      "end_date": "2026-03-27",
+      "city": "Córdoba",
+      "country": "España",
+      "venue": "",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "",
+      "exhibitor_entity": "Sorigué / Infraestructuras y Materiales",
+      "entity_scope": "Grupo/división; no NIF ACSA especificado",
+      "exhibitor_source": "https://www.sorigue.com/en/press-room/news/sorigue-shares-its-expertise-6th-andalusian-roads-congress",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://www.sorigue.com/en/press-room/news/sorigue-shares-its-expertise-6th-andalusian-roads-congress",
+      "source_date": "2026-03-30",
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "CIV-PT-009",
+      "company_id": "CIV03",
+      "company_name": "Sorigué / ACSA Obras e Infraestructuras",
+      "event_id": "EV-SMART-CITY-EXPO-2027",
+      "event_name": "Smart City Expo World Congress",
+      "edition": "2027 / 16ª",
+      "start_date": "2027-11-02",
+      "end_date": "2027-11-04",
+      "city": "L'Hospitalet de Llobregat / Barcelona",
+      "country": "España",
+      "venue": "Fira Barcelona — Gran Via",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "Sorigué",
+      "entity_scope": "Objetivo de seguimiento; entidad futura pendiente",
+      "exhibitor_source": "https://smartcity.sorigue.com/",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://www.smartcityexpo.com/press_release/smartcityexpo_s078/smart-city-expo-closes-its-15th-edition-showing-the-real-impact-of-urban-solutions/",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "CIV-PT-010",
+      "company_id": "CIV03",
+      "company_name": "Sorigué / ACSA Obras e Infraestructuras",
+      "event_id": "EV-MUNICIPALIA-2027",
+      "event_name": "Municipalia",
+      "edition": "2027",
+      "start_date": "2027-10-19",
+      "end_date": "2027-10-21",
+      "city": "Lleida",
+      "country": "España",
+      "venue": "Fira de Lleida; recinto exacto a reconfirmar",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "Sorigué",
+      "entity_scope": "Objetivo de seguimiento; entidad futura pendiente",
+      "exhibitor_source": "https://www.sorigue.com/es/municipalia2025",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://firadelleida.com/es/calendari-2027",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "CIV-PT-011",
+      "company_id": "CIV13",
+      "company_name": "CALAF Constructora",
+      "event_id": "EV-IFAT-MUNICH-2028",
+      "event_name": "IFAT Munich",
+      "edition": "2028",
+      "start_date": "2028-05-29",
+      "end_date": "2028-06-01",
+      "city": "Múnich",
+      "country": "Alemania",
+      "venue": "Trade Fair Center Messe München",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "PICVISA (grupo CALAF)",
+      "entity_scope": "Objetivo de seguimiento; entidad futura pendiente",
+      "exhibitor_source": "https://picvisa.com/picvisa-at-ifat-2026-new-technology-real-plants-hall-b6-booth-301/",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://ifat.de/en/trade-fair/plan-your-visit/opening-hours/",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "CIV-PT-012",
+      "company_id": "CIV07",
+      "company_name": "Lantania",
+      "event_id": "EV-SIEE-POLLUTEC-2027",
+      "event_name": "SIEE Pollutec",
+      "edition": "2027",
+      "start_date": "2027-03-29",
+      "end_date": "2027-04-01",
+      "city": "Argel",
+      "country": "Argelia",
+      "venue": "SAFEX — Pins Maritimes",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "Lantania / NMDC Lantania Water (a verificar)",
+      "entity_scope": "Objetivo de seguimiento; entidad futura pendiente",
+      "exhibitor_source": "https://www.lantania.com/lantania-refuerza-su-actividad-en-argelia-con-dos-nuevos-contratos-de-tratamiento-de-aguas-industriales/",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://www.siee-pollutec.com/",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "MEC-PA-TAMOIN-DS-2026",
+      "company_id": "MEC-04",
+      "company_name": "TAMOIN",
+      "event_id": "EV-DS-INDUSTRY-2026",
+      "event_name": "DS Industry",
+      "edition": "2026",
+      "start_date": "2026-11-03",
+      "end_date": "2026-11-05",
+      "city": "Barakaldo (Bizkaia; área de Bilbao)",
+      "country": "España",
+      "venue": "Bilbao Exhibition Centre",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "",
+      "exhibitor_entity": "TAMOIN",
+      "entity_scope": "Marca de la empresa",
+      "exhibitor_source": "https://bilbaoexhibitioncentre.com/en/ds-industry-new-event-for-more-competitive-sustainable-decarbonized-industry/",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://dsindustry.bilbaoexhibitioncentre.com/informacion/ficha-tecnica/",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "MEC-PA-TAMOIN-WNE-2025",
+      "company_id": "MEC-04",
+      "company_name": "TAMOIN",
+      "event_id": "EV-WNE-2025",
+      "event_name": "World Nuclear Exhibition",
+      "edition": "2025",
+      "start_date": "2025-11-04",
+      "end_date": "2025-11-06",
+      "city": "Villepinte (París)",
+      "country": "Francia",
+      "venue": "Paris Nord Villepinte",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "",
+      "exhibitor_entity": "TAMOIN",
+      "entity_scope": "Marca de la empresa",
+      "exhibitor_source": "https://tamoin.com/participacion-en-la-wne/",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://rxglobal.com/world-nuclear-exhibition-2025",
+      "source_date": "2025-11-10",
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "MEC-PA-GOMUR-AMM-2026",
+      "company_id": "MEC-14",
+      "company_name": "Grupo GOMUR / Montajes Gomur",
+      "event_id": "EV-ADVANCED-MANUFACTURING-MADRID-2026",
+      "event_name": "Advanced Manufacturing Madrid",
+      "edition": "2026",
+      "start_date": "2026-11-04",
+      "end_date": "2026-11-05",
+      "city": "Madrid",
+      "country": "España",
+      "venue": "IFEMA Madrid, pabellones 2, 4 y 6",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "4C12",
+      "exhibitor_entity": "GRUPO GOMUR",
+      "entity_scope": "Grupo; incluye Montajes Gomur y otras sociedades",
+      "exhibitor_source": "https://www.advancedmanufacturingmadrid.com/es/exhibitors/grupo-gomur-231774/",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://www.advancedmanufacturingmadrid.com/es/visitar/organiza-tu-visita/",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "MEC-PA-GOMUR-GI-2025",
+      "company_id": "MEC-14",
+      "company_name": "Grupo GOMUR / Montajes Gomur",
+      "event_id": "EV-GLOBAL-INDUSTRIE-2025",
+      "event_name": "Global Industrie",
+      "edition": "2025",
+      "start_date": "2025-03-11",
+      "end_date": "2025-03-14",
+      "city": "Chassieu (Lyon)",
+      "country": "Francia",
+      "venue": "Eurexpo Lyon",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "5E124",
+      "exhibitor_entity": "GRUPO GOMUR",
+      "entity_scope": "Grupo; incluye Montajes Gomur y otras sociedades",
+      "exhibitor_source": "https://mygi.global-industrie.com/event/gi-2025-salon-exhibiton/exhibitor/RXhoaWJpdG9yXzIwNTg0MzM%3D",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://www.global-industrie.com/storage/file_manager_files/2025/03/gi-cp-bilan.pdf",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "MEC-PA-MASA-MMH-2026",
+      "company_id": "MEC-15",
+      "company_name": "MASA",
+      "event_id": "EV-MMH-2026",
+      "event_name": "Mining and Minerals Hall",
+      "edition": "2026",
+      "start_date": "2026-10-20",
+      "end_date": "2026-10-22",
+      "city": "Sevilla",
+      "country": "España",
+      "venue": "FIBES",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "3157",
+      "exhibitor_entity": "MASA",
+      "entity_scope": "Marca de la empresa",
+      "exhibitor_source": "https://masagrupo.com/pt/masa-participa-no-evento-de-mineracao-de-minerais-hall-2026/",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://fibes.es/evento/mmh/",
+      "source_date": "2026-10-19",
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "MEC-PA-BABCOCK-ISASTUR-INTERSOLAR-2026",
+      "company_id": "MEC-05",
+      "company_name": "Babcock Montajes",
+      "event_id": "EV-INTERSOLAR-EUROPE-2026",
+      "event_name": "Intersolar Europe",
+      "edition": "2026",
+      "start_date": "2026-06-23",
+      "end_date": "2026-06-25",
+      "city": "Múnich",
+      "country": "Alemania",
+      "venue": "Messe München",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "",
+      "exhibitor_entity": "ISASTUR",
+      "entity_scope": "Grupo de Babcock Montajes; Babcock no figura individualmente",
+      "exhibitor_source": "https://www.isastur.com/es/noticias/detalles/fba44d/isastur-participa-en-intersolar-europe-2026-el-principal-encuentro-internacional-del-sector-fotovoltaico",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://www.intersolar.de/media/doc/635aa1544a414e0577373742",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "MEC-PA-CAMETO-GENERA-2024",
+      "company_id": "MEC-01",
+      "company_name": "CAMETO",
+      "event_id": "EV-GENERA-2024",
+      "event_name": "GENERA",
+      "edition": "2024",
+      "start_date": "2024-02-06",
+      "end_date": "2024-02-08",
+      "city": "Madrid",
+      "country": "España",
+      "venue": "IFEMA Madrid",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "10 · 10C08",
+      "exhibitor_entity": "CAMETO",
+      "entity_scope": "Marca; sociedad expositora concreta no indicada",
+      "exhibitor_source": "https://es.linkedin.com/posts/cameto-proyectosdeingenieriahidraulicosyenergeticos_genera2024-genera2024-energ%C3%ADarenovable-activity-7160731124585922562-Mo6y",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://www.ifema.es/genera/notas-prensa/manana-comienza-gran-cita-",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "MEC-PA-TAMOIN-WNE-2027",
+      "company_id": "MEC-04",
+      "company_name": "TAMOIN",
+      "event_id": "EV-WNE-2027",
+      "event_name": "World Nuclear Exhibition",
+      "edition": "2027",
+      "start_date": "2027-12-07",
+      "end_date": "2027-12-09",
+      "city": "Villepinte (París)",
+      "country": "Francia",
+      "venue": "Paris Nord Villepinte, halls 5A y 6",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "TAMOIN",
+      "entity_scope": "Empresa / marca",
+      "exhibitor_source": "https://tamoin.com/participacion-en-la-wne/",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://www.world-nuclear-exhibition.com/en-gb/practical-information.html",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "MEC-PA-GOMUR-AMM-2027",
+      "company_id": "MEC-14",
+      "company_name": "Grupo GOMUR / Montajes Gomur",
+      "event_id": "EV-ADVANCED-MANUFACTURING-MADRID-2027",
+      "event_name": "Advanced Manufacturing Madrid",
+      "edition": "2027",
+      "start_date": "2027-11-03",
+      "end_date": "2027-11-04",
+      "city": "Madrid",
+      "country": "España",
+      "venue": "IFEMA Madrid, pabellones 8 y 10",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "GRUPO GOMUR",
+      "entity_scope": "Grupo",
+      "exhibitor_source": "https://www.advancedmanufacturingmadrid.com/es/exhibitors/grupo-gomur-231774/",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://www.advancedmanufacturingmadrid.com/es/visitar/organiza-tu-visita/como-llegar/",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "MEC-PA-GOMUR-GI-2027",
+      "company_id": "MEC-14",
+      "company_name": "Grupo GOMUR / Montajes Gomur",
+      "event_id": "EV-GLOBAL-INDUSTRIE-2027",
+      "event_name": "Global Industrie",
+      "edition": "2027",
+      "start_date": "2027-03-15",
+      "end_date": "2027-03-18",
+      "city": "Chassieu (Lyon)",
+      "country": "Francia",
+      "venue": "Eurexpo Lyon",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "GRUPO GOMUR",
+      "entity_scope": "Grupo",
+      "exhibitor_source": "https://mygi.global-industrie.com/event/gi-2025-salon-exhibiton/exhibitor/RXhoaWJpdG9yXzIwNTg0MzM%3D",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://www.global-industrie.com/acces-date-lieux",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "MEC-PA-MASA-MMH-2028",
+      "company_id": "MEC-15",
+      "company_name": "MASA",
+      "event_id": "EV-MMH-2028",
+      "event_name": "Mining and Minerals Hall",
+      "edition": "2028",
+      "start_date": "2028-10-17",
+      "end_date": "2028-10-19",
+      "city": "Sevilla",
+      "country": "España",
+      "venue": "FIBES",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "MASA",
+      "entity_scope": "Empresa / marca",
+      "exhibitor_source": "https://masagrupo.com/pt/masa-participa-no-evento-de-mineracao-de-minerais-hall-2026/",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://fibes.es/2026/mining-and-minerals-hall-2026-bate-records-con-332-expositores-y-un-33-mas-de-superficie-expositiva/",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "MEC-PA-BABCOCK-ISASTUR-INTERSOLAR-2027",
+      "company_id": "MEC-05",
+      "company_name": "Babcock Montajes",
+      "event_id": "EV-INTERSOLAR-EUROPE-2027",
+      "event_name": "Intersolar Europe",
+      "edition": "2027",
+      "start_date": "2027-06-08",
+      "end_date": "2027-06-10",
+      "city": "Múnich",
+      "country": "Alemania",
+      "venue": "Messe München",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "ISASTUR",
+      "entity_scope": "Grupo de Babcock; presencia individual por confirmar",
+      "exhibitor_source": "https://www.isastur.com/es/noticias/detalles/fba44d/isastur-participa-en-intersolar-europe-2026-el-principal-encuentro-internacional-del-sector-fotovoltaico",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://www.intersolar.de/home",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "MEC-PA-TAMOIN-DS-2028",
+      "company_id": "MEC-04",
+      "company_name": "TAMOIN",
+      "event_id": "EV-DS-INDUSTRY-2028",
+      "event_name": "DS Industry",
+      "edition": "2028",
+      "start_date": null,
+      "end_date": null,
+      "city": "Barakaldo (Bizkaia; área de Bilbao)",
+      "country": "España",
+      "venue": "Bilbao Exhibition Centre",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "TAMOIN",
+      "entity_scope": "Empresa / marca",
+      "exhibitor_source": "https://bilbaoexhibitioncentre.com/en/ds-industry-new-event-for-more-competitive-sustainable-decarbonized-industry/",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://dsindustry.bilbaoexhibitioncentre.com/informacion/ficha-tecnica/",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "EL-PA01",
+      "company_id": "EL01",
+      "company_name": "ISOTRON",
+      "event_id": "EV-INTERSOLAR-EUROPE-2026",
+      "event_name": "Intersolar Europe",
+      "edition": "2026",
+      "start_date": "2026-06-23",
+      "end_date": "2026-06-25",
+      "city": "Múnich",
+      "country": "Alemania",
+      "venue": "Messe München",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "",
+      "exhibitor_entity": "ISASTUR",
+      "entity_scope": "Grupo; no ISOTRON como expositor individual",
+      "exhibitor_source": "https://www.isastur.com/es/isotron/notice/view/835",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://www.intersolar.de/media/doc/635aa1544a414e0577373742",
+      "source_date": "2026-07-08",
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "EL-PA02",
+      "company_id": "EL05",
+      "company_name": "Eiffage Energía Sistemas",
+      "event_id": "EV-GENERA-2026",
+      "event_name": "GENERA + MATELEC",
+      "edition": "2026",
+      "start_date": "2026-11-24",
+      "end_date": "2026-11-26",
+      "city": "Madrid",
+      "country": "España",
+      "venue": "IFEMA MADRID",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "8 · 8A14",
+      "exhibitor_entity": "Eiffage Energía Sistemas",
+      "entity_scope": "Marca / grupo operativo; NIF no indicado en anuncio",
+      "exhibitor_source": "https://es.linkedin.com/posts/eiffageenergiasistemas_matelec-cae-eficienciaenerg%C3%A9tica-activity-7530956378182471680-HOJ0",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://es.linkedin.com/posts/eiffageenergiasistemas_matelec-cae-eficienciaenerg%C3%A9tica-activity-7530956378182471680-HOJ0",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "EL-PA03",
+      "company_id": "EL06",
+      "company_name": "COMSA Industrial",
+      "event_id": "EV-INNOTRANS-2026",
+      "event_name": "InnoTrans",
+      "edition": "2026",
+      "start_date": "2026-09-22",
+      "end_date": "2026-09-25",
+      "city": "Berlín",
+      "country": "Alemania",
+      "venue": "Messe Berlin",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "22 · 700",
+      "exhibitor_entity": "COMSA Corporación",
+      "entity_scope": "Grupo; no atribución individual al NIF de COMSA Industrial",
+      "exhibitor_source": "https://es.linkedin.com/posts/comsa-corporaci-n_movilidad-innovaci%C3%B3n-ferrocarril-activity-7497533202383798272-fiY5",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://www.era.europa.eu/content/innotrans-2026",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "EL-PA05",
+      "company_id": "EL07",
+      "company_name": "SAMPOL",
+      "event_id": "EV-ELEC-EXPO-2026",
+      "event_name": "ELEC EXPO",
+      "edition": "2026",
+      "start_date": "2026-11-25",
+      "end_date": "2026-11-28",
+      "city": "Casablanca",
+      "country": "Marruecos",
+      "venue": "Foire Internationale de Casablanca",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "J5B",
+      "exhibitor_entity": "SAMPOL GROUP MAROC",
+      "entity_scope": "Filial / operación marroquí del grupo; no NIF español acreditado",
+      "exhibitor_source": "https://elecexpo.ma/catalogue.pdf",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://elecexpo.ma/catalogue.pdf",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "EL-PA07",
+      "company_id": "EL17",
+      "company_name": "INDUTEC (Grupo Marco)",
+      "event_id": "EV-MMH-2026",
+      "event_name": "Mining and Minerals Hall",
+      "edition": "2026",
+      "start_date": "2026-10-20",
+      "end_date": "2026-10-22",
+      "city": "Sevilla",
+      "country": "España",
+      "venue": "FIBES",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Histórica confirmada",
+      "booth": "2 · 2105",
+      "exhibitor_entity": "Grupo Marco",
+      "entity_scope": "Grupo; no exposición individual acreditada de INDUTEC",
+      "exhibitor_source": "https://es.linkedin.com/company/grupomarco",
+      "exhibitor_source_type": "Expositor",
+      "event_date_source": "https://fibes.es/evento/mmh/",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "La evidencia identifica al expositor publicado. Una presencia de grupo o filial no acredita asistencia individual de la sociedad del directorio."
+    },
+    {
+      "id": "EL-PA09",
+      "company_id": "EL01",
+      "company_name": "ISOTRON",
+      "event_id": "EV-INTERSOLAR-EUROPE-2027",
+      "event_name": "Intersolar Europe",
+      "edition": "2027",
+      "start_date": "2027-06-08",
+      "end_date": "2027-06-10",
+      "city": "Múnich",
+      "country": "Alemania",
+      "venue": "Messe München",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "ISASTUR",
+      "entity_scope": "Grupo",
+      "exhibitor_source": "https://www.isastur.com/es/isotron/notice/view/835",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://www.intersolar.de/home",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "EL-PA10",
+      "company_id": "EL05",
+      "company_name": "Eiffage Energía Sistemas",
+      "event_id": "EV-GENERA-2027",
+      "event_name": "GENERA",
+      "edition": "2027",
+      "start_date": "2027-11-16",
+      "end_date": "2027-11-18",
+      "city": "Madrid",
+      "country": "España",
+      "venue": "IFEMA MADRID",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "Eiffage Energía Sistemas",
+      "entity_scope": "Marca / grupo",
+      "exhibitor_source": "https://es.linkedin.com/posts/eiffageenergiasistemas_matelec-cae-eficienciaenerg%C3%A9tica-activity-7530956378182471680-HOJ0",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://www.ifema.es/genera/notas-prensa/electrificacion-descarbonizacion-60000-visitantes",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "EL-PA11",
+      "company_id": "EL06",
+      "company_name": "COMSA Industrial",
+      "event_id": "EV-INNOTRANS-2028",
+      "event_name": "InnoTrans",
+      "edition": "2028",
+      "start_date": "2028-09-19",
+      "end_date": "2028-09-22",
+      "city": "Berlín",
+      "country": "Alemania",
+      "venue": "Messe Berlin",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "COMSA Corporación",
+      "entity_scope": "Grupo",
+      "exhibitor_source": "https://es.linkedin.com/posts/comsa-corporaci-n_movilidad-innovaci%C3%B3n-ferrocarril-activity-7497533202383798272-fiY5",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://www.innotrans.de/en/about-us/overall",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "EL-PA12",
+      "company_id": "EL02",
+      "company_name": "Elecnor",
+      "event_id": "EV-INNOTRANS-2028",
+      "event_name": "InnoTrans",
+      "edition": "2028",
+      "start_date": "2028-09-19",
+      "end_date": "2028-09-22",
+      "city": "Berlín",
+      "country": "Alemania",
+      "venue": "Messe Berlin",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "Grupo Elecnor / COBELEC",
+      "entity_scope": "Grupo / consorcio",
+      "exhibitor_source": "https://es.linkedin.com/company/syneox-rail",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://www.innotrans.de/en/about-us/overall",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "EL-PA13",
+      "company_id": "EL16",
+      "company_name": "FCC Industrial",
+      "event_id": "EV-SMART-CITY-EXPO-2027",
+      "event_name": "Smart City Expo World Congress",
+      "edition": "2027 / 16ª",
+      "start_date": "2027-11-02",
+      "end_date": "2027-11-04",
+      "city": "L'Hospitalet de Llobregat / Barcelona",
+      "country": "España",
+      "venue": "Fira Barcelona — Gran Via",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "FCC Industrial",
+      "entity_scope": "Empresa",
+      "exhibitor_source": "https://www.fccindustrial.com/w/fcc-industrial-destaca-el-potencial-tecnologico-de-la-gestion-urbana-de-madrid-en-el-smart-city-expo-world-congress-2026",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://www.smartcityexpo.com/press_release/smartcityexpo_s078/smart-city-expo-closes-its-15th-edition-showing-the-real-impact-of-urban-solutions/",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    },
+    {
+      "id": "EL-PA14",
+      "company_id": "EL17",
+      "company_name": "INDUTEC (Grupo Marco)",
+      "event_id": "EV-MMH-2028",
+      "event_name": "Mining and Minerals Hall",
+      "edition": "2028",
+      "start_date": "2028-10-17",
+      "end_date": "2028-10-19",
+      "city": "Sevilla",
+      "country": "España",
+      "venue": "FIBES",
+      "event_type": "Feria o exposición sectorial",
+      "exhibitor_status": "Por confirmar",
+      "booth": "",
+      "exhibitor_entity": "Grupo Marco / INDUTEC",
+      "entity_scope": "Grupo",
+      "exhibitor_source": "https://es.linkedin.com/company/grupomarco",
+      "exhibitor_source_type": "Antecedente histórico",
+      "event_date_source": "https://fibes.es/2026/mining-and-minerals-hall-2026-bate-records-con-332-expositores-y-un-33-mas-de-superficie-expositiva/",
+      "source_date": null,
+      "verified_on": "2026-12-08",
+      "public_note": "Edición a vigilar. La fuente enlazada documenta una participación anterior; no confirma exposición, stand ni reunión futura."
+    }
+  ],
+  "fair_watchlist": [
+    {
+      "id": "EV-MAINTENANCE-DORTMUND-2027",
+      "event_name": "maintenance Dortmund",
+      "edition": "2027",
+      "start_date": "2027-02-24",
+      "end_date": "2027-02-25",
+      "city": "Dortmund",
+      "country": "Alemania",
+      "venue": "Messe Dortmund, pabellones 4 y 7",
+      "status": "Calendario publicado; consultar participación por empresa",
+      "companies_to_check": "",
+      "source": "https://www.messe-dortmund.de/unser-messekalender/messekalender/messe-detail/maintenance-dortmund-2027/",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    },
+    {
+      "id": "EV-GLOBAL-INDUSTRIE-2027",
+      "event_name": "Global Industrie",
+      "edition": "2027",
+      "start_date": "2027-03-15",
+      "end_date": "2027-03-18",
+      "city": "Chassieu (Lyon)",
+      "country": "Francia",
+      "venue": "Eurexpo Lyon",
+      "status": "Calendario publicado; consultar participación por empresa",
+      "companies_to_check": "Grupo GOMUR / Montajes Gomur",
+      "source": "https://www.global-industrie.com/acces-date-lieux",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    },
+    {
+      "id": "EV-SIEE-POLLUTEC-2027",
+      "event_name": "SIEE Pollutec",
+      "edition": "2027",
+      "start_date": "2027-03-29",
+      "end_date": "2027-04-01",
+      "city": "Argel",
+      "country": "Argelia",
+      "venue": "SAFEX — Pins Maritimes",
+      "status": "Calendario publicado; consultar participación por empresa",
+      "companies_to_check": "Lantania",
+      "source": "https://www.siee-pollutec.com/",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    },
+    {
+      "id": "EV-INTERSOLAR-EUROPE-2027",
+      "event_name": "Intersolar Europe",
+      "edition": "2027",
+      "start_date": "2027-06-08",
+      "end_date": "2027-06-10",
+      "city": "Múnich",
+      "country": "Alemania",
+      "venue": "Messe München",
+      "status": "Calendario publicado; consultar participación por empresa",
+      "companies_to_check": "Babcock Montajes / ISOTRON",
+      "source": "https://www.intersolar.de/home",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    },
+    {
+      "id": "EV-HYDROGEN-TECHNOLOGY-WORLD-EXPO-CARBON-CAPTURE-TECHNOLOGY-WORLD-EX-2027",
+      "event_name": "Hydrogen Technology World Expo / Carbon Capture Technology World Expo",
+      "edition": "2027",
+      "start_date": "2027-10-19",
+      "end_date": "2027-10-21",
+      "city": "Hamburgo",
+      "country": "Alemania",
+      "venue": "Hamburg Messe",
+      "status": "Calendario publicado; consultar participación por empresa",
+      "companies_to_check": "",
+      "source": "https://www.hydrogen-worldexpo.com/hydrogen-world",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    },
+    {
+      "id": "EV-MUNICIPALIA-2027",
+      "event_name": "Municipalia",
+      "edition": "2027",
+      "start_date": "2027-10-19",
+      "end_date": "2027-10-21",
+      "city": "Lleida",
+      "country": "España",
+      "venue": "Fira de Lleida; recinto exacto a reconfirmar",
+      "status": "Calendario publicado; consultar participación por empresa",
+      "companies_to_check": "Sorigué / ACSA Obras e Infraestructuras",
+      "source": "https://firadelleida.com/es/calendari-2027",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    },
+    {
+      "id": "EV-SMART-CITY-EXPO-2027",
+      "event_name": "Smart City Expo World Congress",
+      "edition": "2027 / 16ª",
+      "start_date": "2027-11-02",
+      "end_date": "2027-11-04",
+      "city": "L'Hospitalet de Llobregat / Barcelona",
+      "country": "España",
+      "venue": "Fira Barcelona — Gran Via",
+      "status": "Calendario publicado; consultar participación por empresa",
+      "companies_to_check": "Sorigué / ACSA Obras e Infraestructuras / FCC Industrial",
+      "source": "https://www.smartcityexpo.com/press_release/smartcityexpo_s078/smart-city-expo-closes-its-15th-edition-showing-the-real-impact-of-urban-solutions/",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    },
+    {
+      "id": "EV-ADVANCED-MANUFACTURING-MADRID-2027",
+      "event_name": "Advanced Manufacturing Madrid",
+      "edition": "2027",
+      "start_date": "2027-11-03",
+      "end_date": "2027-11-04",
+      "city": "Madrid",
+      "country": "España",
+      "venue": "IFEMA Madrid, pabellones 8 y 10",
+      "status": "Calendario publicado; consultar participación por empresa",
+      "companies_to_check": "Grupo GOMUR / Montajes Gomur",
+      "source": "https://www.advancedmanufacturingmadrid.com/es/visitar/organiza-tu-visita/como-llegar/",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    },
+    {
+      "id": "EV-GENERA-2027",
+      "event_name": "GENERA",
+      "edition": "2027",
+      "start_date": "2027-11-16",
+      "end_date": "2027-11-18",
+      "city": "Madrid",
+      "country": "España",
+      "venue": "IFEMA MADRID",
+      "status": "Calendario publicado; consultar participación por empresa",
+      "companies_to_check": "Eiffage Energía Sistemas",
+      "source": "https://www.ifema.es/genera/notas-prensa/electrificacion-descarbonizacion-60000-visitantes",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    },
+    {
+      "id": "EV-WNE-2027",
+      "event_name": "World Nuclear Exhibition",
+      "edition": "2027",
+      "start_date": "2027-12-07",
+      "end_date": "2027-12-09",
+      "city": "Villepinte (París)",
+      "country": "Francia",
+      "venue": "Paris Nord Villepinte, halls 5A y 6",
+      "status": "Calendario publicado; consultar participación por empresa",
+      "companies_to_check": "TAMOIN",
+      "source": "https://www.world-nuclear-exhibition.com/en-gb/practical-information.html",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    },
+    {
+      "id": "EV-IFAT-MUNICH-2028",
+      "event_name": "IFAT Munich",
+      "edition": "2028",
+      "start_date": "2028-05-29",
+      "end_date": "2028-06-01",
+      "city": "Múnich",
+      "country": "Alemania",
+      "venue": "Trade Fair Center Messe München",
+      "status": "Calendario publicado; consultar participación por empresa",
+      "companies_to_check": "CALAF Constructora",
+      "source": "https://ifat.de/en/trade-fair/plan-your-visit/opening-hours/",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    },
+    {
+      "id": "EV-INNOTRANS-2028",
+      "event_name": "InnoTrans",
+      "edition": "2028",
+      "start_date": "2028-09-19",
+      "end_date": "2028-09-22",
+      "city": "Berlín",
+      "country": "Alemania",
+      "venue": "Messe Berlin",
+      "status": "Calendario publicado; consultar participación por empresa",
+      "companies_to_check": "COMSA Industrial / Elecnor",
+      "source": "https://www.innotrans.de/en/about-us/overall",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    },
+    {
+      "id": "EV-MMH-2028",
+      "event_name": "Mining and Minerals Hall",
+      "edition": "2028",
+      "start_date": "2028-10-17",
+      "end_date": "2028-10-19",
+      "city": "Sevilla",
+      "country": "España",
+      "venue": "FIBES",
+      "status": "Calendario publicado; consultar participación por empresa",
+      "companies_to_check": "MASA / INDUTEC (Grupo Marco)",
+      "source": "https://fibes.es/2026/mining-and-minerals-hall-2026-bate-records-con-332-expositores-y-un-33-mas-de-superficie-expositiva/",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    },
+    {
+      "id": "EV-DS-INDUSTRY-2028",
+      "event_name": "DS Industry",
+      "edition": "2028",
+      "start_date": null,
+      "end_date": null,
+      "city": "Barakaldo (Bizkaia; área de Bilbao)",
+      "country": "España",
+      "venue": "Bilbao Exhibition Centre",
+      "status": "Fechas por confirmar",
+      "companies_to_check": "TAMOIN",
+      "source": "https://dsindustry.bilbaoexhibitioncentre.com/informacion/ficha-tecnica/",
+      "public_note": "Calendario general de vigilancia. La fecha del certamen no acredita asistencia de una empresa ni una reunión concertada."
+    }
+  ],
+  "coverage": [
+    {
+      "province": "A Coruña",
+      "companies": 2
+    },
+    {
+      "province": "Álava",
+      "companies": 0
+    },
+    {
+      "province": "Albacete",
+      "companies": 1
+    },
+    {
+      "province": "Alicante",
+      "companies": 1
+    },
+    {
+      "province": "Almería",
+      "companies": 0
+    },
+    {
+      "province": "Asturias",
+      "companies": 3
+    },
+    {
+      "province": "Ávila",
+      "companies": 0
+    },
+    {
+      "province": "Badajoz",
+      "companies": 0
+    },
+    {
+      "province": "Barcelona",
+      "companies": 6
+    },
+    {
+      "province": "Bizkaia",
+      "companies": 8
+    },
+    {
+      "province": "Burgos",
+      "companies": 0
+    },
+    {
+      "province": "Cáceres",
+      "companies": 0
+    },
+    {
+      "province": "Cádiz",
+      "companies": 0
+    },
+    {
+      "province": "Cantabria",
+      "companies": 1
+    },
+    {
+      "province": "Castellón",
+      "companies": 1
+    },
+    {
+      "province": "Ceuta",
+      "companies": 0
+    },
+    {
+      "province": "Ciudad Real",
+      "companies": 2
+    },
+    {
+      "province": "Córdoba",
+      "companies": 0
+    },
+    {
+      "province": "Cuenca",
+      "companies": 0
+    },
+    {
+      "province": "Girona",
+      "companies": 1
+    },
+    {
+      "province": "Granada",
+      "companies": 2
+    },
+    {
+      "province": "Guadalajara",
+      "companies": 0
+    },
+    {
+      "province": "Gipuzkoa",
+      "companies": 0
+    },
+    {
+      "province": "Huelva",
+      "companies": 0
+    },
+    {
+      "province": "Huesca",
+      "companies": 0
+    },
+    {
+      "province": "Illes Balears",
+      "companies": 1
+    },
+    {
+      "province": "Jaén",
+      "companies": 0
+    },
+    {
+      "province": "La Rioja",
+      "companies": 0
+    },
+    {
+      "province": "Las Palmas",
+      "companies": 0
+    },
+    {
+      "province": "León",
+      "companies": 0
+    },
+    {
+      "province": "Lleida",
+      "companies": 0
+    },
+    {
+      "province": "Lugo",
+      "companies": 0
+    },
+    {
+      "province": "Madrid",
+      "companies": 13
+    },
+    {
+      "province": "Málaga",
+      "companies": 0
+    },
+    {
+      "province": "Melilla",
+      "companies": 0
+    },
+    {
+      "province": "Murcia",
+      "companies": 0
+    },
+    {
+      "province": "Navarra",
+      "companies": 0
+    },
+    {
+      "province": "Ourense",
+      "companies": 1
+    },
+    {
+      "province": "Palencia",
+      "companies": 0
+    },
+    {
+      "province": "Pontevedra",
+      "companies": 0
+    },
+    {
+      "province": "Salamanca",
+      "companies": 0
+    },
+    {
+      "province": "Santa Cruz de Tenerife",
+      "companies": 0
+    },
+    {
+      "province": "Segovia",
+      "companies": 0
+    },
+    {
+      "province": "Sevilla",
+      "companies": 1
+    },
+    {
+      "province": "Soria",
+      "companies": 0
+    },
+    {
+      "province": "Tarragona",
+      "companies": 0
+    },
+    {
+      "province": "Teruel",
+      "companies": 0
+    },
+    {
+      "province": "Toledo",
+      "companies": 0
+    },
+    {
+      "province": "Valencia",
+      "companies": 2
+    },
+    {
+      "province": "Valladolid",
+      "companies": 0
+    },
+    {
+      "province": "Zamora",
+      "companies": 0
+    },
+    {
+      "province": "Zaragoza",
+      "companies": 2
+    }
+  ],
+  "sources": [
+    {
+      "name": "Registro Integrado Industrial (RII)",
+      "url": "https://industria.serviciosmin.gob.es/RII/UI/Gestion/ConsultaPublicaDivisiones_B_C.aspx",
+      "purpose": "Consultar habilitaciones industriales por entidad y actividad. La inscripción no acredita solvencia ni un importe contractual."
+    },
+    {
+      "name": "Registro de Empresas Acreditadas (REA)",
+      "url": "https://expinterweb.mites.gob.es/rea/",
+      "purpose": "Consultar acreditación para intervenir como contratista o subcontratista en construcción; comprobar la sociedad y la vigencia."
+    },
+    {
+      "name": "Plataforma de Contratación del Sector Público",
+      "url": "https://contrataciondelestado.es/",
+      "purpose": "Consultar adjudicaciones y entidades. Diferenciar adjudicación individual, UTE e inversión total."
+    }
+  ],
+  "updates": [
+    {
+      "id": "es-public-2026-12-08",
+      "date": "2026-12-08",
+      "title": "Edición inicial del directorio público español",
+      "summary": "46 empresas, 45 vínculos asociativos o de directorio, 33 relaciones con ferias y 14 eventos futuros de vigilancia. Participaciones futuras confirmadas: 0."
+    }
+  ]
+}
