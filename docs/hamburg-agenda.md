@@ -1,0 +1,18 @@
+# Agenda pública de IA y robótica · Hamburgo
+
+La sección «Ferias y congresos» de [Radar IA + Robótica](https://primitivo-carranza.github.io/pct-intelligence/robotics.html#agenda-hamburgo) incluye la agenda de Hamburgo y conserva su catálogo histórico por separado. La agenda solo lee `data/hamburg-agenda.json`; no usa almacenamiento local, no identifica asistentes y no envía correos. La fecha/hora de presentación y el horizonte usan Europe/Berlin; la pantalla muestra hoy y los 27 días siguientes, junto al límite de cobertura comprobado de la última edición.
+
+## Publicación semanal
+
+1. La tarea existente de los viernes consulta las fuentes públicas. Mantener el correo ya autorizado independiente de la publicación web. El archivo público no es una exportación del correo ni de datos locales: redactar las fichas a partir de las páginas oficiales de los organizadores.
+2. Leer el SHA actual de `data/hamburg-agenda.json` en la rama `main`. Verificar fecha, horario, sede y condiciones de inscripción; buscar por ID, enlace canónico/ocurrencia y organizador + título + fecha/hora. Preservar el ID si una edición se reprograma. No inferir periodicidad ni publicar huecos como hechos. Un fin desconocido no se inventa; una fecha sin hora se marca provisional si el organizador aún no la confirma.
+3. Preparar una instantánea pública con la fecha de generación y la cobertura real. Si falló la consulta y no se puede producir una edición comprobada, conservar la última válida; no publicar un vacío como sustituto. Conservar en la ventana las cancelaciones confirmadas con su ID para trazabilidad, sin mostrarlas en la agenda. No tocar `data/robotics-feed.json`, el catálogo de ferias, el radar de construcción ni las copias privadas.
+4. Validar `node tests/hamburg-agenda.test.cjs candidato.json` y publicar el JSON por GitHub con el SHA actual como precondición. Si el SHA cambió, releerlo y conciliar antes de reintentar. Leer el commit y verificar el archivo y la vista de Pages. No declarar publicada la nueva edición si no es verificable.
+
+## Contrato de la instantánea, v1
+
+Cabecera exacta: `schemaVersion: 1`, `timezone: "Europe/Berlin"`, `generatedAt` (UTC con segundos y Z, sin milisegundos), `coverageFrom` (fecha local de generación ISO), `coverageUntil` (fecha ISO exclusiva, +28 días de calendario) y `events` (array).
+
+Campos exactos por ficha: `id`, `name`, `organizer`, `startDate`, `startTime`, `endDate`, `endTime`, `format`, `venue`, `dateStatus`, `access`, `sourceUrl`, `registrationUrl`, `checkedOn`. Fechas `YYYY-MM-DD`; horas `HH:MM` en Hamburgo o `null`. `endDate: null` significa misma jornada. `format`: onsite, online, hybrid. `dateStatus`: confirmed, provisional, cancelled. `access`: registration, approval, public, waitlist, closed, unknown (condición pública, nunca el estado de la reserva de alguien). `registrationUrl` puede ser `null` si la web del evento permite seguir hacia la inscripción.
+
+Usar identificador estable, por ejemplo `hh-luma-<slug>` cuando exista una edición pública concreta en Luma. Guardar enlaces HTTPS oficiales directos sin parámetros de seguimiento; una ficha que remite a una reunión o dirección privada debe enlazar a la página pública del organizador en su lugar. No subir enlaces de acceso a reuniones, entradas, aplazamientos sin fuente, nombres de asistentes, correos, invitaciones, códigos, conversaciones o notas privadas. No publicar una dirección que el organizador limita a personas inscritas. Revisar la procedencia separadamente de la validación del esquema, que no puede autenticar los enlaces o las afirmaciones por sí sola.
