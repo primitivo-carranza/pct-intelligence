@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07",
-  "status": "Revisión semanal 2026-12-07: 8 incorporaciones, 7 registros existentes actualizados; 87 tecnologías. Verificación selectiva en fuentes oficiales.",
+  "generatedAt": "2026-12-14",
+  "status": "Revisión semanal 2026-12-14: 5 incorporaciones, 5 registros existentes actualizados; 92 tecnologías. Verificación documental selectiva.",
   "records": [
     {
       "id": "infiniflow/ragflow",
@@ -41,12 +41,12 @@
       "utility": "Extracción de tablas y datos de licitaciones",
       "url": "https://github.com/docling-project/docling",
       "priority": "Alta",
-      "verification": "Actividad publicada contrastada 2026-12-07; rendimiento e integración no probados.",
+      "verification": "Releases contrastadas 2026-12-14; regresiones y exactitud de extracción no probadas.",
       "license": "MIT",
-      "activity": "v2.155.0 (30/11/2026): nuevos presets Granite Docling V2 y conservación de celdas de línea; v2.156.0 (02/12/2026): preset VLM por defecto de 500M y ajustes de serialización y ecuaciones.",
+      "activity": "v2.157.0 (08/12/2026, 260458b) y v2.158.0 (10/12/2026, b7d528c).",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-12-07",
+      "reviewedAt": "2026-12-14",
       "licenseSource": "https://github.com/docling-project/docling/blob/main/LICENSE",
       "evidence": "https://github.com/docling-project/docling/releases",
       "integrations": "Ingesta multiformato de documentación EPC: verificar .msg, diapositivas, tablas, extracción multilingüe y API en piloto",
@@ -81,9 +81,23 @@
           "type": "seguimiento",
           "note": "Validar precisión de tablas y modelos VLM en corpus de prueba antes de migrar.",
           "source": "https://github.com/docling-project/docling/releases"
+        },
+        {
+          "date": "2026-12-14",
+          "type": "revisión",
+          "note": "Ensayar extracción de formularios, jerarquía contractual y tablas con documentos sintéticos.",
+          "source": "https://github.com/docling-project/docling/releases",
+          "previous": {
+            "activity": "v2.155.0 (30/11/2026): nuevos presets Granite Docling V2 y conservación de celdas de línea; v2.156.0 (02/12/2026): preset VLM por defecto de 500M y ajustes de serialización y ecuaciones.",
+            "lastWeekFinding": "v2.155.0 (30/11/2026): nuevos presets Granite Docling V2 y conservación de celdas de línea; v2.156.0 (02/12/2026): preset VLM por defecto de 500M y ajustes de serialización y ecuaciones.",
+            "evidence": "https://github.com/docling-project/docling/releases",
+            "verification": "Actividad publicada contrastada 2026-12-07; rendimiento e integración no probados."
+          }
         }
       ],
-      "lastWeekFinding": "v2.155.0 (30/11/2026): nuevos presets Granite Docling V2 y conservación de celdas de línea; v2.156.0 (02/12/2026): preset VLM por defecto de 500M y ajustes de serialización y ecuaciones."
+      "lastWeekFinding": "Clasificación de campos de formularios, formatos de tiempo XLSX, preservación de listas jerárquicas DOCX y correcciones de tablas HTML.",
+      "evaluatedRef": "v2.158.0",
+      "commitReference": "b7d528c"
     },
     {
       "id": "microsoft/graphrag",
@@ -289,17 +303,35 @@
     },
     {
       "id": "zilliztech/milvus",
-      "repo": "zilliztech/milvus",
+      "repo": "milvus-io/milvus",
       "category": "Documentos e IA EPC",
       "utility": "Biblioteca vectorial",
-      "url": "https://github.com/zilliztech/milvus",
+      "url": "https://github.com/milvus-io/milvus",
       "priority": "Por evaluar",
-      "verification": "Pendiente de verificar",
-      "license": "Pendiente",
+      "verification": "Identidad actual y licencia declarada contrastadas 2026-12-14; ID histórico conservado.",
+      "license": "Apache-2.0",
       "activity": "Pendiente",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-14",
+      "aliases": [
+        "zilliztech/milvus"
+      ],
+      "licenseSource": "https://github.com/milvus-io/milvus",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "type": "revisión",
+          "note": "Normalización del nombre y licencia según repositorio oficial; no se duplica ni cambia el ID.",
+          "source": "https://github.com/milvus-io/milvus",
+          "previous": {
+            "repo": "zilliztech/milvus",
+            "url": "https://github.com/zilliztech/milvus",
+            "license": "Pendiente",
+            "verification": "Pendiente de verificar"
+          }
+        }
+      ]
     },
     {
       "id": "chroma-core/chroma",
@@ -648,12 +680,26 @@
       "utility": "Segmentación de equipos",
       "url": "https://github.com/facebookresearch/sam2",
       "priority": "Por evaluar",
-      "verification": "Pendiente de verificar",
-      "license": "Pendiente",
+      "verification": "Licencias declaradas contrastadas 2026-12-14; revisar componentes y pesos concretos antes de distribuir.",
+      "license": "Apache-2.0; componentes BSD-3-Clause y fuentes SIL OFL 1.1 según repositorio",
       "activity": "Pendiente",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-14",
+      "licenseSource": "https://github.com/facebookresearch/sam2",
+      "licenseModelsData": "README declara Apache-2.0 para checkpoints, entrenamiento y demo; fuentes de demo bajo SIL OFL 1.1.",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "type": "revisión",
+          "note": "Separar términos de código, pesos y recursos gráficos; sin prueba funcional.",
+          "source": "https://github.com/facebookresearch/sam2",
+          "previous": {
+            "license": "Pendiente",
+            "verification": "Pendiente de verificar"
+          }
+        }
+      ]
     },
     {
       "id": "open-mmlab/mmdetection",
@@ -872,7 +918,7 @@
       "activity": "Bonsai 0.9.1 alpha: compilaciones inestables publicadas el 01, 02 y 06/12/2026; no son versiones estables de IfcOpenShell.",
       "cost": "Pendiente",
       "decision": "Evaluar",
-      "reviewedAt": "2026-12-07",
+      "reviewedAt": "2026-12-14",
       "licenseSource": "https://github.com/IfcOpenShell/IfcOpenShell",
       "evidence": "https://github.com/IfcOpenShell/IfcOpenShell/releases/",
       "risk": "Analizar licencias de componentes y add-ons aparte de la biblioteca",
@@ -894,9 +940,18 @@
           "type": "seguimiento",
           "note": "Mantener las versiones de producción fijadas; evaluar alpha solo en pruebas.",
           "source": "https://github.com/IfcOpenShell/IfcOpenShell/releases/"
+        },
+        {
+          "date": "2026-12-14",
+          "type": "revisión",
+          "note": "Complementar la ficha BIM con IfcTester para comprobación automática de requisitos de información; no implica conformidad estructural ni física.",
+          "source": "https://github.com/IfcOpenShell/IfcOpenShell",
+          "previous": {}
         }
       ],
-      "lastWeekFinding": "Bonsai 0.9.1 alpha: compilaciones inestables publicadas el 01, 02 y 06/12/2026; no son versiones estables de IfcOpenShell."
+      "lastWeekFinding": "Bonsai 0.9.1 alpha: compilaciones inestables publicadas el 01, 02 y 06/12/2026; no son versiones estables de IfcOpenShell.",
+      "componentFinding": "El repositorio documenta IfcTester (biblioteca, CLI y web para auditar IFC mediante IDS), LGPL-3.0-or-later; no se añade como repositorio independiente.",
+      "componentSource": "https://github.com/IfcOpenShell/IfcOpenShell"
     },
     {
       "id": "opensourceBIM/BIMserver",
@@ -1596,22 +1651,36 @@
       "priority": "Alta",
       "license": "LGPL-3.0 según README; también archivo GPL-3.0, revisar alcance por componente.",
       "licenseSource": "https://github.com/OpenAEC-Foundation/open-planner-studio",
-      "activity": "v2026.48.0 publicada el 23/11/2026.",
+      "activity": "v2026.50.0 publicada el 07/12/2026; commit e8270e6.",
       "maturity": "Aplicación web y escritorio con versiones publicadas; no validada para grandes proyectos.",
       "integrations": "IFC 4.3, P6, MS Project, MCP.",
       "cost": "Aplicación gratuita según README; implantación y soporte pendientes.",
       "risk": "Verificar fidelidad de calendarios, recursos, lógica y rutas críticas; permisos MCP de solo lectura al inicio.",
       "decision": "Evaluar",
-      "verification": "Repositorio oficial y licencia declarada contrastados el 2026-11-30; sin prueba de implantación",
-      "reviewedAt": "2026-11-30",
-      "evidence": "https://github.com/OpenAEC-Foundation/open-planner-studio",
+      "verification": "Release contrastada 2026-12-14; fidelidad de intercambio y licencia por componente pendientes.",
+      "reviewedAt": "2026-12-14",
+      "evidence": "https://github.com/OpenAEC-Foundation/open-planner-studio/releases/tag/v2026.50.0",
       "history": [
         {
           "date": "2026-11-30",
           "type": "alta de radar",
           "note": "Candidato descubierto en revisión; no implica creación durante la semana."
+        },
+        {
+          "date": "2026-12-14",
+          "type": "revisión",
+          "note": "Verificar calendarios, restricciones, avance ponderado y reconciliación de importación P6 XML con casos sintéticos.",
+          "source": "https://github.com/OpenAEC-Foundation/open-planner-studio/releases/tag/v2026.50.0",
+          "previous": {
+            "activity": "v2026.48.0 publicada el 23/11/2026.",
+            "evidence": "https://github.com/OpenAEC-Foundation/open-planner-studio",
+            "verification": "Repositorio oficial y licencia declarada contrastados el 2026-11-30; sin prueba de implantación"
+          }
         }
-      ]
+      ],
+      "lastWeekFinding": "Programación manual de tareas, ponderación del avance por coste o días, festivos de España y otros países, correcciones de importación P6 XML/MS Project XML.",
+      "evaluatedRef": "v2026.50.0",
+      "commitReference": "e8270e6"
     },
     {
       "id": "tschnorpfeil/docdiff",
@@ -1932,6 +2001,157 @@
           "source": "https://github.com/pyvista/pyvista"
         }
       ]
+    },
+    {
+      "id": "duckdb/duckdb",
+      "repo": "duckdb/duckdb",
+      "category": "Planificación y analítica",
+      "utility": "Cruzar exportaciones de costes, horas, avance y cronogramas mediante SQL local; generar indicadores EPC reproducibles.",
+      "url": "https://github.com/duckdb/duckdb",
+      "priority": "Por evaluar",
+      "verification": "Repositorio oficial, licencia declarada y referencia de release consultados 2026-12-14; auditoría de dependencias, seguridad e integración pendientes.",
+      "license": "MIT",
+      "activity": "v1.5.6 (28/09/2026), commit 069cc9f; no novedad semanal confirmada.",
+      "cost": "Código con licencia MIT; almacenamiento, soporte y operación por estimar.",
+      "decision": "Evaluar",
+      "reviewedAt": "2026-12-14",
+      "licenseSource": "https://github.com/duckdb/duckdb",
+      "evidence": "https://github.com/duckdb/duckdb/releases",
+      "integrations": "SQL, Python y Parquet; consultas sobre archivos sin servidor de base de datos dedicado.",
+      "maturity": "Motor analítico versionado; no sustituye un ERP ni una base transaccional multiusuario.",
+      "risk": "Validar memoria, concurrencia, integridad de importación y reconciliación de CPI/SPI.",
+      "evaluatedRef": "v1.5.6",
+      "commitReference": "069cc9f",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "type": "alta",
+          "note": "Cribado documental; no es lanzamiento de esta semana ni prueba funcional.",
+          "source": "https://github.com/duckdb/duckdb/releases"
+        }
+      ]
+    },
+    {
+      "id": "fivetran/great_expectations",
+      "repo": "fivetran/great_expectations",
+      "category": "Automatización y vigilancia",
+      "utility": "Validar datos del radar y de project controls: IDs únicos, campos obligatorios, fechas coherentes y conciliación de tablas.",
+      "url": "https://github.com/fivetran/great_expectations",
+      "priority": "Por evaluar",
+      "verification": "Repositorio oficial, licencia declarada y referencia de release consultados 2026-12-14; auditoría de dependencias, seguridad e integración pendientes.",
+      "license": "Apache-2.0",
+      "activity": "1.25.0 (12/11), commit f24de74; no novedad semanal confirmada.",
+      "cost": "Código abierto; servicios externos y operación no cotizados.",
+      "decision": "Evaluar",
+      "reviewedAt": "2026-12-14",
+      "licenseSource": "https://github.com/fivetran/great_expectations",
+      "evidence": "https://github.com/fivetran/great_expectations/releases",
+      "integrations": "Python; reglas de calidad sobre pandas, Spark y SQL.",
+      "maturity": "Framework de calidad de datos versionado; cobertura PCT no probada.",
+      "risk": "No acredita veracidad de las fuentes; diseñar reglas y revisar excepciones humanas.",
+      "evaluatedRef": "1.25.0",
+      "commitReference": "f24de74",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "type": "alta",
+          "note": "Cribado documental; no es lanzamiento de esta semana ni prueba funcional.",
+          "source": "https://github.com/fivetran/great_expectations/releases"
+        }
+      ],
+      "aliases": [
+        "great-expectations/great_expectations"
+      ]
+    },
+    {
+      "id": "data-privacy-stack/presidio",
+      "repo": "data-privacy-stack/presidio",
+      "category": "Documentos e IA EPC",
+      "utility": "Detectar y enmascarar datos personales de contratos, partes de obra y correspondencia antes de preparar conjuntos de prueba.",
+      "url": "https://github.com/data-privacy-stack/presidio",
+      "priority": "Por evaluar",
+      "verification": "Repositorio oficial, licencia declarada y referencia de release consultados 2026-12-14; auditoría de dependencias, seguridad e integración pendientes.",
+      "license": "MIT",
+      "activity": "2.2.366 (27/10/2026), commit 211afc3; release de seguridad; no novedad semanal confirmada.",
+      "cost": "Código MIT; cómputo, modelos y revisión humana por estimar.",
+      "decision": "Evaluar",
+      "reviewedAt": "2026-12-14",
+      "licenseSource": "https://github.com/data-privacy-stack/presidio",
+      "evidence": "https://github.com/data-privacy-stack/presidio/releases",
+      "integrations": "SDK Python; análisis y anonimización de texto y otros formatos mediante componentes específicos.",
+      "maturity": "Software versionado; eficacia en alemán/español y documentación industrial no probada.",
+      "risk": "Falsos negativos; anonimización no garantizada; revisar modelos, dependencias y políticas de tratamiento.",
+      "evaluatedRef": "2.2.366",
+      "commitReference": "211afc3",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "type": "alta",
+          "note": "Cribado documental; no es lanzamiento de esta semana ni prueba funcional.",
+          "source": "https://github.com/data-privacy-stack/presidio/releases"
+        }
+      ],
+      "aliases": [
+        "microsoft/presidio"
+      ]
+    },
+    {
+      "id": "anchore/grype",
+      "repo": "anchore/grype",
+      "category": "Automatización y vigilancia",
+      "utility": "Contrastar vulnerabilidades de dependencias e imágenes de contenedores a partir del inventario SBOM de Syft.",
+      "url": "https://github.com/anchore/grype",
+      "priority": "Por evaluar",
+      "verification": "Repositorio oficial, licencia declarada y referencia de release consultados 2026-12-14; auditoría de dependencias, seguridad e integración pendientes.",
+      "license": "Apache-2.0",
+      "activity": "v0.122.1 (18/11/2026), commit 8f3dded; no novedad semanal confirmada.",
+      "cost": "Código abierto; soporte comercial disponible, sin precio contrastado.",
+      "decision": "Evaluar",
+      "reviewedAt": "2026-12-14",
+      "licenseSource": "https://github.com/anchore/grype",
+      "evidence": "https://github.com/anchore/grype/releases",
+      "integrations": "CLI; imágenes, sistemas de archivos y SBOM; integración propuesta con CI.",
+      "maturity": "Escáner versionado; no ejecutado ni evaluado sobre PCT.",
+      "risk": "Actualizar base de vulnerabilidades; validar falsos positivos y versiones afectadas; no garantiza seguridad.",
+      "evaluatedRef": "v0.122.1",
+      "commitReference": "8f3dded",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "type": "alta",
+          "note": "Cribado documental; no es lanzamiento de esta semana ni prueba funcional.",
+          "source": "https://github.com/anchore/grype/releases"
+        }
+      ]
+    },
+    {
+      "id": "PointCloudLibrary/pcl",
+      "repo": "PointCloudLibrary/pcl",
+      "category": "Robo-Inspector",
+      "utility": "Filtrar, segmentar y registrar nubes LiDAR para comparar geometrías industriales con el modelo de referencia.",
+      "url": "https://github.com/PointCloudLibrary/pcl",
+      "priority": "Por evaluar",
+      "verification": "Repositorio oficial, licencia declarada y referencia de release consultados 2026-12-14; auditoría de dependencias, seguridad e integración pendientes.",
+      "license": "BSD-3-Clause (archivo LICENSE.txt)",
+      "activity": "PCL 1.15.1, commit 3346843; fecha anual de release no comprobada; no novedad semanal confirmada.",
+      "cost": "Código abierto; sensores, hardware de cálculo y operación no cotizados.",
+      "decision": "Evaluar",
+      "reviewedAt": "2026-12-14",
+      "licenseSource": "https://github.com/PointCloudLibrary/pcl/blob/master/LICENSE.txt",
+      "evidence": "https://github.com/PointCloudLibrary/pcl/releases",
+      "integrations": "Biblioteca C++; registro ICP, procesamiento de nubes; evaluar intercambio con ROS 2 e IFC.",
+      "maturity": "Biblioteca versionada; precisión y latencia en planta pendientes.",
+      "risk": "Validar calibración, unidades, incertidumbre, tolerancias y dependencias; no usar como aceptación automática de obra.",
+      "evaluatedRef": "pcl-1.15.1",
+      "commitReference": "3346843",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "type": "alta",
+          "note": "Cribado documental; no es lanzamiento de esta semana ni prueba funcional.",
+          "source": "https://github.com/PointCloudLibrary/pcl/releases"
+        }
+      ]
     }
   ],
   "mergedRecords": [
@@ -1957,7 +2177,7 @@
       }
     }
   ],
-  "coverage": "Radar tecnológico independiente de construcción; 87 repositorios; evaluación informativa.",
+  "coverage": "Radar tecnológico independiente de construcción; 92 repositorios; evaluación informativa.",
   "reviews": [
     {
       "date": "2026-11-16",
@@ -2155,12 +2375,65 @@
         "https://github.com/IfcOpenShell/IfcOpenShell/releases/"
       ],
       "notes": "Se revisó el inventario completo para deduplicar; verificación de fuentes selectiva. Altas no equivalen a creación de proyectos durante la semana. No se modifican prioridades o decisiones previas; sin pruebas de implantación ni costes totales acreditados."
+    },
+    {
+      "date": "2026-12-14",
+      "periodStart": "2026-12-07",
+      "periodEnd": "2026-12-13",
+      "previousCount": 87,
+      "newCount": 92,
+      "newRepos": [
+        "duckdb/duckdb",
+        "fivetran/great_expectations",
+        "data-privacy-stack/presidio",
+        "anchore/grype",
+        "PointCloudLibrary/pcl"
+      ],
+      "updatedRepos": [
+        "OpenAEC-Foundation/open-planner-studio",
+        "docling-project/docling",
+        "IfcOpenShell/IfcOpenShell",
+        "zilliztech/milvus",
+        "facebookresearch/sam2"
+      ],
+      "licenseCheckedExisting": 2,
+      "headlines": [
+        "Open Planner Studio v2026.50.0 (07/12): programación manual y mejoras P6 XML.",
+        "Docling v2.157.0 (08/12) y v2.158.0 (10/12): formularios y jerarquía documental.",
+        "IfcTester identificado dentro de IfcOpenShell, sin alta duplicada."
+      ],
+      "sources": [
+        "https://github.com/duckdb/duckdb",
+        "https://github.com/duckdb/duckdb/releases",
+        "https://github.com/fivetran/great_expectations",
+        "https://github.com/fivetran/great_expectations/releases",
+        "https://github.com/data-privacy-stack/presidio",
+        "https://github.com/data-privacy-stack/presidio/releases",
+        "https://github.com/anchore/grype",
+        "https://github.com/anchore/grype/releases",
+        "https://github.com/PointCloudLibrary/pcl/blob/master/LICENSE.txt",
+        "https://github.com/PointCloudLibrary/pcl/releases",
+        "https://github.com/OpenAEC-Foundation/open-planner-studio/releases/tag/v2026.50.0",
+        "https://github.com/docling-project/docling/releases",
+        "https://github.com/IfcOpenShell/IfcOpenShell",
+        "https://github.com/milvus-io/milvus",
+        "https://github.com/facebookresearch/sam2"
+      ],
+      "notes": "Altas de candidatos existentes, no lanzamientos semanales. Identidad histórica de Milvus conservada; prioridades y decisiones anteriores intactas. Licencias declaradas, sin auditoría legal, de seguridad o costes. Releases y SHAs cortos donde accesibles.",
+      "countsByCategory": {
+        "Documentos e IA EPC": 19,
+        "Automatización y vigilancia": 17,
+        "Robo-Inspector": 22,
+        "BIM y construcción": 15,
+        "Planificación y analítica": 19
+      },
+      "licensePending": 29
     }
   ],
   "lastVerification": {
-    "date": "2026-12-07",
-    "periodStart": "2026-11-30",
-    "periodEnd": "2026-12-06",
-    "method": "Repositorios oficiales, archivos de licencia y releases; cobertura selectiva."
+    "date": "2026-12-14",
+    "periodStart": "2026-12-07",
+    "periodEnd": "2026-12-13",
+    "method": "Inventario completo para deduplicación; comprobación documental selectiva en repositorios y releases oficiales; sin pruebas de ejecución."
   }
 }
