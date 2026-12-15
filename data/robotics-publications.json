@@ -1,7 +1,44 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-15",
   "source": "Crossref REST API; consultas temáticas; coincidencias de autor/afiliación no verificadas",
   "publications": [
+    {
+      "assessment": {
+        "relevanceScore": 35,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Robótica de campo": [
+            "robot"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Archivo / relevancia por confirmar",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1016/j.autcon.2026.107420",
+      "name": "Automation across the construction lifecycle: PRISMA-aligned review of pre-construction, off-site production, and on-site robotics",
+      "date": "2027-02",
+      "journal": "Automation in Construction",
+      "authors": "Hadil Helaly; Ayman Halabya",
+      "affiliations": "",
+      "source": "https://doi.org/10.1016/j.autcon.2026.107420",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
+    },
     {
       "assessment": {
         "relevanceScore": 55,
@@ -41,7 +78,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -82,7 +119,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -124,7 +161,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -165,7 +202,261 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 75,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Visión y datos",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "monitoring"
+          ],
+          "Visión y datos": [
+            "detection"
+          ],
+          "Robótica de campo": [
+            "construction site"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Revisión técnica prioritaria",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1016/j.autcon.2026.107386",
+      "name": "Spatial geometry-constrained human–object interaction detection for automated construction site monitoring",
+      "date": "2027-01",
+      "journal": "Automation in Construction",
+      "authors": "Zhengwei Song; Junqi Yu; Jingyu Gao; Wenrui Zhu; Erhu Liu; Chunyong Feng; Zhengping Dong",
+      "affiliations": "",
+      "source": "https://doi.org/10.1016/j.autcon.2026.107386",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 35,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "BIM y gemelo digital"
+        ],
+        "evidenceKeywords": {
+          "BIM y gemelo digital": [
+            "digital twin"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Archivo / relevancia por confirmar",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1016/b978-0-443-44245-2.00005-5",
+      "name": "Construction management and digital twin",
+      "date": "2027",
+      "journal": "The Application of Intelligent Technologies to High Performance Built Environments",
+      "authors": "Shuai Lu; Dingwen ‘Nic’ Bao; Yi Tan",
+      "affiliations": "",
+      "source": "https://doi.org/10.1016/b978-0-443-44245-2.00005-5",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 35,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Archivo / relevancia por confirmar",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.3311/ppci.45449",
+      "name": "Inspection-based Crane Safety Assessment Model for the Construction Industry",
+      "date": "2026-12-10",
+      "journal": "Periodica Polytechnica Civil Engineering",
+      "authors": "Željana Kužet; Goran Bošković; Vladimir Mučenski; Jovana Topalić; Dragan Živanić; Nikola Ilanković",
+      "affiliations": "",
+      "source": "https://doi.org/10.3311/ppci.45449",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 75,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Visión y datos",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection",
+            "monitoring"
+          ],
+          "Visión y datos": [
+            "image",
+            "detection"
+          ],
+          "Robótica de campo": [
+            "construction site"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Revisión técnica prioritaria",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.26562/ijirae.2026.v1312.13",
+      "name": "AI-Based Construction Site Safety Monitoring System",
+      "date": "2026-12-07",
+      "journal": "International Journal of Innovative Research in Advanced Engineering",
+      "authors": "Amsa Lakshmi",
+      "affiliations": "https://ror.org/01vv1bg04",
+      "source": "https://doi.org/10.26562/ijirae.2026.v1312.13",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 75,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Visión y datos",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection",
+            "defect"
+          ],
+          "Visión y datos": [
+            "detection"
+          ],
+          "Robótica de campo": [
+            "robot"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Revisión técnica prioritaria",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1177/09544097261507119",
+      "name": "Robotic technologies for railway maintenance, inspection and servicing with a focus on rolling stock and infrastructure: A comprehensive review",
+      "date": "2026-12-02",
+      "journal": "Proceedings of the Institution of Mechanical Engineers, Part F: Journal of Rail and Rapid Transit",
+      "authors": "Hamidreza Fahham; Gareth Tucker; Soran Parsa; Mingfeng Wang; Mustafa Suphi Erden; Amir M Hajiyavand; Abolfazl Zaraki",
+      "affiliations": "University of Huddersfield; Brunel University of London; Heriot-Watt University; University of Birmingham; University of Hertfordshire",
+      "source": "https://doi.org/10.1177/09544097261507119",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 55,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Visión y datos"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "monitoring"
+          ],
+          "Visión y datos": [
+            "image",
+            "detection"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Seguimiento y revisión de resumen",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1088/2631-8695/aec79e",
+      "name": "Heterogeneous dual-backbone YOLOv12-n for robust PPE and workwear detection in construction-site monitoring",
+      "date": "2026-12-01",
+      "journal": "Engineering Research Express",
+      "authors": "Wenbo Zhao; Ye Tian; Yingbing Fu",
+      "affiliations": "Changchun University of Science and Technology",
+      "source": "https://doi.org/10.1088/2631-8695/aec79e",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -210,6 +501,134 @@
     },
     {
       "assessment": {
+        "relevanceScore": 40,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection"
+          ],
+          "Robótica de campo": [
+            "robot"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Archivo / relevancia por confirmar",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.56975/ijedr.v14i4.310851",
+      "name": "Design and Development of Deep Learning Based Smart Pipeline Inspection Robot",
+      "date": "2026-12",
+      "journal": "INTERNATIONAL JOURNAL OF ENGINEERING DEVELOPMENT AND RESEARCH",
+      "authors": "Adil Golam; Sachin Bhawar; Kiran Pawar; Kamal ukey",
+      "affiliations": "",
+      "source": "https://doi.org/10.56975/ijedr.v14i4.310851",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 40,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection",
+            "monitoring"
+          ],
+          "Robótica de campo": [
+            "robot"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Archivo / relevancia por confirmar",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.3233/atde261746",
+      "name": "Design of a Home Smart Inspection Robot System",
+      "date": "2026-11-30",
+      "journal": "Advances in Transdisciplinary Engineering",
+      "authors": "Juncheng Lai; Zhiji Cai; Jianhui Chen; Heli Zhang; Junyi Niu",
+      "affiliations": "School of Intelligent Manufacturing, Guangdong University of Science and Technology, Dongguan, 523000, China",
+      "source": "https://doi.org/10.3233/atde261746",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 75,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Navegación y autonomía",
+          "Visión y datos"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection"
+          ],
+          "Navegación y autonomía": [
+            "localization"
+          ],
+          "Visión y datos": [
+            "detection"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Revisión técnica prioritaria",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.54254/2755-2721/2027.39455",
+      "name": "Multimodal Large Language Models for Construction Safety Inspection",
+      "date": "2026-11-24",
+      "journal": "Applied and Computational Engineering",
+      "authors": "Yinan Zhu",
+      "affiliations": "University of California",
+      "source": "https://doi.org/10.54254/2755-2721/2027.39455",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
         "relevanceScore": 20,
         "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
         "technologyAreas": [
@@ -243,7 +662,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -290,7 +709,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -328,6 +747,59 @@
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
       "discoveredAt": "2026-11-23"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 95,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Navegación y autonomía",
+          "Visión y datos",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "monitoring"
+          ],
+          "Navegación y autonomía": [
+            "navigation",
+            "slam",
+            "localization",
+            "autonomous",
+            "mapping"
+          ],
+          "Visión y datos": [
+            "lidar"
+          ],
+          "Robótica de campo": [
+            "construction site"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Revisión técnica prioritaria",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.58915/aset.v5i4.3759",
+      "name": "SLAM-Based Technologies for Construction Site Safety and Monitoring: A Systematic Review",
+      "date": "2026-11-19",
+      "journal": "Advanced and Sustainable Technologies  (ASET)",
+      "authors": "Theint Me Me Phyo; Somjintana Kanangkaew",
+      "affiliations": "",
+      "source": "https://doi.org/10.58915/aset.v5i4.3759",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -373,7 +845,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -414,7 +886,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -470,7 +942,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -518,7 +990,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -555,7 +1027,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -667,7 +1139,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -712,7 +1184,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -758,7 +1230,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -836,7 +1308,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -873,7 +1345,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -964,7 +1436,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1001,7 +1473,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1043,7 +1515,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1080,7 +1552,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1117,7 +1589,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1158,7 +1630,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1236,7 +1708,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1277,7 +1749,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1322,7 +1794,212 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 40,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection"
+          ],
+          "Robótica de campo": [
+            "robot"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Archivo / relevancia por confirmar",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1109/aiac72260.2026.11815451",
+      "name": "A Modular Edge-Cloud Agricultural Inspection Robot for Smallholder Farms",
+      "date": "2026-10",
+      "journal": "2026 4th International Conference on Artificial Intelligence and Automation Control (AIAC)",
+      "authors": "Zilong Zhang; Kang Sun; Yue Wu; Jia Liu",
+      "affiliations": "Wuhan Business University",
+      "source": "https://doi.org/10.1109/aiac72260.2026.11815451",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 55,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Visión y datos"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection"
+          ],
+          "Visión y datos": [
+            "point cloud"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Seguimiento y revisión de resumen",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1109/cbase71970.2026.11797199",
+      "name": "Two-Stage Point Cloud Analysis for Photovoltaic Construction Inspection",
+      "date": "2026-10",
+      "journal": "2026 5th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)",
+      "authors": "Si Cheng; Zhixue Zhu; Anquan Luo; Xin Nong; Yongzhong Zhu",
+      "affiliations": "Datang Sichuan Power Generation Co., Ltd.; Sichuan Datang International Ganzi, Hydropower Development Co., Ltd",
+      "source": "https://doi.org/10.1109/cbase71970.2026.11797199",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 60,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Navegación y autonomía",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection"
+          ],
+          "Navegación y autonomía": [
+            "navigation"
+          ],
+          "Robótica de campo": [
+            "robot"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Seguimiento y revisión de resumen",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1109/aiac72260.2026.11815307",
+      "name": "Route-Geometry-Aware Dynamic Window Approach for Substation Inspection Robot Navigation",
+      "date": "2026-10",
+      "journal": "2026 4th International Conference on Artificial Intelligence and Automation Control (AIAC)",
+      "authors": "Ziheng Liu; Lixin Wu; Jie Chen",
+      "affiliations": "Xinjiang University; Jiangsu University",
+      "source": "https://doi.org/10.1109/aiac72260.2026.11815307",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 40,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection"
+          ],
+          "Robótica de campo": [
+            "robot"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Archivo / relevancia por confirmar",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1109/cbase71970.2026.11797402",
+      "name": "Visual Inspection Method of Lightweight YOLO Robot Based on Edge Computing",
+      "date": "2026-10",
+      "journal": "2026 5th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)",
+      "authors": "Kaile Liang; Ziyu Ling; Zhuo Li",
+      "affiliations": "School of Software, Henan Normal University",
+      "source": "https://doi.org/10.1109/cbase71970.2026.11797402",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 35,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Archivo / relevancia por confirmar",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1016/j.autcon.2026.107129",
+      "name": "Optical sensor-enabled automated visual inspection of underwater critical infrastructure",
+      "date": "2026-10",
+      "journal": "Automation in Construction",
+      "authors": "Xiaofei Yang; Mohamed A. Moustafa",
+      "affiliations": "",
+      "source": "https://doi.org/10.1016/j.autcon.2026.107129",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1363,7 +2040,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1401,7 +2078,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1448,7 +2125,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1487,7 +2164,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1539,7 +2216,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1589,7 +2266,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1630,7 +2307,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1671,7 +2348,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1720,7 +2397,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1771,7 +2448,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1816,7 +2493,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1847,7 +2524,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1896,7 +2573,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1937,7 +2614,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -1988,7 +2665,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2029,7 +2706,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2066,7 +2743,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2156,7 +2833,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2197,7 +2874,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2238,7 +2915,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2280,7 +2957,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2321,7 +2998,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2371,7 +3048,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2416,7 +3093,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2470,7 +3147,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2548,7 +3225,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2585,7 +3262,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2622,7 +3299,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2653,7 +3330,48 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 40,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection"
+          ],
+          "Robótica de campo": [
+            "robot"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Archivo / relevancia por confirmar",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1109/iros61738.2026.11777404",
+      "name": "How Should a Robot Configure Its Laser Scanner for Inspection?",
+      "date": "2026-09",
+      "journal": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+      "authors": "Zhiling Chen; David Gorsich; Matthew P. Castanier; Yang Zhang; Jiong Tang; Farhad Imani",
+      "affiliations": "University of Connecticut; US Army DEVCOM Ground Vehicle Systems Center (GVSC)",
+      "source": "https://doi.org/10.1109/iros61738.2026.11777404",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2694,7 +3412,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2731,7 +3449,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2768,7 +3486,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2846,7 +3564,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2888,7 +3606,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2925,7 +3643,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -2962,7 +3680,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -3003,7 +3721,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
@@ -3040,7 +3758,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-15"
     },
     {
       "assessment": {
