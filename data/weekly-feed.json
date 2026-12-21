@@ -9,11 +9,11 @@
       "epc": "EPC por paquete; no confirmado en la fuente consultada",
       "phase": "Construcción; sección NDS2 con canalización civil completada según comunicado 07/04/2026",
       "source": "https://www.amprion.net/Presse/Presse-Detailseite_93057.html",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-21",
       "basis": "Fuente pública de promotor. Fechas previstas no equivalen a contratos abiertos.",
       "evidence": "https://www.amprion.net/Presse/Presse-Detailseite_93057.html",
       "id": "projects-8e06f0629c082763",
-      "verificationResult": "Reconsulta 14/12 para 07–13/12: sin nuevo hito propio acreditado; historial conservado."
+      "verificationResult": "Índice de noticias del promotor reconsultado 21/12: sin nuevo hito propio acreditado para 14–20/12; historial conservado."
     },
     {
       "name": "DolWin4",
@@ -24,11 +24,11 @@
       "epc": "No confirmado en la fuente consultada",
       "phase": "Construcción: canalización de protección terminada en toda la ruta terrestre; continúa tendido y montaje de uniones de cables",
       "source": "https://www.amprion.net/Netzausbau/Unsere-Projekte/DolWin4-und-BorWin4/Projektfortschritt.html",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-21",
       "basis": "Fuente pública de promotor. Fechas previstas no equivalen a contratos abiertos.",
       "evidence": "https://www.amprion.net/Netzausbau/Unsere-Projekte/DolWin4-und-BorWin4/Projektfortschritt.html",
       "id": "projects-48b6459fa7ad7a60",
-      "verificationResult": "Hito terrestre conjunto; no finalización global ni puesta en servicio. Se conserva previsión histórica de finales de 2028.",
+      "verificationResult": "Índice de noticias del promotor reconsultado 21/12: sin nuevo hito propio acreditado para 14–20/12; historial conservado.",
       "phasePrevious": "Construcción; puesta en marcha prevista a finales de 2028",
       "latestEvidence": "https://www.amprion.net/Presse/Presse-Detailseite_103236.html",
       "latestMilestoneDate": "2026-12-09"
@@ -42,11 +42,11 @@
       "epc": "No confirmado en la fuente consultada",
       "phase": "Construcción: canalización de protección terminada en toda la ruta terrestre; continúa tendido y montaje de uniones de cables",
       "source": "https://www.amprion.net/Netzausbau/Unsere-Projekte/DolWin4-und-BorWin4/Projektfortschritt.html",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-21",
       "basis": "Fuente pública de promotor. Fechas previstas no equivalen a contratos abiertos.",
       "evidence": "https://www.amprion.net/Netzausbau/Unsere-Projekte/DolWin4-und-BorWin4/Projektfortschritt.html",
       "id": "projects-99e0483df9cbd688",
-      "verificationResult": "Hito terrestre conjunto; no finalización global ni puesta en servicio. Se conserva previsión histórica de finales de 2028.",
+      "verificationResult": "Índice de noticias del promotor reconsultado 21/12: sin nuevo hito propio acreditado para 14–20/12; historial conservado.",
       "phasePrevious": "Construcción; puesta en marcha prevista a finales de 2028",
       "latestEvidence": "https://www.amprion.net/Presse/Presse-Detailseite_103236.html",
       "latestMilestoneDate": "2026-12-09"
@@ -60,11 +60,11 @@
       "epc": "CS Gas North (Cobra / Sener); fuente del contratista enlazada en evidencia",
       "phase": "En construcción; air lifting de ambos techos de tanques completado según publicación 26/11/2026; previsión de operación 2027 conservada.",
       "source": "https://germanlng.com/unternehmensprofil/",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-21",
       "basis": "Fuente pública de promotor. Fechas previstas no equivalen a contratos abiertos.",
       "evidence": "https://www.ballast-nedam.com/news/2025/construction-contract-for-sea-jetty-brunsbuettel-germany",
       "id": "projects-3504b7f2095eb1d9",
-      "verificationResult": "Reconsulta 14/12 para 07–13/12: sin nuevo hito propio acreditado; historial conservado.",
+      "verificationResult": "Índice de noticias del promotor reconsultado 21/12: sin nuevo hito propio acreditado para 14–20/12; historial conservado.",
       "procurementSource": "https://germanlng.com/ausschreibungen/",
       "phasePrevious": "En construcción; operación prevista en 2027",
       "latestEvidence": "https://germanlng.com/news/",
@@ -97,12 +97,15 @@
       "epc": "No confirmado en las fuentes consultadas",
       "phase": "Planificación del cruce de la Weser; campaña geotécnica anunciada para semana del 23/11",
       "source": "https://www.amprion.net/Presse/Presse-Detailseite_102336.html",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-21",
       "evidence": "Publicación 16/11/2026; dos puntos de sondeo cerca de la esclusa Schlüsselburg. No acredita inicio de construcción de toda la conexión.",
       "basis": "Investigación pública directa. CAPEX en millones EUR; vacío = desconocido. No implica disponibilidad de contratos.",
       "location": "Cruce de la Weser cerca de Schlüsselburg, Alemania",
       "announcementDate": "2026-11-16",
-      "verificationResult": "Reconsulta 30/11/2026 para 23–29/11: sin cambio global de fase acreditado salvo el hito específico indicado; sin contratación abierta para PCT validada."
+      "verificationResult": "Reconsulta 30/11/2026 para 23–29/11: sin cambio global de fase acreditado salvo el hito específico indicado; sin contratación abierta para PCT validada.",
+      "latestEvidence": "https://www.amprion.net/Presse/Presse-Detailseite_103424.html",
+      "latestMilestoneDate": "2026-12-14",
+      "latestMilestone": "Participación pública Diemelstadt–Frankenberg abierta 14/12 sobre solicitud presentada en noviembre; alegaciones hasta 15/02/2027, no plazo de contratación."
     },
     {
       "id": "projects-stadorf-bess",
@@ -424,7 +427,7 @@
       "epc": "Por adjudicar en procedimiento EPC",
       "phase": "Licitación anterior a esta semana; plazo del anuncio oficial 21/12/2026 08:00 CET",
       "source": "https://oeffentlichevergabe.de/api/notices/59d40bb1-574e-4a21-b9b5-9b0d85ce4241?format=pdf",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-21",
       "basis": "Investigación pública directa. CAPEX expresado en millones EUR; vacío = desconocido. Encaje comercial es hipótesis, sin contrato abierto para PCT verificado.",
       "classification": "Contexto anterior incorporado; no noticia semanal",
       "location": "Brock, Soltau",
@@ -432,7 +435,8 @@
       "technicalBasis": "2,5 MW junto a FV, EPC hasta salida BT. Transformador, entrega y conexión previstos por separado; anuncio separado no localizado.",
       "eligibility": "Dos referencias europeas ≥2 MW, una con reserva; apoyo de terceros previsto con acreditación. Elegibilidad PCT sin verificar.",
       "procurementSource": "https://portal.deutsche-evergabe.de/dashboards/dashboard_off/59d40bb1-574e-4a21-b9b5-9b0d85ce4241",
-      "verificationResult": "PDF oficial reconsultado 14/12: alcance BT y referencias confirmados; modificaciones vigentes del portal no verificadas, plazo del anuncio previo se conserva como tal."
+      "verificationResult": "PDF oficial reconsultado 14/12: alcance BT y referencias confirmados; modificaciones vigentes del portal no verificadas, plazo del anuncio previo se conserva como tal.",
+      "deadlineStatus": "Plazo del anuncio original 21/12/2026 08:00 CET ya transcurrido al revisar; sin prórroga ni adjudicación revalidadas. No presentarlo como oferta abierta actual."
     },
     {
       "id": "projects-swlb-eglosheim-bess",
@@ -644,16 +648,23 @@
       "sector": "Gas / LNG",
       "capex": "",
       "owner": "Socios Papua LNG; operador ExxonMobil PNG Antelope Limited",
-      "epc": "No adjudicación EPC verificada",
-      "phase": "Pre-FID; offtake Lakatoi–Marubeni anunciado 08/12/2026",
+      "epc": "JGC / Hyundai E&C: EPC LNG a precio alzado; CPF/well pads Daewoo pendiente de lectura primaria DART",
+      "phase": "FID confirmada 17/12/2026; ejecución con objetivo de arranque 2031",
       "source": "https://www.marubeni.com/en/news/2026/release/00038.html",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-21",
       "announcementDate": "2026-12-08",
       "classification": "Novedad o publicación de la semana 07–13/12/2026",
       "location": "Gulf Province–Caution Bay",
       "evidence": "0,9 Mtpa durante 15 años desde operación; producción prevista 5,6 Mtpa; licuefacción 6 Mtpa incluye tolling. Distinto del PNG LNG existente.",
       "basis": "Fuente pública consultada directamente; CAPEX en millones EUR, vacío = desconocido. Fase y previsión no acreditan paquete abierto para PCT.",
-      "evidenceSource": "https://papualng.com.pg/papua-lng/project"
+      "evidenceSource": "https://papualng.com.pg/papua-lng/project",
+      "phasePrevious": "Pre-FID; offtake Lakatoi–Marubeni anunciado 08/12/2026",
+      "latestEvidence": "https://corporate.exxonmobil.com/news/news-releases/2026/1217-exxonmobil-reaches-final-investment-decision-on-papua-lng",
+      "epcSource": "https://www.jgc.com/en/news/2026/20261218_01.html",
+      "latestMilestoneDate": "2026-12-18",
+      "epcScope": "Tres trenes nuevos ~4 Mtpa y tie-ins/brownfield designados que habilitan ~2 Mtpa en PNG LNG existente; no contrato sobre toda PNG LNG ni lote separado. Gasoducto sin contratista atribuido.",
+      "capacityHistory": "La referencia previa de 5,6 Mtpa se conserva como dato histórico; anuncio FID y EPC actual describen ~6 Mtpa de licuefacción integrada.",
+      "financeBasis": "FID no equivale a cierre de financiación; no se carga importe Daewoo sin DART ni CAPEX convertido a EUR."
     },
     {
       "id": "projects-reef-opti-ii",
@@ -734,12 +745,13 @@
       "epc": "Por adjudicar según procedimiento; elegibilidad PCT no verificada",
       "phase": "Portal publica IPA VV 115/26 el 13/12; EMSR VV 10/26 es procedimiento separado del mismo activo",
       "source": "https://vergabe.hamburgwasser.de/NetServer/index.jsp",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-21",
       "announcementDate": "2026-12-13",
       "classification": "Novedad o publicación de la semana 07–13/12/2026",
       "location": "Hamburgo, Köhlbrandhöft",
       "evidence": "Portal: IPA participación 11/01/2027 11:00; EMSR 13/01/2027 11:00 CET. No son adjudicaciones; documentos completos pendientes.",
-      "basis": "Fuente pública consultada directamente; CAPEX en millones EUR, vacío = desconocido. Fase y previsión no acreditan paquete abierto para PCT."
+      "basis": "Fuente pública consultada directamente; CAPEX en millones EUR, vacío = desconocido. Fase y previsión no acreditan paquete abierto para PCT.",
+      "verificationResult": "Portal comprador reconsultado 21/12: plazos VV 114/26 (07/01 24:00), VV 115/26 (11/01 11:00) y VV 10/26 (13/01 11:00 CET) siguen listados; documentos completos/Anlage 13 no revalidados."
     },
     {
       "id": "projects-ostsee-energies-o-2-2",
@@ -909,12 +921,13 @@
       "epc": "Por adjudicar; supervisión independiente por cualificar",
       "phase": "Supervisión VV 114/26 (K-15/4461), publicación 03/12; participación hasta 07/01/2027 24:00 CET según portal",
       "source": "https://vergabe.hamburgwasser.de/NetServer/index.jsp",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-21",
       "announcementDate": "2026-12-03",
       "classification": "Recuperación documental / contexto; no noticia nueva de esta semana",
       "location": "Hafenstraße, Hamburgo",
       "evidence": "Anlage 13 no validado: no confirmar IWE/SFI, C1, titular/suplente o referencias desde resumen secundario. Ejecución EMSR y sala de máquinas son lotes distintos.",
-      "basis": "Fuente pública consultada directamente; CAPEX en millones EUR, vacío = desconocido. Fase y previsión no acreditan paquete abierto para PCT."
+      "basis": "Fuente pública consultada directamente; CAPEX en millones EUR, vacío = desconocido. Fase y previsión no acreditan paquete abierto para PCT.",
+      "verificationResult": "Portal comprador reconsultado 21/12: plazos VV 114/26 (07/01 24:00), VV 115/26 (11/01 11:00) y VV 10/26 (13/01 11:00 CET) siguen listados; documentos completos/Anlage 13 no revalidados."
     },
     {
       "id": "projects-alapitka-bess",
@@ -932,6 +945,210 @@
       "location": "Alapitkä, Finlandia",
       "evidence": "95 MW / 220 MWh. No convertir la fecha 09/12 de base secundaria en novedad confirmada.",
       "basis": "Fuente pública consultada directamente; CAPEX en millones EUR, vacío = desconocido. Fase y previsión no acreditan paquete abierto para PCT."
+    },
+    {
+      "id": "projects-markgroeningen-pulverdingen-bess",
+      "name": "BESS Markgröningen / Pulverdingen",
+      "country": "Alemania",
+      "sector": "Almacenamiento eléctrico",
+      "capex": "",
+      "owner": "SKM Speicherkraftwerke Markgröningen GmbH & Co. KG / ADS-TEC Energy",
+      "epc": "Desconocido",
+      "phase": "Permiso de construcción y ambiental anunciado 18/12; proceso inversor objetivo T1 2027, obra posterior",
+      "source": "https://www.mynewsdesk.com/de/adstec-energy/pressreleases/ads-tec-energy-erhaelt-formale-baugenehmigung-fuer-einen-der-groessten-batteriespeicher-europas-3490432",
+      "verifiedAt": "2026-12-21",
+      "announcementDate": "2026-12-18",
+      "classification": "Novedad semanal 14–20/12/2026",
+      "location": "Markgröningen, junto a Pulverdingen",
+      "evidence": "~1 GW / ~4 GWh. Acuerdo de conexión firmado y EPC no verificados; proximidad a subestación no prueba capacidad firme. Distinto de Boxberg 1000.",
+      "basis": "Fuente pública primaria; CAPEX en millones EUR, vacío = desconocido. Sin disponibilidad de paquete PCT inferida."
+    },
+    {
+      "id": "projects-neckarwestheim-bess",
+      "name": "EnBW BESS Neckarwestheim",
+      "country": "Alemania",
+      "sector": "Almacenamiento eléctrico",
+      "capex": "",
+      "owner": "EnBW",
+      "epc": "Desconocido",
+      "phase": "Decisión de inversión anunciada 17/12; permiso de construcción aún necesario",
+      "source": "https://www.enbw.com/presse/enbw-batteriespeicher-neckarwestheim.html",
+      "verifiedAt": "2026-12-21",
+      "announcementDate": "2026-12-17",
+      "classification": "Novedad semanal 14–20/12/2026",
+      "location": "Antiguo emplazamiento nuclear Neckarwestheim",
+      "evidence": "535 MW / ~2,7 GWh. Demolición de torre en curso no es construcción BESS; parcela prevista disponible en 2028 y operación objetivo 2029. Confirmación exacta de conexión pendiente de documento específico.",
+      "basis": "Fuente pública primaria; CAPEX en millones EUR, vacío = desconocido. Sin disponibilidad de paquete PCT inferida."
+    },
+    {
+      "id": "projects-apollensdorf-njuten-bess",
+      "name": "nju:ten · BESS Apollensdorf",
+      "country": "Alemania",
+      "sector": "Almacenamiento eléctrico",
+      "capex": "",
+      "owner": "ju:niz Energy: financiación y operación; desarrollo TESVOLT",
+      "epc": "TESVOLT EPC; Envision baterías y transformadores MT",
+      "phase": "Ready-to-build desde septiembre según anuncio 17/12; obra prevista principios de 2027, operación H1 2028",
+      "source": "https://www.prnewswire.com/news-releases/vier-stunden-flexibilitat-fur-lutherstadt-wittenberg-juniz-energy-tesvolt-und-envision-bringen-batteriespeicherprojekt-in-die-umsetzung-302970628.html",
+      "verifiedAt": "2026-12-21",
+      "announcementDate": "2026-12-17",
+      "classification": "Novedad semanal 14–20/12/2026",
+      "location": "Apollensdorf, Lutherstadt Wittenberg",
+      "evidence": "55 MW / 240 MWh; contrato flexible a 110 kV condicionado por restricciones de red y generación eólica/FV de referencia. Versión junio 60 MW / 190 MWh sin reconciliar, no sumar.",
+      "basis": "Fuente pública primaria; CAPEX en millones EUR, vacío = desconocido. Sin disponibilidad de paquete PCT inferida."
+    },
+    {
+      "id": "projects-hadrian-lamspringe-bess",
+      "name": "Hadrian · BESS Lamspringe",
+      "country": "Alemania",
+      "sector": "Almacenamiento eléctrico",
+      "capex": "",
+      "owner": "Luxcara; desarrollo NION",
+      "epc": "BELECTRIC",
+      "phase": "Obra iniciada según NION 14/12; EPC y siguiente fase de construcción confirmados por Luxcara 16/12",
+      "source": "https://www.luxcara.com/press-releases/luxcara-advances-project-hadrian",
+      "verifiedAt": "2026-12-21",
+      "announcementDate": "2026-12-16",
+      "classification": "Novedad semanal 14–20/12/2026",
+      "location": "Lamspringe, Baja Sajonia",
+      "evidence": "150 MW / 600 MWh. Luxcara prevé conexión T4 2027; NION finalización 2028: hitos distintos. Conexión 110 kV declarada por NION; no duplicar Dion.",
+      "basis": "Fuente pública primaria; CAPEX en millones EUR, vacío = desconocido. Sin disponibilidad de paquete PCT inferida."
+    },
+    {
+      "id": "projects-dion-lamspringe-bess",
+      "name": "Dion · BESS Lamspringe",
+      "country": "Alemania",
+      "sector": "Almacenamiento eléctrico",
+      "capex": "",
+      "owner": "Eku Energy; desarrollo NION hasta RTB",
+      "epc": "Desconocido",
+      "phase": "Desarrollo según página de promotor; operación prevista finales de 2029",
+      "source": "https://www.ekuenergy.com/de-de/projects/dion",
+      "verifiedAt": "2026-12-21",
+      "announcementDate": "2026-06-30",
+      "classification": "Contexto recuperado; no noticia nueva de la semana",
+      "location": "Lamspringe, Baja Sajonia",
+      "evidence": "400 MW / 1.600 MWh; registro independiente de Hadrian. No trasladar inicio de obra de Hadrian a Dion.",
+      "basis": "Fuente pública primaria; CAPEX en millones EUR, vacío = desconocido. Sin disponibilidad de paquete PCT inferida."
+    },
+    {
+      "id": "projects-elbb-korridor-b",
+      "name": "ElbB · cruce del Elba, Korridor B proyecto 48",
+      "country": "Alemania",
+      "sector": "Redes HVDC / túnel",
+      "capex": "",
+      "owner": "Amprion",
+      "epc": "ARGE BEMO Tunnelling / ÖSTU-STETTIN; adjudicación previa de 2025",
+      "phase": "Aprobación del cruce anunciada 18/12; túnel previsto T1 2027",
+      "source": "https://www.amprion.net/Presse/Presse-Detailseite_103616.html",
+      "verifiedAt": "2026-12-21",
+      "announcementDate": "2026-12-18",
+      "classification": "Novedad semanal 14–20/12/2026",
+      "location": "Wewelsfleth–Wischhafen",
+      "evidence": "Tramo de proyecto 48 Heide/West–Polsum; túnel ~5,2 km, finalización prevista 2032 y tendido posterior. Distinto de ElbX/SuedLink; no nueva adjudicación EPC.",
+      "basis": "Fuente pública primaria; CAPEX en millones EUR, vacío = desconocido. Sin disponibilidad de paquete PCT inferida."
+    },
+    {
+      "id": "projects-rheinfelden-gh2-evonik",
+      "name": "GH2 Rheinfelden · electrólisis para Evonik",
+      "country": "Alemania",
+      "sector": "Hidrógeno / consumo industrial",
+      "capex": "",
+      "owner": "GH2 Rheinfelden GmbH (Eternal Power / RCT Hydrogen)",
+      "epc": "EPC externo no acreditado; tecnología RCT según comunicado DE",
+      "phase": "Contrato de suministro de diez años firmado 17/12, publicado 18/12; objetivo T4 2027",
+      "source": "https://www.evonik.com/en/news/press-releases/2026/12/evonik-to-tap-renewable-hydrogen-for-rheinfelden-production-site.html",
+      "verifiedAt": "2026-12-21",
+      "announcementDate": "2026-12-18",
+      "classification": "Novedad semanal 14–20/12/2026",
+      "location": "Planta Evonik Rheinfelden",
+      "evidence": "5 MW / ~220 t H₂ por año. Ayuda pública no es CAPEX. Separado del proyecto RWE Rheinfelden 100 MW/PCI.",
+      "basis": "Fuente pública primaria; CAPEX en millones EUR, vacío = desconocido. Sin disponibilidad de paquete PCT inferida."
+    },
+    {
+      "id": "projects-baltica3",
+      "name": "Baltica 3",
+      "country": "Polonia",
+      "sector": "Eólica offshore",
+      "capex": "",
+      "owner": "PGE Baltica / cambio de socio Ørsted a Skyborn acordado",
+      "epc": "No adjudicación Tier 1 verificada",
+      "phase": "Acuerdo de asociación anunciado 18/12; desarrollo hacia FID, sin FID acreditada",
+      "source": "https://www.skybornrenewables.com/articles/newsroom/skyborn-enters-polish-offshore-wind-market-with-baltica-3",
+      "verifiedAt": "2026-12-21",
+      "announcementDate": "2026-12-18",
+      "classification": "Novedad semanal 14–20/12/2026",
+      "location": "Banco Słupsk, Báltico polaco",
+      "evidence": "~1 GW; objetivo operación 2032. Tier 1 previsto H1 2027 después de cierre; cierre T1 2027 por confirmar con documento transaccional. Baltica 2 separado.",
+      "basis": "Fuente pública primaria; CAPEX en millones EUR, vacío = desconocido. Sin disponibilidad de paquete PCT inferida."
+    },
+    {
+      "id": "projects-berwick-bank-b",
+      "name": "Berwick Bank B",
+      "country": "Reino Unido",
+      "sector": "Eólica offshore",
+      "capex": "",
+      "owner": "SSE",
+      "epc": "Cadeler: reserva de buque condicionada; contrato final pendiente",
+      "phase": "Vessel Reservation Agreement 14/12 sujeto a FID de SSE y adjudicación final",
+      "source": "https://www.sse.com/news-and-views/2026/12/sse-signs-vessel-reservation-agreement-with-cadeler-for-berwick-bank-b/",
+      "verifiedAt": "2026-12-21",
+      "announcementDate": "2026-12-14",
+      "classification": "Novedad semanal 14–20/12/2026",
+      "location": "Outer Firth of Forth, Escocia",
+      "evidence": "1,4 GW de fase B, separado del programa 4,3 GW. FID prevista H2 2027; instalación de turbinas H1 2030 condicionada.",
+      "basis": "Fuente pública primaria; CAPEX en millones EUR, vacío = desconocido. Sin disponibilidad de paquete PCT inferida."
+    },
+    {
+      "id": "projects-east-anglia-three",
+      "name": "East Anglia THREE",
+      "country": "Reino Unido",
+      "sector": "Eólica offshore / HVDC",
+      "capex": 4800,
+      "owner": "ScottishPower Renewables / Masdar",
+      "epc": "No revalidado globalmente para este hito",
+      "phase": "Primera energía a red anunciada 15/12; construcción continúa",
+      "source": "https://www.iberdrola.com/press-room/news/detail/iberdrola-begins-supplying-power-british-grid-east-anglia-three-offshore-wind-farm",
+      "verifiedAt": "2026-12-21",
+      "announcementDate": "2026-12-15",
+      "classification": "Novedad semanal 14–20/12/2026",
+      "location": "Mar del Norte británico / conexión terrestre",
+      "evidence": "1,4 GW previstos; 85 de 95 turbinas instaladas según promotor. Primera energía no es operación comercial completa.",
+      "basis": "Fuente pública primaria; CAPEX en millones EUR, vacío = desconocido. Sin disponibilidad de paquete PCT inferida."
+    },
+    {
+      "id": "projects-dogger-bank-a-transmission",
+      "name": "Dogger Bank A · activos de transmisión OFTO",
+      "country": "Reino Unido",
+      "sector": "Transmisión offshore HVDC",
+      "capex": "",
+      "owner": "Equitix / Kyuden Group tras cesión; servicio diario por Dogger Bank A",
+      "epc": "No nuevo EPC; cesión de infraestructura existente",
+      "phase": "Cesión de activos completada 15/12",
+      "source": "https://doggerbank.com/project-news/dogger-bank-a-completes-divestment-of-its-offshore-transmission-assets/",
+      "verifiedAt": "2026-12-21",
+      "announcementDate": "2026-12-15",
+      "classification": "Novedad semanal 14–20/12/2026",
+      "location": "Mar del Norte británico",
+      "evidence": "Cable submarino y convertidores offshore/onshore; propiedad/O&M por 25 años y servicio diario mediante acuerdo de largo plazo. Separar fases de generación B/C.",
+      "basis": "Fuente pública primaria; CAPEX en millones EUR, vacío = desconocido. Sin disponibilidad de paquete PCT inferida."
+    },
+    {
+      "id": "projects-unikai-shore-power",
+      "name": "UNIKAI · alimentación eléctrica a buques",
+      "country": "Alemania",
+      "sector": "Electrificación portuaria",
+      "capex": "",
+      "owner": "Hamburg Port Authority",
+      "epc": "Adjudicatarios de cada paquete pendientes de revalidación en documentos primarios completos",
+      "phase": "Tres procedimientos figuran adjudicados en registro HPA: fechas julio, octubre y diciembre 2026",
+      "source": "https://www.hamburg-port-authority.de/de/hpa-360/beschaffung/vorinformationen-vergebene-auftraege",
+      "verifiedAt": "2026-12-21",
+      "announcementDate": "2026-12-08",
+      "classification": "Contexto recuperado; no noticia nueva de la semana",
+      "location": "Terminal UNIKAI, Hamburgo",
+      "evidence": "Un activo: TD-1693-26-VT-EU técnica eléctrica; TD-1535-25-WT-EU CMS; TD-1699-26-O-EU canalización. Sin importe comprobado, nuevo lote abierto ni brecha de aseguramiento acreditada.",
+      "basis": "Fuente pública primaria; CAPEX en millones EUR, vacío = desconocido. Sin disponibilidad de paquete PCT inferida."
     }
   ],
   "signals": [
@@ -1470,6 +1687,214 @@
       "verifiedAt": "2026-12-14",
       "basis": "Fuente primaria pública; fecha de publicación diferenciada de resolución/hito.",
       "impact": "Cualificar alcance y comprador antes de proponer servicios; sin demanda de personal inferida."
+    },
+    {
+      "id": "signals-papua-fid-2026-12-17",
+      "name": "Papua LNG: FID",
+      "country": "Papúa Nueva Guinea",
+      "sector": "Gas / LNG",
+      "kind": "FID",
+      "date": "2026-12-17",
+      "source": "https://corporate.exxonmobil.com/news/news-releases/2026/1217-exxonmobil-reaches-final-investment-decision-on-papua-lng",
+      "status": "FID del operador; arranque objetivo 2031. No cierre financiero confirmado.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-papua-epc-2026-12-18",
+      "name": "Papua LNG: EPC LNG a JGC/Hyundai",
+      "country": "Papúa Nueva Guinea",
+      "sector": "Gas / LNG",
+      "kind": "Adjudicación EPC",
+      "date": "2026-12-18",
+      "source": "https://www.jgc.com/en/news/2026/20261218_01.html",
+      "status": "Precio alzado; trenes nuevos y tie-ins designados. No subcontrato PCT acreditado.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-german-grid-policy-2026-12-18",
+      "name": "EEG y Netzanschlusspaket pasan Bundesrat",
+      "country": "Alemania",
+      "sector": "Redes / almacenamiento",
+      "kind": "Trámite legislativo",
+      "date": "2026-12-18",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/eeg-novelle-netzpaket-strom-2448636",
+      "status": "Gobierno confirma paso parlamentario; promulgación y vigencia no verificadas. No aplicar resultado al EnEfG.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-altena-permit-2026-12-16",
+      "name": "Altena: permiso BESS declarado por Enexdo",
+      "country": "Alemania",
+      "sector": "Almacenamiento eléctrico",
+      "kind": "Permiso declarado",
+      "date": "2026-12-16",
+      "source": "https://www.pv-magazine.de/unternehmensmeldungen/enexdo-erhaelt-baugenehmigung-fuer-10-megawatt-stunden-batteriespeicher-in-altena-2/",
+      "status": "Comunicado del emisor 16/12, publicado 18/12: 2,5 MW / 10 MWh. Datos exclusivos MaStR sin revalidar; sin lote.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-stralsund-data-centre-context",
+      "name": "Stralsund Koppelstraße: voto para venta de suelo",
+      "country": "Alemania",
+      "sector": "Gran consumo / calor recuperado",
+      "kind": "Contexto anterior",
+      "date": "2026-12-11",
+      "source": "https://klimaschutz.stralsund.de/shared/Nachrichtenportal/Aktuelles/Weihnachtsgeschenk-fuer-Stralsund-Waerme-aus-neuem-Rechenzentrum-soll-Heizen-guenstiger-machen",
+      "status": "Voto 10/12: conexión 10 MW, no carga IT; primera fase estimada 130 M€, inicio objetivo T1 2028. Promotor no publicado, distinto de WIIT.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Recuperación documental, no novedad semanal",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-rhein-main-consultation-2026-12-14",
+      "name": "Rhein-Main-Link: participación Diemelstadt–Frankenberg",
+      "country": "Alemania",
+      "sector": "Redes eléctricas",
+      "kind": "Participación pública",
+      "date": "2026-12-14",
+      "source": "https://www.amprion.net/Presse/Presse-Detailseite_103424.html",
+      "status": "Solicitud de noviembre; participación abierta 14/12, alegaciones hasta 15/02/2027. No plazo de contratación.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-markgroeningen-pulverdingen-bess-2026-12",
+      "name": "BESS Markgröningen / Pulverdingen · 2026-12-18",
+      "country": "Alemania",
+      "sector": "Almacenamiento eléctrico",
+      "kind": "Hito de proyecto",
+      "date": "2026-12-18",
+      "source": "https://www.mynewsdesk.com/de/adstec-energy/pressreleases/ads-tec-energy-erhaelt-formale-baugenehmigung-fuer-einen-der-groessten-batteriespeicher-europas-3490432",
+      "status": "Permiso de construcción y ambiental anunciado 18/12; proceso inversor objetivo T1 2027, obra posterior. ~1 GW / ~4 GWh. Acuerdo de conexión firmado y EPC no verificados; proximidad a subestación no prueba capacidad firme. Distinto de Boxberg 1000.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-neckarwestheim-bess-2026-12",
+      "name": "EnBW BESS Neckarwestheim · 2026-12-17",
+      "country": "Alemania",
+      "sector": "Almacenamiento eléctrico",
+      "kind": "Hito de proyecto",
+      "date": "2026-12-17",
+      "source": "https://www.enbw.com/presse/enbw-batteriespeicher-neckarwestheim.html",
+      "status": "Decisión de inversión anunciada 17/12; permiso de construcción aún necesario. 535 MW / ~2,7 GWh. Demolición de torre en curso no es construcción BESS; parcela prevista disponible en 2028 y operación objetivo 2029. Confirmación exacta de conexión pendiente de documento específico.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-apollensdorf-njuten-bess-2026-12",
+      "name": "nju:ten · BESS Apollensdorf · 2026-12-17",
+      "country": "Alemania",
+      "sector": "Almacenamiento eléctrico",
+      "kind": "Hito de proyecto",
+      "date": "2026-12-17",
+      "source": "https://www.prnewswire.com/news-releases/vier-stunden-flexibilitat-fur-lutherstadt-wittenberg-juniz-energy-tesvolt-und-envision-bringen-batteriespeicherprojekt-in-die-umsetzung-302970628.html",
+      "status": "Ready-to-build desde septiembre según anuncio 17/12; obra prevista principios de 2027, operación H1 2028. 55 MW / 240 MWh; contrato flexible a 110 kV condicionado por restricciones de red y generación eólica/FV de referencia. Versión junio 60 MW / 190 MWh sin reconciliar, no sumar.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-hadrian-lamspringe-bess-2026-12",
+      "name": "Hadrian · BESS Lamspringe · 2026-12-16",
+      "country": "Alemania",
+      "sector": "Almacenamiento eléctrico",
+      "kind": "Hito de proyecto",
+      "date": "2026-12-16",
+      "source": "https://www.luxcara.com/press-releases/luxcara-advances-project-hadrian",
+      "status": "Obra iniciada según NION 14/12; EPC y siguiente fase de construcción confirmados por Luxcara 16/12. 150 MW / 600 MWh. Luxcara prevé conexión T4 2027; NION finalización 2028: hitos distintos. Conexión 110 kV declarada por NION; no duplicar Dion.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-elbb-korridor-b-2026-12",
+      "name": "ElbB · cruce del Elba, Korridor B proyecto 48 · 2026-12-18",
+      "country": "Alemania",
+      "sector": "Redes HVDC / túnel",
+      "kind": "Hito de proyecto",
+      "date": "2026-12-18",
+      "source": "https://www.amprion.net/Presse/Presse-Detailseite_103616.html",
+      "status": "Aprobación del cruce anunciada 18/12; túnel previsto T1 2027. Tramo de proyecto 48 Heide/West–Polsum; túnel ~5,2 km, finalización prevista 2032 y tendido posterior. Distinto de ElbX/SuedLink; no nueva adjudicación EPC.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-rheinfelden-gh2-evonik-2026-12",
+      "name": "GH2 Rheinfelden · electrólisis para Evonik · 2026-12-18",
+      "country": "Alemania",
+      "sector": "Hidrógeno / consumo industrial",
+      "kind": "Hito de proyecto",
+      "date": "2026-12-18",
+      "source": "https://www.evonik.com/en/news/press-releases/2026/12/evonik-to-tap-renewable-hydrogen-for-rheinfelden-production-site.html",
+      "status": "Contrato de suministro de diez años firmado 17/12, publicado 18/12; objetivo T4 2027. 5 MW / ~220 t H₂ por año. Ayuda pública no es CAPEX. Separado del proyecto RWE Rheinfelden 100 MW/PCI.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-baltica3-2026-12",
+      "name": "Baltica 3 · 2026-12-18",
+      "country": "Polonia",
+      "sector": "Eólica offshore",
+      "kind": "Hito de proyecto",
+      "date": "2026-12-18",
+      "source": "https://www.skybornrenewables.com/articles/newsroom/skyborn-enters-polish-offshore-wind-market-with-baltica-3",
+      "status": "Acuerdo de asociación anunciado 18/12; desarrollo hacia FID, sin FID acreditada. ~1 GW; objetivo operación 2032. Tier 1 previsto H1 2027 después de cierre; cierre T1 2027 por confirmar con documento transaccional. Baltica 2 separado.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-berwick-bank-b-2026-12",
+      "name": "Berwick Bank B · 2026-12-14",
+      "country": "Reino Unido",
+      "sector": "Eólica offshore",
+      "kind": "Hito de proyecto",
+      "date": "2026-12-14",
+      "source": "https://www.sse.com/news-and-views/2026/12/sse-signs-vessel-reservation-agreement-with-cadeler-for-berwick-bank-b/",
+      "status": "Vessel Reservation Agreement 14/12 sujeto a FID de SSE y adjudicación final. 1,4 GW de fase B, separado del programa 4,3 GW. FID prevista H2 2027; instalación de turbinas H1 2030 condicionada.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-east-anglia-three-2026-12",
+      "name": "East Anglia THREE · 2026-12-15",
+      "country": "Reino Unido",
+      "sector": "Eólica offshore / HVDC",
+      "kind": "Hito de proyecto",
+      "date": "2026-12-15",
+      "source": "https://www.iberdrola.com/press-room/news/detail/iberdrola-begins-supplying-power-british-grid-east-anglia-three-offshore-wind-farm",
+      "status": "Primera energía a red anunciada 15/12; construcción continúa. 1,4 GW previstos; 85 de 95 turbinas instaladas según promotor. Primera energía no es operación comercial completa.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
+    },
+    {
+      "id": "signals-dogger-bank-a-transmission-2026-12",
+      "name": "Dogger Bank A · activos de transmisión OFTO · 2026-12-15",
+      "country": "Reino Unido",
+      "sector": "Transmisión offshore HVDC",
+      "kind": "Hito de proyecto",
+      "date": "2026-12-15",
+      "source": "https://doggerbank.com/project-news/dogger-bank-a-completes-divestment-of-its-offshore-transmission-assets/",
+      "status": "Cesión de activos completada 15/12. Cable submarino y convertidores offshore/onshore; propiedad/O&M por 25 años y servicio diario mediante acuerdo de largo plazo. Separar fases de generación B/C.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Hecho de fuente pública; sin contratación para PCT inferida.",
+      "impact": "Comprobar comprador, alcance y requisitos antes de calificar demanda de ingeniería, QA/QC o commissioning."
     }
   ],
   "competitors": [
@@ -1563,6 +1988,46 @@
       "notes": "Actor industrial; proyecto Finlandia distinto del país societario. Competencia directa y relación con PCT no acreditadas.",
       "verifiedAt": "2026-12-14",
       "basis": "Página corporativa pública."
+    },
+    {
+      "id": "competitors-belectric",
+      "name": "BELECTRIC",
+      "country": "Alemania",
+      "specialty": "EPC de BESS",
+      "source": "https://www.luxcara.com/press-releases/luxcara-advances-project-hadrian",
+      "notes": "Alcance adjudicado públicamente; actor industrial, sin competencia directa con PCT ni relación comercial confirmadas.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Fuente pública del promotor/EPC."
+    },
+    {
+      "id": "competitors-tesvolt",
+      "name": "TESVOLT",
+      "country": "Alemania",
+      "specialty": "Desarrollo y EPC de BESS",
+      "source": "https://www.prnewswire.com/news-releases/vier-stunden-flexibilitat-fur-lutherstadt-wittenberg-juniz-energy-tesvolt-und-envision-bringen-batteriespeicherprojekt-in-die-umsetzung-302970628.html",
+      "notes": "Alcance adjudicado públicamente; actor industrial, sin competencia directa con PCT ni relación comercial confirmadas.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Fuente pública del promotor/EPC."
+    },
+    {
+      "id": "competitors-jgc",
+      "name": "JGC Corporation",
+      "country": "Japón",
+      "specialty": "EPC de instalaciones LNG",
+      "source": "https://www.jgc.com/en/news/2026/20261218_01.html",
+      "notes": "Alcance adjudicado públicamente; actor industrial, sin competencia directa con PCT ni relación comercial confirmadas.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Fuente pública del promotor/EPC."
+    },
+    {
+      "id": "competitors-hyundai-ec",
+      "name": "Hyundai Engineering & Construction",
+      "country": "Corea del Sur",
+      "specialty": "EPC de instalaciones LNG",
+      "source": "https://www.jgc.com/en/news/2026/20261218_01.html",
+      "notes": "Alcance adjudicado públicamente; actor industrial, sin competencia directa con PCT ni relación comercial confirmadas.",
+      "verifiedAt": "2026-12-21",
+      "basis": "Fuente pública del promotor/EPC."
     }
   ],
   "clients": [
@@ -1924,6 +2389,116 @@
       "status": "Cuenta potencial; relación comercial no acreditada",
       "verifiedAt": "2026-12-14",
       "basis": "País de obra, sin datos personales."
+    },
+    {
+      "id": "clients-skm-adstec",
+      "name": "SKM / ADS-TEC Energy",
+      "country": "Alemania",
+      "sector": "BESS",
+      "contact": "Canal corporativo público; comprador de servicios externo por verificar",
+      "source": "https://www.mynewsdesk.com/de/adstec-energy/pressreleases/ads-tec-energy-erhaelt-formale-baugenehmigung-fuer-einen-der-groessten-batteriespeicher-europas-3490432",
+      "status": "Entidad de proyecto público; relación comercial PCT no acreditada",
+      "verifiedAt": "2026-12-21",
+      "basis": "País de obra; sin contacto personal publicado."
+    },
+    {
+      "id": "clients-enbw",
+      "name": "EnBW",
+      "country": "Alemania",
+      "sector": "BESS",
+      "contact": "Canal corporativo público; comprador de servicios externo por verificar",
+      "source": "https://www.enbw.com/presse/enbw-batteriespeicher-neckarwestheim.html",
+      "status": "Entidad de proyecto público; relación comercial PCT no acreditada",
+      "verifiedAt": "2026-12-21",
+      "basis": "País de obra; sin contacto personal publicado."
+    },
+    {
+      "id": "clients-juniz-energy",
+      "name": "ju:niz Energy",
+      "country": "Alemania",
+      "sector": "BESS",
+      "contact": "Canal corporativo público; comprador de servicios externo por verificar",
+      "source": "https://www.prnewswire.com/news-releases/vier-stunden-flexibilitat-fur-lutherstadt-wittenberg-juniz-energy-tesvolt-und-envision-bringen-batteriespeicherprojekt-in-die-umsetzung-302970628.html",
+      "status": "Entidad de proyecto público; relación comercial PCT no acreditada",
+      "verifiedAt": "2026-12-21",
+      "basis": "País de obra; sin contacto personal publicado."
+    },
+    {
+      "id": "clients-luxcara",
+      "name": "Luxcara",
+      "country": "Alemania",
+      "sector": "BESS",
+      "contact": "Canal corporativo público; comprador de servicios externo por verificar",
+      "source": "https://www.luxcara.com/press-releases/luxcara-advances-project-hadrian",
+      "status": "Entidad de proyecto público; relación comercial PCT no acreditada",
+      "verifiedAt": "2026-12-21",
+      "basis": "País de obra; sin contacto personal publicado."
+    },
+    {
+      "id": "clients-eku-energy",
+      "name": "Eku Energy",
+      "country": "Alemania",
+      "sector": "BESS",
+      "contact": "Canal corporativo público; comprador de servicios externo por verificar",
+      "source": "https://www.ekuenergy.com/de-de/projects/dion",
+      "status": "Entidad de proyecto público; relación comercial PCT no acreditada",
+      "verifiedAt": "2026-12-21",
+      "basis": "País de obra; sin contacto personal publicado."
+    },
+    {
+      "id": "clients-gh2-rheinfelden",
+      "name": "GH2 Rheinfelden GmbH",
+      "country": "Alemania",
+      "sector": "Hidrógeno",
+      "contact": "Canal corporativo público; comprador de servicios externo por verificar",
+      "source": "https://www.evonik.com/en/news/press-releases/2026/12/evonik-to-tap-renewable-hydrogen-for-rheinfelden-production-site.html",
+      "status": "Entidad de proyecto público; relación comercial PCT no acreditada",
+      "verifiedAt": "2026-12-21",
+      "basis": "País de obra; sin contacto personal publicado."
+    },
+    {
+      "id": "clients-pge-skyborn-baltica3",
+      "name": "PGE Baltica / Skyborn · Baltica 3",
+      "country": "Polonia",
+      "sector": "Eólica offshore",
+      "contact": "Canal corporativo público; comprador de servicios externo por verificar",
+      "source": "https://www.skybornrenewables.com/articles/newsroom/skyborn-enters-polish-offshore-wind-market-with-baltica-3",
+      "status": "Entidad de proyecto público; relación comercial PCT no acreditada",
+      "verifiedAt": "2026-12-21",
+      "basis": "País de obra; sin contacto personal publicado."
+    },
+    {
+      "id": "clients-sse-berwick",
+      "name": "SSE · Berwick Bank B",
+      "country": "Reino Unido",
+      "sector": "Eólica offshore",
+      "contact": "Canal corporativo público; comprador de servicios externo por verificar",
+      "source": "https://www.sse.com/news-and-views/2026/12/sse-signs-vessel-reservation-agreement-with-cadeler-for-berwick-bank-b/",
+      "status": "Entidad de proyecto público; relación comercial PCT no acreditada",
+      "verifiedAt": "2026-12-21",
+      "basis": "País de obra; sin contacto personal publicado."
+    },
+    {
+      "id": "clients-scottishpower-masdar",
+      "name": "ScottishPower / Masdar · East Anglia THREE",
+      "country": "Reino Unido",
+      "sector": "Eólica offshore",
+      "contact": "Canal corporativo público; comprador de servicios externo por verificar",
+      "source": "https://www.iberdrola.com/press-room/news/detail/iberdrola-begins-supplying-power-british-grid-east-anglia-three-offshore-wind-farm",
+      "status": "Entidad de proyecto público; relación comercial PCT no acreditada",
+      "verifiedAt": "2026-12-21",
+      "basis": "País de obra; sin contacto personal publicado."
+    },
+    {
+      "id": "clients-hpa",
+      "name": "Hamburg Port Authority",
+      "country": "Alemania",
+      "sector": "Electrificación portuaria",
+      "contact": "Canal corporativo público; comprador de servicios externo por verificar",
+      "source": "https://www.hamburg-port-authority.de/de/hpa-360/beschaffung/vorinformationen-vergebene-auftraege",
+      "status": "Entidad de proyecto público; relación comercial PCT no acreditada",
+      "verifiedAt": "2026-12-21",
+      "basis": "País de obra; sin contacto personal publicado."
     }
   ],
   "opportunities": [
@@ -2370,10 +2945,11 @@
       "value": "",
       "phase": "Hipótesis de prospección / seguimiento; sin paquete PCT ni elegibilidad acreditados",
       "owner": "Por asignar",
-      "next": "Confirmar comprador, elegibilidad y paquete de ingeniería, supervisión, QA/QC o commissioning. Fuentes históricas o permiso/FID no equivalen a contratación disponible.",
+      "next": "FID y EPC LNG confirmados; mapear interfaces y requisitos de QA eléctrica/FAT/SAT/entrega con cadena JGC/Hyundai. CPF/well pads separados y DART pendiente; no contratista del gasoducto asignado ni lote PCT disponible acreditado.",
       "source": "https://www.marubeni.com/en/news/2026/release/00038.html",
-      "verifiedAt": "2026-12-14",
-      "basis": "Hipótesis basada en fuentes públicas, sin contacto externo ni evaluación privada."
+      "verifiedAt": "2026-12-21",
+      "basis": "Hipótesis basada en fuentes públicas, sin contacto externo ni evaluación privada.",
+      "latestEvidence": "https://www.jgc.com/en/news/2026/20261218_01.html"
     },
     {
       "id": "opportunities-zuzones-400kv",
@@ -2540,8 +3116,8 @@
       "source": "https://www.amprion.net/",
       "frequency": "Semanal",
       "id": "sources-87b3100cc5afffe5",
-      "status": "09/12 hito DolWin4/BorWin4 y 10/12 NEP contrastados; A-Nord sin nuevo hito propio validado.",
-      "verifiedAt": "2026-12-14"
+      "status": "ElbB 18/12 y participación Rhein-Main 14/12; sin hito propio nuevo en A-Nord/DolWin4/BorWin4.",
+      "verifiedAt": "2026-12-21"
     },
     {
       "name": "TenneT Germany · proyectos y comunicados",
@@ -2550,8 +3126,8 @@
       "source": "https://www.tennet-ir.eu/en",
       "frequency": "Semanal",
       "id": "sources-c4ea99b6552a4e13",
-      "status": "IR accesible; enlace compras inaccesible. Sin adjudicación semanal adicional validada.",
-      "verifiedAt": "2026-12-14"
+      "status": "IR accesible, compras inaccesible; cobertura de adjudicaciones parcial.",
+      "verifiedAt": "2026-12-21"
     },
     {
       "name": "German LNG Terminal GmbH · proyectos y comunicados",
@@ -2560,8 +3136,8 @@
       "source": "https://germanlng.com/unternehmensprofil/",
       "frequency": "Semanal",
       "id": "sources-e4ff8e789e20c0b8",
-      "status": "Último hito visible sigue 26/11; sin novedad semanal de fase.",
-      "verifiedAt": "2026-12-14"
+      "status": "Noticias reconsultadas: se conserva último hito previo, sin novedad semanal validada.",
+      "verifiedAt": "2026-12-21"
     },
     {
       "name": "IEA · informes de energía",
@@ -2569,9 +3145,9 @@
       "kind": "Organismo sectorial",
       "source": "https://www.iea.org/reports",
       "frequency": "Semanal",
-      "status": "Índice: informes 11/12 de petróleo y eficiencia en Sudeste Asiático; sin atribuirlos a proyectos o contratos.",
+      "status": "Índice con informes 15–18/12; no convertir métricas de empleo ni planes globales en demanda de personal o contratos.",
       "id": "sources-db8599a2da098fa9",
-      "verifiedAt": "2026-12-14"
+      "verifiedAt": "2026-12-21"
     },
     {
       "name": "TED · licitaciones europeas",
@@ -2579,9 +3155,9 @@
       "kind": "Contratación pública",
       "source": "https://ted.europa.eu/",
       "frequency": "Semanal",
-      "status": "TED 833252-2026 bloqueado por JavaScript; BOSA exige JS. Marco y fecha 18/01 14:00 CET pendientes de revalidación; no siete oportunidades.",
+      "status": "TED 833252 sigue barrera JavaScript; sin rectificaciones ni adjudicaciones revalidadas.",
       "id": "sources-7a44b0e645ddeace",
-      "verifiedAt": "2026-12-14"
+      "verifiedAt": "2026-12-21"
     },
     {
       "id": "sources-h2cast",
@@ -2620,8 +3196,8 @@
       "kind": "Compras de promotor",
       "source": "https://germanlng.com/ausschreibungen/",
       "frequency": "Semanal",
-      "status": "Página de compras consultada; obras vía CS Gas North, no paquete semanal PCT validado.",
-      "verifiedAt": "2026-12-14"
+      "status": "Página de compras consultada; sin paquete semanal PCT verificado.",
+      "verifiedAt": "2026-12-21"
     },
     {
       "id": "sources-elements-green",
@@ -2881,8 +3457,8 @@
       "kind": "Contratación pública / portal",
       "source": "https://www.subreport-elvis.de/browseVerdingungsunterlagen.html#ELVISID:E74335345",
       "frequency": "Semanal",
-      "status": "Consulta directa 07/12 confirma participación 14/12 10:00 CET. Anuncio/pliegos completos y preguntas 07/12 10:00 no revalidados.",
-      "verifiedAt": "2026-12-07"
+      "status": "Sin adjudicación nueva acreditada después del plazo histórico; no presentarlo como contratación abierta.",
+      "verifiedAt": "2026-12-21"
     },
     {
       "id": "sources-hghh-moorburg",
@@ -3141,8 +3717,8 @@
       "kind": "Fuente pública / seguimiento",
       "source": "https://www.publicprocurement.be/publication-workspaces/79e449a1-dffa-43bf-bcf4-94f634b53488/documents",
       "frequency": "Semanal",
-      "status": "Expediente no legible sin JS; datos de transcripción y modificaciones no revalidados. Fecha provisional 18/01/2027 14:00 CET para participación, no oferta. Solo encaje con proveedor de equipos; no se crean siete oportunidades.",
-      "verifiedAt": "2026-12-14"
+      "status": "Cobertura parcial; se conserva fecha provisional de participación y falta de modificaciones verificadas.",
+      "verifiedAt": "2026-12-21"
     },
     {
       "id": "sources-zeiss-talos",
@@ -3183,6 +3759,186 @@
       "frequency": "Semanal",
       "status": "Orden septiembre, contexto sin nueva convocatoria o procedimiento verificado; no inferir participación o requisitos futuros.",
       "verifiedAt": "2026-12-14"
+    },
+    {
+      "id": "sources-markgroeningen-pulverdingen-bess",
+      "name": "Fuente pública · BESS Markgröningen / Pulverdingen",
+      "country": "Alemania",
+      "kind": "Promotor / EPC / autoridad",
+      "source": "https://www.mynewsdesk.com/de/adstec-energy/pressreleases/ads-tec-energy-erhaelt-formale-baugenehmigung-fuer-einen-der-groessten-batteriespeicher-europas-3490432",
+      "frequency": "Semanal",
+      "status": "Consultada 21/12; Novedad semanal 14–20/12/2026",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-neckarwestheim-bess",
+      "name": "Fuente pública · EnBW BESS Neckarwestheim",
+      "country": "Alemania",
+      "kind": "Promotor / EPC / autoridad",
+      "source": "https://www.enbw.com/presse/enbw-batteriespeicher-neckarwestheim.html",
+      "frequency": "Semanal",
+      "status": "Consultada 21/12; Novedad semanal 14–20/12/2026",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-apollensdorf-njuten-bess",
+      "name": "Fuente pública · nju:ten · BESS Apollensdorf",
+      "country": "Alemania",
+      "kind": "Promotor / EPC / autoridad",
+      "source": "https://www.prnewswire.com/news-releases/vier-stunden-flexibilitat-fur-lutherstadt-wittenberg-juniz-energy-tesvolt-und-envision-bringen-batteriespeicherprojekt-in-die-umsetzung-302970628.html",
+      "frequency": "Semanal",
+      "status": "Consultada 21/12; Novedad semanal 14–20/12/2026",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-hadrian-lamspringe-bess",
+      "name": "Fuente pública · Hadrian · BESS Lamspringe",
+      "country": "Alemania",
+      "kind": "Promotor / EPC / autoridad",
+      "source": "https://www.luxcara.com/press-releases/luxcara-advances-project-hadrian",
+      "frequency": "Semanal",
+      "status": "Consultada 21/12; Novedad semanal 14–20/12/2026",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-dion-lamspringe-bess",
+      "name": "Fuente pública · Dion · BESS Lamspringe",
+      "country": "Alemania",
+      "kind": "Promotor / EPC / autoridad",
+      "source": "https://www.ekuenergy.com/de-de/projects/dion",
+      "frequency": "Semanal",
+      "status": "Consultada 21/12; Contexto recuperado; no noticia nueva de la semana",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-elbb-korridor-b",
+      "name": "Fuente pública · ElbB · cruce del Elba, Korridor B proyecto 48",
+      "country": "Alemania",
+      "kind": "Promotor / EPC / autoridad",
+      "source": "https://www.amprion.net/Presse/Presse-Detailseite_103616.html",
+      "frequency": "Semanal",
+      "status": "Consultada 21/12; Novedad semanal 14–20/12/2026",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-rheinfelden-gh2-evonik",
+      "name": "Fuente pública · GH2 Rheinfelden · electrólisis para Evonik",
+      "country": "Alemania",
+      "kind": "Promotor / EPC / autoridad",
+      "source": "https://www.evonik.com/en/news/press-releases/2026/12/evonik-to-tap-renewable-hydrogen-for-rheinfelden-production-site.html",
+      "frequency": "Semanal",
+      "status": "Consultada 21/12; Novedad semanal 14–20/12/2026",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-baltica3",
+      "name": "Fuente pública · Baltica 3",
+      "country": "Polonia",
+      "kind": "Promotor / EPC / autoridad",
+      "source": "https://www.skybornrenewables.com/articles/newsroom/skyborn-enters-polish-offshore-wind-market-with-baltica-3",
+      "frequency": "Semanal",
+      "status": "Consultada 21/12; Novedad semanal 14–20/12/2026",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-berwick-bank-b",
+      "name": "Fuente pública · Berwick Bank B",
+      "country": "Reino Unido",
+      "kind": "Promotor / EPC / autoridad",
+      "source": "https://www.sse.com/news-and-views/2026/12/sse-signs-vessel-reservation-agreement-with-cadeler-for-berwick-bank-b/",
+      "frequency": "Semanal",
+      "status": "Consultada 21/12; Novedad semanal 14–20/12/2026",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-east-anglia-three",
+      "name": "Fuente pública · East Anglia THREE",
+      "country": "Reino Unido",
+      "kind": "Promotor / EPC / autoridad",
+      "source": "https://www.iberdrola.com/press-room/news/detail/iberdrola-begins-supplying-power-british-grid-east-anglia-three-offshore-wind-farm",
+      "frequency": "Semanal",
+      "status": "Consultada 21/12; Novedad semanal 14–20/12/2026",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-dogger-bank-a-transmission",
+      "name": "Fuente pública · Dogger Bank A · activos de transmisión OFTO",
+      "country": "Reino Unido",
+      "kind": "Promotor / EPC / autoridad",
+      "source": "https://doggerbank.com/project-news/dogger-bank-a-completes-divestment-of-its-offshore-transmission-assets/",
+      "frequency": "Semanal",
+      "status": "Consultada 21/12; Novedad semanal 14–20/12/2026",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-unikai-shore-power",
+      "name": "Fuente pública · UNIKAI · alimentación eléctrica a buques",
+      "country": "Alemania",
+      "kind": "Promotor / EPC / autoridad",
+      "source": "https://www.hamburg-port-authority.de/de/hpa-360/beschaffung/vorinformationen-vergebene-auftraege",
+      "frequency": "Semanal",
+      "status": "Consultada 21/12; Contexto recuperado; no noticia nueva de la semana",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-exxonmobil-papua-fid",
+      "name": "ExxonMobil · FID Papua LNG",
+      "country": "Papúa Nueva Guinea",
+      "kind": "Fuente pública primaria / comunicado de emisor",
+      "source": "https://corporate.exxonmobil.com/news/news-releases/2026/1217-exxonmobil-reaches-final-investment-decision-on-papua-lng",
+      "frequency": "Semanal",
+      "status": "FID 17/12 leída; objetivo 2031.",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-jgc-papua-epc",
+      "name": "JGC · EPC Papua LNG",
+      "country": "Papúa Nueva Guinea",
+      "kind": "Fuente pública primaria / comunicado de emisor",
+      "source": "https://www.jgc.com/en/news/2026/20261218_01.html",
+      "frequency": "Semanal",
+      "status": "Adjudicación 18/12; alcance y precio alzado verificados, sin importe.",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-bund-grid-package",
+      "name": "Gobierno federal · EEG / redes",
+      "country": "Alemania",
+      "kind": "Fuente pública primaria / comunicado de emisor",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/eeg-novelle-netzpaket-strom-2448636",
+      "frequency": "Semanal",
+      "status": "Paso Bundesrat 18/12; BGBl y entrada en vigor no revalidados; EnEfG separado.",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-br-736-26",
+      "name": "Bundesrat · texto 736/26",
+      "country": "Alemania",
+      "kind": "Fuente pública primaria / comunicado de emisor",
+      "source": "https://dserver.bundestag.de/brd/2026/0736-26.pdf",
+      "frequency": "Semanal",
+      "status": "1/4/2027 entrega de reglas para confirmación; aplicación como máximo tres meses después de confirmar. No vigencia automática el 1/4.",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-enexdo-altena",
+      "name": "Enexdo · comunicado Altena",
+      "country": "Alemania",
+      "kind": "Fuente pública primaria / comunicado de emisor",
+      "source": "https://www.pv-magazine.de/unternehmensmeldungen/enexdo-erhaelt-baugenehmigung-fuer-10-megawatt-stunden-batteriespeicher-in-altena-2/",
+      "frequency": "Semanal",
+      "status": "Comunicado corporativo 16/12 en distribuidor público 18/12; MaStR no revalidado.",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "sources-stralsund-koppelstrasse",
+      "name": "Ayuntamiento Stralsund · Koppelstraße",
+      "country": "Alemania",
+      "kind": "Fuente pública primaria / comunicado de emisor",
+      "source": "https://klimaschutz.stralsund.de/shared/Nachrichtenportal/Aktuelles/Weihnachtsgeschenk-fuer-Stralsund-Waerme-aus-neuem-Rechenzentrum-soll-Heizen-guenstiger-machen",
+      "frequency": "Semanal",
+      "status": "11/12; contexto anterior. Promotor sin publicar; 10 MW es conexión.",
+      "verifiedAt": "2026-12-21"
     }
   ],
   "reviews": [
@@ -3273,11 +4029,28 @@
       "limitations": "TenneT compras inaccesible; TED 833252 y BOSA exigen JS, fecha 18/01/2027 14:00 CET de participación solo provisional, modificaciones y siete lotes sin revalidación; no siete oportunidades. Hamburg Wasser portal confirma procedimientos/plazos pero no Anlage 13 ni requisitos personales: IWE/SFI, C1, suplencias, referencias e independencia por comprobar. SWN solo página JS en reconsulta 14/12; plazo 14/12 10:00 CET es el previamente verificado 07/12, sin confirmar cambios actuales. SWLB conflicto un lote/GU-lotes sigue pendiente; plazos previos no revalidados. Soltau Brock PDF reconsultado, rectificaciones del portal no verificadas. UVP Voerde PDF inaccesible; no se incorporan especificaciones eléctricas no revalidadas. HumeLink newsletter inaccesible: no actualizar número de torres. ICN consultado sin paquete de supervisión verificado. Marco capacidad España es contexto septiembre; no nueva convocatoria/procedimiento verificado en esta ejecución. Finder KTJ sin astillero primario identificado: excluido, sin ampliar cobertura. Histórico completo por países pendiente.",
       "validation": "JSON, campos requeridos, valores escalares, unicidad y preservación de IDs comprobados; node tests/sync.test.cjs superado (idempotencia, actualización, preservación local, importación y validación).",
       "counts": "projects +17/~7; signals +9/~0; competitors +1/~1; clients +10/~0; opportunities +13/~3; sources +22/~7; reviews +1/~0. ~ incluye reverificación; noticias y contexto separados."
+    },
+    {
+      "id": "reviews-weekly-2026-12-14-2026-12-20",
+      "name": "Revisión semanal · 14–20/12/2026",
+      "summary": "Papua LNG pasa de pre-FID a FID, con EPC LNG JGC/Hyundai identificado. BESS Markgröningen, Neckarwestheim, Apollensdorf y Hadrian en fases distintas; Dion contexto separado. ElbB aprobado; Rheinfelden GH2 suministro a Evonik. Baltica 3 asociación hacia FID; UK Berwick condicionado, East Anglia THREE primera energía y Dogger Bank A cesión HVDC, hitos separados. EEG/redes señal legislativa; promulgación por verificar. UNIKAI contexto de tres adjudicaciones históricas, no lotes abiertos.",
+      "actions": "Cualificar alcance y comprador de QA eléctrico, test witnessing y entrega solo con evidencia de paquete. En BESS documentar operador, nodo/tensión, solicitud/acuerdo, límites importación/exportación y ventanas flexibles. No asumir firmeza, ingresos o recortes sectoriales. No crear oportunidades para los activos de la cola sin prueba de contratación.",
+      "owner": "Vigilancia pública",
+      "source": "https://primitivo-carranza.github.io/pct-intelligence/data/weekly-feed.json",
+      "periodStart": "2026-12-14",
+      "periodEnd": "2026-12-20",
+      "verifiedAt": "2026-12-21",
+      "status": "Investigación con cobertura parcial y pendientes documentados",
+      "coverage": "Semana natural; boletín anterior 07–13/12 confirmado, sin reenvío. Alemania prioritaria, UK y PNG con hitos; Polonia incorporada por fuente pública. Resto de países con revisión no exhaustiva, sin cambios semanales adicionales validados.",
+      "noNews": "Sin nuevo hito propio acreditado de A-Nord/DolWin4/BorWin4/Brunsbüttel, ni nuevos paquetes en H₂/CCUS existentes. No nueva señal de inspección robótica con fecha y encaje verificados; boletín robo-inspector independiente. Sin oportunidades nuevas: se preservan hipótesis anteriores, con actualización de Papua LNG.",
+      "limitations": "TenneT compras y TED parcialmente inaccesibles. BGBl inaccesible: no se afirma promulgación o vigencia de EEG/redes; resolución/acta EnEfG TOP 56 no revalidada, recomendación no es resolución. Red térmica Hamburg-Nord sin evidencia suficiente para proyecto/oportunidad. Daewoo CPF/well pads solo referencias secundarias, DART no leído: sin importe ni adjudicación firme incorporados a su alcance. Autoridad Ludwigsburg accesible solo en texto indexado, contrastada con comunicado ADS-TEC. Hadrian conexión T4 2027 vs finalización NION 2028 conservadas como hitos distintos. UNIKAI tres procedimientos en registro HPA; adjudicatarios no revalidados en originales completos. BalWin2 fechas múltiples no generan activos nuevos. Stralsund publicación 11/12 es contexto; Altena MaStR no revalidado. Plazos SWLB/SWN históricos sin prórroga o adjudicación verificadas. Soltau Brock plazo original 21/12 08:00 CET transcurrido; posibles cambios del portal sin verificar. Hamburg Wasser plazos reconsultados, Anlage 13 y elegibilidad pendientes. Histórico completo por países no recuperado.",
+      "validation": "JSON, campos requeridos, valores escalares, unicidad de IDs/identidades y preservación de registros comprobados; node tests/sync.test.cjs superado (idempotencia, actualización, preservación local, importación y validación).",
+      "counts": "projects +12/~9; signals +16/~0; competitors +4/~0; clients +10/~0; opportunities +0/~1; sources +18/~8; reviews +1/~0. ~ incluye reverificación."
     }
   ],
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T07:30:21Z",
+  "generatedAt": "2026-12-21T07:17:09Z",
   "methodology": "Investigación pública primaria de infraestructuras e industria; hechos separados de hipótesis comerciales. Señales breves de inspección industrial sin sustituir el boletín independiente del robo-inspector.",
-  "coverage": "07/12/2026 00:00–13/12/2026 23:59 Europe/Berlin; revisión 14/12. Revisión anterior correcta hasta 06/12, sin semanas pendientes. Nueve señales del periodo, incluidas publicaciones de permisos resueltos en noviembre; 17 proyectos añadidos (6 por publicaciones semanales, 11 recuperaciones/contexto) y tres hitos materiales en fichas existentes. Cobertura pública parcial; histórico completo por países no recuperado.",
+  "coverage": "14/12/2026 00:00–20/12/2026 23:59 Europe/Berlin; revisión 21/12. Revisión previa correcta hasta 13/12, sin semanas pendientes. Doce proyectos añadidos (diez con novedades y dos contextos); Papua LNG actualizado con ID conservado. Dieciséis señales añadidas, una de contexto anterior. Sin nuevas oportunidades de contratación PCT verificadas; histórico completo por países no recuperado.",
   "historyStatus": "Base pública; no representa el histórico completo de PCT."
 }
