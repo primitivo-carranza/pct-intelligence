@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-28",
   "source": "Crossref REST API; consultas temáticas; coincidencias de autor/afiliación no verificadas",
   "publications": [
     {
@@ -78,7 +78,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -119,7 +119,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -161,7 +161,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -202,7 +202,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -247,7 +247,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -284,7 +284,167 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 40,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection"
+          ],
+          "Robótica de campo": [
+            "robot"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Archivo / relevancia por confirmar",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.14775/ksmpe.2026.25.12.098",
+      "name": "Design of Mobile Robot Platform for LNG Cargo Tank Welding Inspection",
+      "date": "2026-12-30",
+      "journal": "Journal of the Korean Society of Manufacturing Process Engineers",
+      "authors": "; Mangi Lee; Chulhee Bae; SungHo Park; Shin Kim; GunRae Cho",
+      "affiliations": "",
+      "source": "https://doi.org/10.14775/ksmpe.2026.25.12.098",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-28"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 95,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Navegación y autonomía",
+          "Visión y datos",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection",
+            "corrosion"
+          ],
+          "Navegación y autonomía": [
+            "autonomous"
+          ],
+          "Visión y datos": [
+            "computer vision",
+            "detection"
+          ],
+          "Robótica de campo": [
+            "robot"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Revisión técnica prioritaria",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.54254/2755-2721/2026.ld40547",
+      "name": "Autonomous Magnetic-Climbing Robot for Angle-Steel Frame Inspection",
+      "date": "2026-12-28",
+      "journal": "Applied and Computational Engineering",
+      "authors": "Ziyang Wang",
+      "affiliations": "Soong Ching Ling School International Division",
+      "source": "https://doi.org/10.54254/2755-2721/2026.ld40547",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-28"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 35,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Robótica de campo": [
+            "robot"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Archivo / relevancia por confirmar",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1002/smb2.70084",
+      "name": "From Robot Demonstrations to Robotic Infrastructure",
+      "date": "2026-12-23",
+      "journal": "SmartBot",
+      "authors": "Bradley J. Nelson",
+      "affiliations": "ETH Zurich Multi‐Scale Robotics Lab  Zurich Switzerland",
+      "source": "https://doi.org/10.1002/smb2.70084",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-28"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 0,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [],
+        "evidenceKeywords": {},
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Archivo / relevancia por confirmar",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.3991/ijep.v16i8.63792",
+      "name": "Computer-Vision-Based Digital Laboratory Devices for Physics Education",
+      "date": "2026-12-22",
+      "journal": "International Journal of Engineering Pedagogy (iJEP)",
+      "authors": "Botagoz Khamzina; Shyryn Tutkyshbayeva; Ainur Zhetpisbayeva; Bekbolat Medetov",
+      "affiliations": "",
+      "source": "https://doi.org/10.3991/ijep.v16i8.63792",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -329,7 +489,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -366,7 +526,53 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 60,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Navegación y autonomía",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection"
+          ],
+          "Navegación y autonomía": [
+            "navigation",
+            "slam"
+          ],
+          "Robótica de campo": [
+            "robot"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Seguimiento y revisión de resumen",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.14313/par_262/17",
+      "name": "Two-Wheel Approximation for 6-Wheeled Skid-Steer Inspection Robot Navigation",
+      "date": "2026-12-16",
+      "journal": "Pomiary Automatyka Robotyka",
+      "authors": "Andrii Kudriashov; Maciej Szkliniarz; Mariusz Giergiel; Tomasz Buratowski; Andrzej Typiak; Rafał Typiak",
+      "affiliations": "AGH University of Krakow; Military University of Technology",
+      "source": "https://doi.org/10.14313/par_262/17",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -403,7 +609,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -450,7 +656,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -496,7 +702,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -538,7 +744,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -620,7 +826,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -661,7 +867,48 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 40,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Navegación y autonomía"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "monitoring"
+          ],
+          "Navegación y autonomía": [
+            "autonomous"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Archivo / relevancia por confirmar",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1109/me69923.2026.11847504",
+      "name": "Marine Monitoring via Autonomous Smart Buoys",
+      "date": "2026-12",
+      "journal": "2026 22nd International Conference on Mechatronics - Mechatronika (ME)",
+      "authors": "Saša Zelenika; Petar Gljušćić; Alberto Doria; Marko Perčić; Michele Tonan; Matej Gljušćić",
+      "affiliations": "University of Rijeka",
+      "source": "https://doi.org/10.1109/me69923.2026.11847504",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -703,7 +950,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -748,7 +995,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -785,7 +1032,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -832,7 +1079,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -922,7 +1169,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1009,7 +1256,48 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
+    },
+    {
+      "assessment": {
+        "relevanceScore": 55,
+        "scoreMethod": "Heurística por palabras del título y resumen; no prueba de viabilidad",
+        "technologyAreas": [
+          "Inspección y anomalías",
+          "Robótica de campo"
+        ],
+        "evidenceKeywords": {
+          "Inspección y anomalías": [
+            "inspection"
+          ],
+          "Robótica de campo": [
+            "robot"
+          ]
+        },
+        "trl": "No determinado: requiere evidencia de prototipo, piloto o despliegue",
+        "commercialAvailability": "No verificada",
+        "integration": "Por estudiar: API/SDK, ROS2, sensores, BIM y datos",
+        "estimatedCost": "Desconocido; solicitar presupuesto y estimar CAPEX/OPEX",
+        "technicalRisk": "Sin evaluar",
+        "recommendation": "Seguimiento y revisión de resumen",
+        "nextValidation": "Leer artículo completo; identificar pruebas de campo, plataforma, datos, licencias y autores",
+        "assessmentStatus": "Preclasificación automática, pendiente de revisión humana"
+      },
+      "doi": "10.1061/9780784487129.ch13",
+      "name": "Robotics and Artificial Intelligence for Underground Infrastructure Inspection and Maintenance",
+      "date": "2026-11-10",
+      "journal": "Global Frontiers of Robotics in Construction, Civil Infrastructure, and the Built Environment",
+      "authors": "Mingzhu Wang; Yexin He",
+      "affiliations": "",
+      "source": "https://doi.org/10.1061/9780784487129.ch13",
+      "peopleMatches": [],
+      "institutionMatches": [],
+      "technology": "Inspección / robótica / IA (clasificación preliminar)",
+      "application": "Evaluar posible aplicación a Robo-Inspector",
+      "priority": "Por evaluar",
+      "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
+      "validation": "Candidato bibliográfico; vínculos no verificados",
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1065,7 +1353,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1113,7 +1401,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1233,7 +1521,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1308,7 +1596,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1353,7 +1641,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1399,7 +1687,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1477,7 +1765,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1514,7 +1802,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1605,7 +1893,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1642,7 +1930,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1684,7 +1972,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1721,7 +2009,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1758,7 +2046,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1799,7 +2087,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1877,7 +2165,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1918,7 +2206,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -1963,7 +2251,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2004,7 +2292,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2045,7 +2333,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2090,7 +2378,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2131,7 +2419,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2168,7 +2456,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2209,7 +2497,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2247,7 +2535,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2294,7 +2582,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2333,7 +2621,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2385,7 +2673,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-15"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2428,7 +2716,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2478,7 +2766,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2519,7 +2807,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2560,7 +2848,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2609,7 +2897,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2660,7 +2948,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2705,7 +2993,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2736,7 +3024,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2785,7 +3073,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2826,7 +3114,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2877,7 +3165,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2918,7 +3206,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2959,7 +3247,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -2996,7 +3284,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -3086,7 +3374,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -3168,7 +3456,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -3251,7 +3539,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -3301,7 +3589,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -3346,7 +3634,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -3400,7 +3688,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -3478,7 +3766,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -3515,7 +3803,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -3552,7 +3840,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -3583,7 +3871,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -3624,7 +3912,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
@@ -3665,7 +3953,7 @@
       "priority": "Por evaluar",
       "contactOpportunity": "Revisar autores y afiliaciones; contacto no confirmado",
       "validation": "Candidato bibliográfico; vínculos no verificados",
-      "discoveredAt": "2026-12-21"
+      "discoveredAt": "2026-12-28"
     },
     {
       "assessment": {
